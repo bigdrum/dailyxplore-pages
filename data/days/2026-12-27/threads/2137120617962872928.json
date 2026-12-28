@@ -28,8 +28,8 @@
       "bookmarks": 1719,
       "views": 134659
     },
-    "numPosts": 9,
-    "repliesCount": 8,
+    "numPosts": 5,
+    "repliesCount": 4,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026-12-27/threads/2137120617962872928.json",
     "firstSeenRun": "21:35",
@@ -197,141 +197,6 @@
       "urls": [],
       "media": [],
       "fetchedAt": 1798425541908
-    },
-    {
-      "id": "2137185520442864099",
-      "url": "https://x.com/notcodesid/status/2137185520442864099",
-      "authorId": "1704214804121194496",
-      "authorHandle": "notcodesid",
-      "authorName": "sid",
-      "authorFollowersCount": 6241,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T13:55:09.000Z",
-      "text": "",
-      "conversationId": "2137185520442864099",
-      "quotedPostId": "2137066034675036414",
-      "quotedPost": {
-        "id": "2137066034675036414",
-        "url": "https://x.com/konemuted/status/2137066034675036414",
-        "authorId": "928453585976696832",
-        "authorHandle": "konemuted",
-        "authorName": "kone",
-        "authorFollowersCount": 1318,
-        "authorVerified": true,
-        "createdAt": "2026-12-27T06:00:22.000Z",
-        "text": "xQc has finally built his office where he can see what each individual agent is working on for his vibe coded games 😭",
-        "conversationId": "2137066034675036414",
-        "lang": "en",
-        "metrics": {
-          "likes": 10315,
-          "retweets": 245,
-          "replies": 135,
-          "quotes": 112,
-          "bookmarks": 2110,
-          "views": 3755088
-        },
-        "urls": [],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137065463523999744/vid/avc1/1920x1080/iC7Q4mmE0Vln9692.mp4?tag=29",
-            "width": 1920,
-            "height": 1080
-          }
-        ],
-        "fetchedAt": 1798425541908
-      },
-      "lang": "zxx",
-      "metrics": {
-        "likes": 11320,
-        "retweets": 473,
-        "replies": 31,
-        "quotes": 14,
-        "bookmarks": 1176,
-        "views": 333822
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HajO5P9bcAEYAzD.jpg",
-          "width": 1179,
-          "height": 892
-        }
-      ],
-      "fetchedAt": 1798425541908
-    },
-    {
-      "id": "2137233056595636480",
-      "url": "https://x.com/naval/status/2137233056595636480",
-      "authorId": "745273",
-      "authorHandle": "naval",
-      "authorName": "Naval",
-      "authorFollowersCount": 4262379,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T17:04:03.000Z",
-      "text": "Human freedom rests on God being invisible. An explicit God with explicit rules and visible judgements makes slaves of us all.\n\nA world ruled by a single super-intelligent AI, no matter how benevolent or just, is hell.",
-      "conversationId": "2137233056595636480",
-      "lang": "en",
-      "metrics": {
-        "likes": 11374,
-        "retweets": 1173,
-        "replies": 612,
-        "quotes": 168,
-        "bookmarks": 1989,
-        "views": 449039
-      },
-      "urls": [],
-      "media": [],
-      "fetchedAt": 1798425541908
-    },
-    {
-      "id": "2136994767485718997",
-      "url": "https://x.com/startingfromnix/status/2136994767485718997",
-      "authorId": "1154631045653753856",
-      "authorHandle": "startingfromnix",
-      "authorName": "Nix 🕊",
-      "authorFollowersCount": 27112,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T01:17:10.000Z",
-      "text": "just learned about “furniture tourism” currently all the rage in Asia. You fly to a luxury warehouse town in Foshan and get an agent — pick out an entire house worth of furniture (much cheaper), entirely customizable  and ship it in one huge container. This would go crazy in sf",
-      "conversationId": "2136994767485718997",
-      "lang": "en",
-      "metrics": {
-        "likes": 8471,
-        "retweets": 234,
-        "replies": 142,
-        "quotes": 85,
-        "bookmarks": 3958,
-        "views": 1731058
-      },
-      "urls": [],
-      "media": [],
-      "fetchedAt": 1798425541908
-    },
-    {
-      "id": "2136912000802525246",
-      "url": "https://x.com/bryan_johnson/status/2136912000802525246",
-      "authorId": "17468569",
-      "authorHandle": "bryan_johnson",
-      "authorName": "Bryan Johnson",
-      "authorFollowersCount": 2165707,
-      "authorVerified": true,
-      "createdAt": "2026-12-26T19:48:17.000Z",
-      "text": "this is the worst time in history to kill yourself",
-      "conversationId": "2136912000802525246",
-      "lang": "en",
-      "metrics": {
-        "likes": 26494,
-        "retweets": 1392,
-        "replies": 804,
-        "quotes": 302,
-        "bookmarks": 2249,
-        "views": 2230734
-      },
-      "urls": [],
-      "media": [],
-      "fetchedAt": 1798425541908
     }
   ],
   "posts": [
@@ -376,121 +241,6 @@
     },
     {
       "index": 1,
-      "id": "2136912000802525246",
-      "role": "reply",
-      "author": "@bryan_johnson",
-      "authorHandle": "bryan_johnson",
-      "authorName": "Bryan Johnson",
-      "authorVerified": true,
-      "createdAt": "2026-12-26T19:48:17.000Z",
-      "url": "https://x.com/bryan_johnson/status/2136912000802525246",
-      "text": "this is the worst time in history to kill yourself",
-      "urls": [],
-      "media": [],
-      "metrics": {
-        "likes": 26494,
-        "retweets": 1392,
-        "replies": 804,
-        "quotes": 302,
-        "bookmarks": 2249,
-        "views": 2230734
-      },
-      "indentation": 0
-    },
-    {
-      "index": 2,
-      "id": "2137233056595636480",
-      "role": "reply",
-      "author": "@naval",
-      "authorHandle": "naval",
-      "authorName": "Naval",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T17:04:03.000Z",
-      "url": "https://x.com/naval/status/2137233056595636480",
-      "text": "Human freedom rests on God being invisible. An explicit God with explicit rules and visible judgements makes slaves of us all.\n\nA world ruled by a single super-intelligent AI, no matter how benevolent or just, is hell.",
-      "urls": [],
-      "media": [],
-      "metrics": {
-        "likes": 11374,
-        "retweets": 1173,
-        "replies": 612,
-        "quotes": 168,
-        "bookmarks": 1989,
-        "views": 449039
-      },
-      "indentation": 0
-    },
-    {
-      "index": 3,
-      "id": "2136994767485718997",
-      "role": "reply",
-      "author": "@startingfromnix",
-      "authorHandle": "startingfromnix",
-      "authorName": "Nix 🕊",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T01:17:10.000Z",
-      "url": "https://x.com/startingfromnix/status/2136994767485718997",
-      "text": "just learned about “furniture tourism” currently all the rage in Asia. You fly to a luxury warehouse town in Foshan and get an agent — pick out an entire house worth of furniture (much cheaper), entirely customizable  and ship it in one huge container. This would go crazy in sf",
-      "urls": [],
-      "media": [],
-      "metrics": {
-        "likes": 8471,
-        "retweets": 234,
-        "replies": 142,
-        "quotes": 85,
-        "bookmarks": 3958,
-        "views": 1731058
-      },
-      "indentation": 0
-    },
-    {
-      "index": 4,
-      "id": "2137185520442864099",
-      "role": "reply",
-      "author": "@notcodesid",
-      "authorHandle": "notcodesid",
-      "authorName": "sid",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T13:55:09.000Z",
-      "url": "https://x.com/notcodesid/status/2137185520442864099",
-      "text": "",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HajO5P9bcAEYAzD.jpg",
-          "width": 1179,
-          "height": 892
-        }
-      ],
-      "quotedPost": {
-        "id": "2137066034675036414",
-        "url": "https://x.com/konemuted/status/2137066034675036414",
-        "authorHandle": "konemuted",
-        "authorName": "kone",
-        "createdAt": "2026-12-27T06:00:22.000Z",
-        "text": "xQc has finally built his office where he can see what each individual agent is working on for his vibe coded games 😭",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137065463523999744/vid/avc1/1920x1080/iC7Q4mmE0Vln9692.mp4?tag=29",
-            "width": 1920,
-            "height": 1080
-          }
-        ]
-      },
-      "metrics": {
-        "likes": 11320,
-        "retweets": 473,
-        "replies": 31,
-        "quotes": 14,
-        "bookmarks": 1176,
-        "views": 333822
-      },
-      "indentation": 0
-    },
-    {
-      "index": 5,
       "id": "2137122874846851440",
       "role": "reply",
       "author": "@deepak_twt_",
@@ -514,7 +264,7 @@
       "indentation": 0
     },
     {
-      "index": 6,
+      "index": 2,
       "id": "2137320811371385244",
       "role": "reply",
       "author": "@andyeswecan",
@@ -538,7 +288,7 @@
       "indentation": 0
     },
     {
-      "index": 7,
+      "index": 3,
       "id": "2137340151953072460",
       "role": "reply",
       "author": "@DataChaz",
@@ -562,7 +312,7 @@
       "indentation": 1
     },
     {
-      "index": 8,
+      "index": 4,
       "id": "2137293426538258833",
       "role": "reply",
       "author": "@ScottTaylor",

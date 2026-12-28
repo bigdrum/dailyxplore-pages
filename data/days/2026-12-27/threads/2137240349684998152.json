@@ -27,8 +27,8 @@
       "bookmarks": 14,
       "views": 1792
     },
-    "numPosts": 13,
-    "repliesCount": 12,
+    "numPosts": 11,
+    "repliesCount": 10,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026-12-27/threads/2137240349684998152.json",
     "firstSeenRun": "21:35",
@@ -327,160 +327,6 @@
       "urls": [],
       "media": [],
       "fetchedAt": 1798425424223
-    },
-    {
-      "id": "2137247872139559209",
-      "url": "https://x.com/pabloheredia24/status/2137247872139559209",
-      "authorId": "481121519",
-      "authorHandle": "pabloheredia24",
-      "authorName": "Pablo Heredia Pastor",
-      "authorFollowersCount": 5662,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T18:02:55.000Z",
-      "text": "Yesterday I asked about the best way to recreate real cities in 3D at scale using existing data.\n\nTurns out a LOT of you are already working on this 😄\n\nI went through all the replies. Here's a compilation of the most interesting stuff you shared, in case you're also burning tokens on this:\n\nProjects you can already explore\n\n- https://opencities.dev\n- https://truescale.earth\n- https://worldkit.build\n- https://virtua.city\n- https://sg3d.chazrt.com\n- https://noosa.tongesy.com\n\nWhere to get the data\n\n- OpenStreetMap\n- Overture Maps\n- Municipal open data\n- LiDAR scans\n- Satellite imagery\n- Mapillary and Panoramax for street-level photos\n\nSome cities also provide downloadable 3D models of their buildings and roofs.\n\nSome of the most interesting approaches\n\n@apptor_at is using Claude to recreate individual buildings from Mapillary pictures and combining them with existing 3D roof models\n\n@casualisaiah is combining satellite imagery, LiDAR and agents researching individual buildings, looking for pictures, heights, number of floors, etc.\n\n@pope_turrtur is developing a reusable language to describe buildings and their components so agents don't have to recreate everything from scratch every time.\n\n@OmarSkalli7 prioritized tall buildings, landmarks and the areas surrounding them. Which raises a very interesting question: how much of a city actually needs to be accurate for someone who lives there to recognize it?\n\n@KanenLabs is reconstructing walkable photorealistic environments from real videos\n\n@plidezus is using real maps but going for a more expressive low-poly aesthetic to capture the atmosphere of the place\n\nSome useful resources\n\n@div8k's guide to building real 3D worlds in Three.js with AI agents\nhttps://x.com/div8k/status/2136917158646956309\n\n@phppco's open-source harness for building playable worlds from real places\nhttps://github.com/pcomans/worldkit-harness\n\n@ProfVolz's recommendation for finding street-level imagery\nhttps://streetshots.io\n\nThanks everyone for sharing what you're building!\n\nPersonally, I have decided to burn even more tokens by having 9 AI agents recreate the exact same street in Madrid using these different approaches 😄\n\nWill share the results!",
-      "conversationId": "2137247872139559209",
-      "quotedPostId": "2136917158646956309",
-      "quotedPost": {
-        "id": "2136917158646956309",
-        "url": "https://x.com/div8k/status/2136917158646956309",
-        "authorId": "1805101990038405120",
-        "authorHandle": "div8k",
-        "authorName": "Div",
-        "authorFollowersCount": 106,
-        "authorVerified": true,
-        "createdAt": "2026-12-26T20:08:47.000Z",
-        "text": "@pabloheredia24 steal my playbook: https://x.com/div8k/status/2135876050848530511?wN=6-fy542dsBcWYDMaSiE&s=46",
-        "conversationId": "2136823827204092256",
-        "inReplyToId": "2136823827204092256",
-        "inReplyToHandle": "pabloheredia24",
-        "quotedPostId": "2135876050848530511",
-        "lang": "en",
-        "metrics": {
-          "likes": 23,
-          "retweets": 1,
-          "replies": 1,
-          "quotes": 0,
-          "bookmarks": 65,
-          "views": 9814
-        },
-        "urls": [
-          {
-            "shortUrl": "https://t.co/dH5Hl1wB96",
-            "expandedUrl": "https://x.com/div8k/status/2135876050848530511?wN=6-fy542dsBcWYDMaSiE&s=46",
-            "displayUrl": "x.com/div8k/status/2…"
-          }
-        ],
-        "media": [],
-        "fetchedAt": 1798425424223
-      },
-      "lang": "en",
-      "metrics": {
-        "likes": 151,
-        "retweets": 15,
-        "replies": 17,
-        "quotes": 2,
-        "bookmarks": 276,
-        "views": 8042
-      },
-      "urls": [
-        {
-          "shortUrl": "https://t.co/JDHg6PRM2H",
-          "expandedUrl": "https://opencities.dev",
-          "displayUrl": "opencities.dev"
-        },
-        {
-          "shortUrl": "https://t.co/UmqEYbFPJL",
-          "expandedUrl": "https://truescale.earth",
-          "displayUrl": "truescale.earth"
-        },
-        {
-          "shortUrl": "https://t.co/UBNiL46nD6",
-          "expandedUrl": "https://worldkit.build",
-          "displayUrl": "worldkit.build"
-        },
-        {
-          "shortUrl": "https://t.co/Tqhx0uH6SS",
-          "expandedUrl": "https://virtua.city",
-          "displayUrl": "virtua.city"
-        },
-        {
-          "shortUrl": "https://t.co/OmeVJy4i3w",
-          "expandedUrl": "https://sg3d.chazrt.com",
-          "displayUrl": "sg3d.chazrt.com"
-        },
-        {
-          "shortUrl": "https://t.co/cch5dVKQS7",
-          "expandedUrl": "https://noosa.tongesy.com",
-          "displayUrl": "noosa.tongesy.com"
-        },
-        {
-          "shortUrl": "https://t.co/ekpli4EANz",
-          "expandedUrl": "https://x.com/div8k/status/2136917158646956309",
-          "displayUrl": "x.com/div8k/status/2…"
-        },
-        {
-          "shortUrl": "https://t.co/BPgRQ5S7lj",
-          "expandedUrl": "https://github.com/pcomans/worldkit-harness",
-          "displayUrl": "github.com/pcomans/worldk…"
-        },
-        {
-          "shortUrl": "https://t.co/DXdVCWCWFR",
-          "expandedUrl": "https://streetshots.io",
-          "displayUrl": "streetshots.io"
-        }
-      ],
-      "media": [],
-      "fetchedAt": 1798425424223
-    },
-    {
-      "id": "2137235672553418839",
-      "url": "https://x.com/McShay13/status/2137235672553418839",
-      "authorId": "115597898",
-      "authorHandle": "McShay13",
-      "authorName": "Todd McShay",
-      "authorFollowersCount": 726565,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T17:14:26.000Z",
-      "text": "NFL teams are split on Mensah because he lacks an elite physical trait. But I’ve talked to scouts from two teams who love him. Top 10–15 pick all day in their eyes.\n\nHe’s played his way into a rare win-win: cash in at Miami or take his shot at the top half of Round 1 (w/ at least 42 college starts under his belt)",
-      "conversationId": "2137235672553418839",
-      "quotedPostId": "2137211294843322463",
-      "quotedPost": {
-        "id": "2137211294843322463",
-        "url": "https://x.com/AdamSchefter/status/2137211294843322463",
-        "authorId": "51263592",
-        "authorHandle": "AdamSchefter",
-        "authorName": "Adam Schefter",
-        "authorFollowersCount": 11921153,
-        "authorVerified": true,
-        "createdAt": "2026-12-27T15:37:34.000Z",
-        "text": "Darian Mensah is expected to be offered enough money to return to Miami to make him seriously consider all options.",
-        "conversationId": "2137211294843322463",
-        "quotedPostId": "2137168629879722324",
-        "lang": "en",
-        "metrics": {
-          "likes": 8807,
-          "retweets": 631,
-          "replies": 236,
-          "quotes": 312,
-          "bookmarks": 371,
-          "views": 2215542
-        },
-        "urls": [],
-        "media": [],
-        "fetchedAt": 1798425424223
-      },
-      "lang": "en",
-      "metrics": {
-        "likes": 830,
-        "retweets": 91,
-        "replies": 56,
-        "quotes": 27,
-        "bookmarks": 36,
-        "views": 158406
-      },
-      "urls": [],
-      "media": [],
-      "fetchedAt": 1798425424223
     }
   ],
   "posts": [
@@ -516,116 +362,6 @@
     },
     {
       "index": 1,
-      "id": "2137235672553418839",
-      "role": "reply",
-      "author": "@McShay13",
-      "authorHandle": "McShay13",
-      "authorName": "Todd McShay",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T17:14:26.000Z",
-      "url": "https://x.com/McShay13/status/2137235672553418839",
-      "text": "NFL teams are split on Mensah because he lacks an elite physical trait. But I’ve talked to scouts from two teams who love him. Top 10–15 pick all day in their eyes.\n\nHe’s played his way into a rare win-win: cash in at Miami or take his shot at the top half of Round 1 (w/ at least 42 college starts under his belt)",
-      "urls": [],
-      "media": [],
-      "quotedPost": {
-        "id": "2137211294843322463",
-        "url": "https://x.com/AdamSchefter/status/2137211294843322463",
-        "authorHandle": "AdamSchefter",
-        "authorName": "Adam Schefter",
-        "createdAt": "2026-12-27T15:37:34.000Z",
-        "text": "Darian Mensah is expected to be offered enough money to return to Miami to make him seriously consider all options.",
-        "media": []
-      },
-      "metrics": {
-        "likes": 830,
-        "retweets": 91,
-        "replies": 56,
-        "quotes": 27,
-        "bookmarks": 36,
-        "views": 158406
-      },
-      "indentation": 0
-    },
-    {
-      "index": 2,
-      "id": "2137247872139559209",
-      "role": "reply",
-      "author": "@pabloheredia24",
-      "authorHandle": "pabloheredia24",
-      "authorName": "Pablo Heredia Pastor",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T18:02:55.000Z",
-      "url": "https://x.com/pabloheredia24/status/2137247872139559209",
-      "text": "Yesterday I asked about the best way to recreate real cities in 3D at scale using existing data.\n\nTurns out a LOT of you are already working on this 😄\n\nI went through all the replies. Here's a compilation of the most interesting stuff you shared, in case you're also burning tokens on this:\n\nProjects you can already explore\n\n- https://opencities.dev\n- https://truescale.earth\n- https://worldkit.build\n- https://virtua.city\n- https://sg3d.chazrt.com\n- https://noosa.tongesy.com\n\nWhere to get the data\n\n- OpenStreetMap\n- Overture Maps\n- Municipal open data\n- LiDAR scans\n- Satellite imagery\n- Mapillary and Panoramax for street-level photos\n\nSome cities also provide downloadable 3D models of their buildings and roofs.\n\nSome of the most interesting approaches\n\n@apptor_at is using Claude to recreate individual buildings from Mapillary pictures and combining them with existing 3D roof models\n\n@casualisaiah is combining satellite imagery, LiDAR and agents researching individual buildings, looking for pictures, heights, number of floors, etc.\n\n@pope_turrtur is developing a reusable language to describe buildings and their components so agents don't have to recreate everything from scratch every time.\n\n@OmarSkalli7 prioritized tall buildings, landmarks and the areas surrounding them. Which raises a very interesting question: how much of a city actually needs to be accurate for someone who lives there to recognize it?\n\n@KanenLabs is reconstructing walkable photorealistic environments from real videos\n\n@plidezus is using real maps but going for a more expressive low-poly aesthetic to capture the atmosphere of the place\n\nSome useful resources\n\n@div8k's guide to building real 3D worlds in Three.js with AI agents\nhttps://x.com/div8k/status/2136917158646956309\n\n@phppco's open-source harness for building playable worlds from real places\nhttps://github.com/pcomans/worldkit-harness\n\n@ProfVolz's recommendation for finding street-level imagery\nhttps://streetshots.io\n\nThanks everyone for sharing what you're building!\n\nPersonally, I have decided to burn even more tokens by having 9 AI agents recreate the exact same street in Madrid using these different approaches 😄\n\nWill share the results!",
-      "urls": [
-        {
-          "shortUrl": "https://t.co/JDHg6PRM2H",
-          "expandedUrl": "https://opencities.dev",
-          "displayUrl": "opencities.dev"
-        },
-        {
-          "shortUrl": "https://t.co/UmqEYbFPJL",
-          "expandedUrl": "https://truescale.earth",
-          "displayUrl": "truescale.earth"
-        },
-        {
-          "shortUrl": "https://t.co/UBNiL46nD6",
-          "expandedUrl": "https://worldkit.build",
-          "displayUrl": "worldkit.build"
-        },
-        {
-          "shortUrl": "https://t.co/Tqhx0uH6SS",
-          "expandedUrl": "https://virtua.city",
-          "displayUrl": "virtua.city"
-        },
-        {
-          "shortUrl": "https://t.co/OmeVJy4i3w",
-          "expandedUrl": "https://sg3d.chazrt.com",
-          "displayUrl": "sg3d.chazrt.com"
-        },
-        {
-          "shortUrl": "https://t.co/cch5dVKQS7",
-          "expandedUrl": "https://noosa.tongesy.com",
-          "displayUrl": "noosa.tongesy.com"
-        },
-        {
-          "shortUrl": "https://t.co/ekpli4EANz",
-          "expandedUrl": "https://x.com/div8k/status/2136917158646956309",
-          "displayUrl": "x.com/div8k/status/2…"
-        },
-        {
-          "shortUrl": "https://t.co/BPgRQ5S7lj",
-          "expandedUrl": "https://github.com/pcomans/worldkit-harness",
-          "displayUrl": "github.com/pcomans/worldk…"
-        },
-        {
-          "shortUrl": "https://t.co/DXdVCWCWFR",
-          "expandedUrl": "https://streetshots.io",
-          "displayUrl": "streetshots.io"
-        }
-      ],
-      "media": [],
-      "quotedPost": {
-        "id": "2136917158646956309",
-        "url": "https://x.com/div8k/status/2136917158646956309",
-        "authorHandle": "div8k",
-        "authorName": "Div",
-        "createdAt": "2026-12-26T20:08:47.000Z",
-        "text": "@pabloheredia24 steal my playbook: https://x.com/div8k/status/2135876050848530511?wN=6-fy542dsBcWYDMaSiE&s=46",
-        "media": []
-      },
-      "metrics": {
-        "likes": 151,
-        "retweets": 15,
-        "replies": 17,
-        "quotes": 2,
-        "bookmarks": 276,
-        "views": 8042
-      },
-      "indentation": 0
-    },
-    {
-      "index": 3,
       "id": "2137352850225156563",
       "role": "reply",
       "author": "@prav_munipalle",
@@ -649,7 +385,7 @@
       "indentation": 0
     },
     {
-      "index": 4,
+      "index": 2,
       "id": "2137354066581762077",
       "role": "reply",
       "author": "@AlexanderFagell",
@@ -673,7 +409,7 @@
       "indentation": 1
     },
     {
-      "index": 5,
+      "index": 3,
       "id": "2137274427008242013",
       "role": "reply",
       "author": "@alexybouvet",
@@ -697,7 +433,7 @@
       "indentation": 0
     },
     {
-      "index": 6,
+      "index": 4,
       "id": "2137275346349142421",
       "role": "reply",
       "author": "@AlexanderFagell",
@@ -721,7 +457,7 @@
       "indentation": 1
     },
     {
-      "index": 7,
+      "index": 5,
       "id": "2137338996347007053",
       "role": "reply",
       "author": "@GIS_jiang",
@@ -745,7 +481,7 @@
       "indentation": 0
     },
     {
-      "index": 8,
+      "index": 6,
       "id": "2137341198712860805",
       "role": "reply",
       "author": "@AlexanderFagell",
@@ -769,7 +505,7 @@
       "indentation": 1
     },
     {
-      "index": 9,
+      "index": 7,
       "id": "2137262707829309719",
       "role": "reply",
       "author": "@ThriveWithSI",
@@ -793,7 +529,7 @@
       "indentation": 0
     },
     {
-      "index": 10,
+      "index": 8,
       "id": "2137341386819334456",
       "role": "reply",
       "author": "@AlexanderFagell",
@@ -817,7 +553,7 @@
       "indentation": 1
     },
     {
-      "index": 11,
+      "index": 9,
       "id": "2137346866828165425",
       "role": "reply",
       "author": "@Seb28_7",
@@ -841,7 +577,7 @@
       "indentation": 0
     },
     {
-      "index": 12,
+      "index": 10,
       "id": "2137352740217008451",
       "role": "reply",
       "author": "@AlexanderFagell",

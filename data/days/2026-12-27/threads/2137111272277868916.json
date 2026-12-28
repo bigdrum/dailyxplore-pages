@@ -27,8 +27,8 @@
       "bookmarks": 17,
       "views": 7212
     },
-    "numPosts": 13,
-    "repliesCount": 12,
+    "numPosts": 9,
+    "repliesCount": 8,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026-12-27/threads/2137111272277868916.json",
     "firstSeenRun": "21:35",
@@ -295,256 +295,6 @@
       "urls": [],
       "media": [],
       "fetchedAt": 1798425394973
-    },
-    {
-      "id": "2137268757340831826",
-      "url": "https://x.com/hieutrades/status/2137268757340831826",
-      "authorId": "1187132313764847616",
-      "authorHandle": "hieutrades",
-      "authorName": "Hieu",
-      "authorFollowersCount": 4865,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T19:25:54.000Z",
-      "text": "AMT Levels // The weekly value area\n\nThe daily value area is about today, while the weekly one shows you where the bigger players have been doing business.\n\nWhen a daily edge lines up with a weekly edge, the level matters more.\n\nInside weekly value, expect rotation. Outside it, expect the auction to keep looking for a new price.",
-      "conversationId": "2137268757340831826",
-      "lang": "en",
-      "metrics": {
-        "likes": 17,
-        "retweets": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 14,
-        "views": 743
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HakammxXgAAcTSf.jpg",
-          "width": 3200,
-          "height": 1800
-        }
-      ],
-      "fetchedAt": 1798425394973
-    },
-    {
-      "id": "2136915127031267499",
-      "url": "https://x.com/zostaff/status/2136915127031267499",
-      "authorId": "1842517662829531137",
-      "authorHandle": "zostaff",
-      "authorName": "zostaff",
-      "authorFollowersCount": 23819,
-      "authorVerified": true,
-      "createdAt": "2026-12-26T20:00:42.000Z",
-      "text": "A Complete Roadmap to Become a Quant in 2027\n\nhttps://quantleak.zip/roadmap",
-      "conversationId": "2136915127031267499",
-      "lang": "en",
-      "metrics": {
-        "likes": 11581,
-        "retweets": 1083,
-        "replies": 107,
-        "quotes": 74,
-        "bookmarks": 23922,
-        "views": 1773147
-      },
-      "urls": [
-        {
-          "shortUrl": "https://t.co/Q9i1Mw5Yfk",
-          "expandedUrl": "https://quantleak.zip/roadmap",
-          "displayUrl": "quantleak.zip/roadmap"
-        }
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HafY-VtXcAAtTMw.jpg",
-          "width": 926,
-          "height": 1200
-        }
-      ],
-      "fetchedAt": 1798425394973
-    },
-    {
-      "id": "2137050760714260549",
-      "url": "https://x.com/TritonTrades/status/2137050760714260549",
-      "authorId": "1502512803693080581",
-      "authorHandle": "TritonTrades",
-      "authorName": "Triton",
-      "authorFollowersCount": 34614,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T04:59:40.000Z",
-      "text": "this NQ stat has an 81% winrate 🤯\n\nmark out the 9:30 - 10:30 range:\n- if the high breaks first > 82% chance the low doesn't get swept\n- if the low breaks first > 79% chance the high doesn't get swept\n\ndon't use the opposite side as your DOL for the day once one side is swept\n\nproven by 3 yrs of NY data from @edgeful",
-      "conversationId": "2137050760714260549",
-      "lang": "en",
-      "metrics": {
-        "likes": 184,
-        "retweets": 16,
-        "replies": 15,
-        "quotes": 2,
-        "bookmarks": 241,
-        "views": 15532
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HahUVtwaEAAl73z.png",
-          "width": 442,
-          "height": 714
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HahUV3MbAAA4swr.jpg",
-          "width": 1837,
-          "height": 1750
-        }
-      ],
-      "fetchedAt": 1798425394973
-    },
-    {
-      "id": "2136871411105046991",
-      "url": "https://x.com/WhizzTrades/status/2136871411105046991",
-      "authorId": "1503814489581531145",
-      "authorHandle": "WhizzTrades",
-      "authorName": "Joey",
-      "authorFollowersCount": 12000,
-      "authorVerified": true,
-      "createdAt": "2026-12-26T17:07:00.000Z",
-      "text": "if you’re a day trader, I’m begging you to study these 20 charts:",
-      "conversationId": "2136871411105046991",
-      "lang": "en",
-      "metrics": {
-        "likes": 3078,
-        "retweets": 394,
-        "replies": 63,
-        "quotes": 11,
-        "bookmarks": 5167,
-        "views": 203488
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzZWIAAy1ca.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzKWEAATtHP.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJXcAAa3Fb.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzEXsAEc4oh.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJW8AEdge0.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzSXcAEYueN.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzHXEAAr8jg.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzNWcAEaoyG.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJXEAAoNHY.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzOXQAAKgIM.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzOWwAA-f5-.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzGWMAA6eSm.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJXgAAwxUP.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzSWUAAG5BF.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzQWgAATou2.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzTXQAA0QAq.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzTXcAA8Ehm.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzHXoAEFv4m.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzKWYAAzNEz.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzXXYAAw8st.jpg",
-          "width": 1366,
-          "height": 2048
-        }
-      ],
-      "fetchedAt": 1798425394973
     }
   ],
   "posts": [
@@ -586,252 +336,6 @@
     },
     {
       "index": 1,
-      "id": "2136915127031267499",
-      "role": "reply",
-      "author": "@zostaff",
-      "authorHandle": "zostaff",
-      "authorName": "zostaff",
-      "authorVerified": true,
-      "createdAt": "2026-12-26T20:00:42.000Z",
-      "url": "https://x.com/zostaff/status/2136915127031267499",
-      "text": "A Complete Roadmap to Become a Quant in 2027\n\nhttps://quantleak.zip/roadmap",
-      "urls": [
-        {
-          "shortUrl": "https://t.co/Q9i1Mw5Yfk",
-          "expandedUrl": "https://quantleak.zip/roadmap",
-          "displayUrl": "quantleak.zip/roadmap"
-        }
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HafY-VtXcAAtTMw.jpg",
-          "width": 926,
-          "height": 1200
-        }
-      ],
-      "metrics": {
-        "likes": 11581,
-        "retweets": 1083,
-        "replies": 107,
-        "quotes": 74,
-        "bookmarks": 23922,
-        "views": 1773147
-      },
-      "indentation": 0
-    },
-    {
-      "index": 2,
-      "id": "2136871411105046991",
-      "role": "reply",
-      "author": "@WhizzTrades",
-      "authorHandle": "WhizzTrades",
-      "authorName": "Joey",
-      "authorVerified": true,
-      "createdAt": "2026-12-26T17:07:00.000Z",
-      "url": "https://x.com/WhizzTrades/status/2136871411105046991",
-      "text": "if you’re a day trader, I’m begging you to study these 20 charts:",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzZWIAAy1ca.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzKWEAATtHP.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJXcAAa3Fb.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzEXsAEc4oh.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJW8AEdge0.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzSXcAEYueN.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzHXEAAr8jg.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzNWcAEaoyG.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJXEAAoNHY.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzOXQAAKgIM.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzOWwAA-f5-.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzGWMAA6eSm.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzJXgAAwxUP.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzSWUAAG5BF.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzQWgAATou2.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzTXQAA0QAq.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzTXcAA8Ehm.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzHXoAEFv4m.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzKWYAAzNEz.jpg",
-          "width": 1366,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaebUzXXYAAw8st.jpg",
-          "width": 1366,
-          "height": 2048
-        }
-      ],
-      "metrics": {
-        "likes": 3078,
-        "retweets": 394,
-        "replies": 63,
-        "quotes": 11,
-        "bookmarks": 5167,
-        "views": 203488
-      },
-      "indentation": 0
-    },
-    {
-      "index": 3,
-      "id": "2137050760714260549",
-      "role": "reply",
-      "author": "@TritonTrades",
-      "authorHandle": "TritonTrades",
-      "authorName": "Triton",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T04:59:40.000Z",
-      "url": "https://x.com/TritonTrades/status/2137050760714260549",
-      "text": "this NQ stat has an 81% winrate 🤯\n\nmark out the 9:30 - 10:30 range:\n- if the high breaks first > 82% chance the low doesn't get swept\n- if the low breaks first > 79% chance the high doesn't get swept\n\ndon't use the opposite side as your DOL for the day once one side is swept\n\nproven by 3 yrs of NY data from @edgeful",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HahUVtwaEAAl73z.png",
-          "width": 442,
-          "height": 714
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HahUV3MbAAA4swr.jpg",
-          "width": 1837,
-          "height": 1750
-        }
-      ],
-      "metrics": {
-        "likes": 184,
-        "retweets": 16,
-        "replies": 15,
-        "quotes": 2,
-        "bookmarks": 241,
-        "views": 15532
-      },
-      "indentation": 0
-    },
-    {
-      "index": 4,
-      "id": "2137268757340831826",
-      "role": "reply",
-      "author": "@hieutrades",
-      "authorHandle": "hieutrades",
-      "authorName": "Hieu",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T19:25:54.000Z",
-      "url": "https://x.com/hieutrades/status/2137268757340831826",
-      "text": "AMT Levels // The weekly value area\n\nThe daily value area is about today, while the weekly one shows you where the bigger players have been doing business.\n\nWhen a daily edge lines up with a weekly edge, the level matters more.\n\nInside weekly value, expect rotation. Outside it, expect the auction to keep looking for a new price.",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HakammxXgAAcTSf.jpg",
-          "width": 3200,
-          "height": 1800
-        }
-      ],
-      "metrics": {
-        "likes": 17,
-        "retweets": 0,
-        "replies": 0,
-        "quotes": 0,
-        "bookmarks": 14,
-        "views": 743
-      },
-      "indentation": 0
-    },
-    {
-      "index": 5,
       "id": "2137114116250800285",
       "role": "reply",
       "author": "@Rashid_alpha_",
@@ -855,7 +359,7 @@
       "indentation": 0
     },
     {
-      "index": 6,
+      "index": 2,
       "id": "2137117113500495976",
       "role": "reply",
       "author": "@amanrawatamg",
@@ -879,7 +383,7 @@
       "indentation": 0
     },
     {
-      "index": 7,
+      "index": 3,
       "id": "2137113797588648214",
       "role": "reply",
       "author": "@Taaaaantor",
@@ -903,7 +407,7 @@
       "indentation": 0
     },
     {
-      "index": 8,
+      "index": 4,
       "id": "2137123685760897280",
       "role": "reply",
       "author": "@AIBullshitGuy",
@@ -934,7 +438,7 @@
       "indentation": 0
     },
     {
-      "index": 9,
+      "index": 5,
       "id": "2137114075079524629",
       "role": "reply",
       "author": "@rowankade_",
@@ -958,7 +462,7 @@
       "indentation": 0
     },
     {
-      "index": 10,
+      "index": 6,
       "id": "2137123486925779212",
       "role": "reply",
       "author": "@someoneluan",
@@ -982,7 +486,7 @@
       "indentation": 0
     },
     {
-      "index": 11,
+      "index": 7,
       "id": "2137113932989079856",
       "role": "reply",
       "author": "@Dectricldd9",
@@ -1013,7 +517,7 @@
       "indentation": 0
     },
     {
-      "index": 12,
+      "index": 8,
       "id": "2137146357798584401",
       "role": "reply",
       "author": "@Ethan__Fang",

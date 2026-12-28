@@ -27,8 +27,8 @@
       "bookmarks": 59,
       "views": 12610
     },
-    "numPosts": 13,
-    "repliesCount": 12,
+    "numPosts": 9,
+    "repliesCount": 8,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026-12-27/threads/2137185440658489753.json",
     "firstSeenRun": "21:35",
@@ -268,130 +268,6 @@
       "urls": [],
       "media": [],
       "fetchedAt": 1798425556239
-    },
-    {
-      "id": "2137311517410300365",
-      "url": "https://x.com/godmileyy/status/2137311517410300365",
-      "authorId": "1919357594298204160",
-      "authorHandle": "godmileyy",
-      "authorName": "Miley ✮ Finbrat",
-      "authorFollowersCount": 11584,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T22:15:49.000Z",
-      "text": "I’m the cutest bully ever :p",
-      "conversationId": "2137311517410300365",
-      "lang": "en",
-      "metrics": {
-        "likes": 290,
-        "retweets": 10,
-        "replies": 8,
-        "quotes": 0,
-        "bookmarks": 58,
-        "views": 4097
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HalBfsQXwAAnoq9.jpg",
-          "width": 1294,
-          "height": 1739
-        }
-      ],
-      "fetchedAt": 1798425556239
-    },
-    {
-      "id": "2137305019804275008",
-      "url": "https://x.com/breeze_bby/status/2137305019804275008",
-      "authorId": "2023612143828905984",
-      "authorHandle": "breeze_bby",
-      "authorName": "breeze",
-      "authorFollowersCount": 16940,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T21:50:00.000Z",
-      "text": "Do u like my build?",
-      "conversationId": "2137305019804275008",
-      "lang": "en",
-      "metrics": {
-        "likes": 704,
-        "retweets": 8,
-        "replies": 30,
-        "quotes": 0,
-        "bookmarks": 142,
-        "views": 26416
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Hak7ls8XkAAbO5w.jpg",
-          "width": 1242,
-          "height": 2208
-        }
-      ],
-      "fetchedAt": 1798425556239
-    },
-    {
-      "id": "2137280015226003865",
-      "url": "https://x.com/PrincessAlexisp/status/2137280015226003865",
-      "authorId": "1986010033470210048",
-      "authorHandle": "PrincessAlexisp",
-      "authorName": "PrincessAlexis",
-      "authorFollowersCount": 11760,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T20:10:39.000Z",
-      "text": "Soft real fox fur 😍😵‍💫",
-      "conversationId": "2137280015226003865",
-      "lang": "en",
-      "metrics": {
-        "likes": 94,
-        "retweets": 8,
-        "replies": 4,
-        "quotes": 0,
-        "bookmarks": 15,
-        "views": 1652
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Hakk2E2W0AAni2W.jpg",
-          "width": 1290,
-          "height": 1643
-        }
-      ],
-      "fetchedAt": 1798425556239
-    },
-    {
-      "id": "2137279210037068120",
-      "url": "https://x.com/brattyavaa/status/2137279210037068120",
-      "authorId": "1532896593501888513",
-      "authorHandle": "brattyavaa",
-      "authorName": "Ava ❤︎⁠",
-      "authorFollowersCount": 78267,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T20:07:27.000Z",
-      "text": "I’m backkkkkk",
-      "conversationId": "2137279210037068120",
-      "lang": "en",
-      "metrics": {
-        "likes": 334,
-        "retweets": 26,
-        "replies": 11,
-        "quotes": 0,
-        "bookmarks": 28,
-        "views": 5348
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HakkHVPWAAAf1Px.jpg",
-          "width": 1152,
-          "height": 2048
-        }
-      ],
-      "fetchedAt": 1798425556239
     }
   ],
   "posts": [
@@ -420,126 +296,6 @@
     },
     {
       "index": 1,
-      "id": "2137305019804275008",
-      "role": "reply",
-      "author": "@breeze_bby",
-      "authorHandle": "breeze_bby",
-      "authorName": "breeze",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T21:50:00.000Z",
-      "url": "https://x.com/breeze_bby/status/2137305019804275008",
-      "text": "Do u like my build?",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Hak7ls8XkAAbO5w.jpg",
-          "width": 1242,
-          "height": 2208
-        }
-      ],
-      "metrics": {
-        "likes": 704,
-        "retweets": 8,
-        "replies": 30,
-        "quotes": 0,
-        "bookmarks": 142,
-        "views": 26416
-      },
-      "indentation": 0
-    },
-    {
-      "index": 2,
-      "id": "2137279210037068120",
-      "role": "reply",
-      "author": "@brattyavaa",
-      "authorHandle": "brattyavaa",
-      "authorName": "Ava ❤︎⁠",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T20:07:27.000Z",
-      "url": "https://x.com/brattyavaa/status/2137279210037068120",
-      "text": "I’m backkkkkk",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HakkHVPWAAAf1Px.jpg",
-          "width": 1152,
-          "height": 2048
-        }
-      ],
-      "metrics": {
-        "likes": 334,
-        "retweets": 26,
-        "replies": 11,
-        "quotes": 0,
-        "bookmarks": 28,
-        "views": 5348
-      },
-      "indentation": 0
-    },
-    {
-      "index": 3,
-      "id": "2137311517410300365",
-      "role": "reply",
-      "author": "@godmileyy",
-      "authorHandle": "godmileyy",
-      "authorName": "Miley ✮ Finbrat",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T22:15:49.000Z",
-      "url": "https://x.com/godmileyy/status/2137311517410300365",
-      "text": "I’m the cutest bully ever :p",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HalBfsQXwAAnoq9.jpg",
-          "width": 1294,
-          "height": 1739
-        }
-      ],
-      "metrics": {
-        "likes": 290,
-        "retweets": 10,
-        "replies": 8,
-        "quotes": 0,
-        "bookmarks": 58,
-        "views": 4097
-      },
-      "indentation": 0
-    },
-    {
-      "index": 4,
-      "id": "2137280015226003865",
-      "role": "reply",
-      "author": "@PrincessAlexisp",
-      "authorHandle": "PrincessAlexisp",
-      "authorName": "PrincessAlexis",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T20:10:39.000Z",
-      "url": "https://x.com/PrincessAlexisp/status/2137280015226003865",
-      "text": "Soft real fox fur 😍😵‍💫",
-      "urls": [],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Hakk2E2W0AAni2W.jpg",
-          "width": 1290,
-          "height": 1643
-        }
-      ],
-      "metrics": {
-        "likes": 94,
-        "retweets": 8,
-        "replies": 4,
-        "quotes": 0,
-        "bookmarks": 15,
-        "views": 1652
-      },
-      "indentation": 0
-    },
-    {
-      "index": 5,
       "id": "2137186387556516165",
       "role": "reply",
       "author": "@pan_python9527",
@@ -563,7 +319,7 @@
       "indentation": 0
     },
     {
-      "index": 6,
+      "index": 2,
       "id": "2137217741853773883",
       "role": "reply",
       "author": "@EvanMaranzano",
@@ -587,7 +343,7 @@
       "indentation": 0
     },
     {
-      "index": 7,
+      "index": 3,
       "id": "2137259989383434436",
       "role": "reply",
       "author": "@arindam_qed",
@@ -611,7 +367,7 @@
       "indentation": 0
     },
     {
-      "index": 8,
+      "index": 4,
       "id": "2137197401458753677",
       "role": "reply",
       "author": "@deeponailabs",
@@ -635,7 +391,7 @@
       "indentation": 0
     },
     {
-      "index": 9,
+      "index": 5,
       "id": "2137196352342053339",
       "role": "reply",
       "author": "@JoshiOnChain",
@@ -659,7 +415,7 @@
       "indentation": 0
     },
     {
-      "index": 10,
+      "index": 6,
       "id": "2137189298336067884",
       "role": "reply",
       "author": "@NashBriggsy",
@@ -683,7 +439,7 @@
       "indentation": 0
     },
     {
-      "index": 11,
+      "index": 7,
       "id": "2137356514050355289",
       "role": "reply",
       "author": "@OlegBuryakArma",
@@ -707,7 +463,7 @@
       "indentation": 0
     },
     {
-      "index": 12,
+      "index": 8,
       "id": "2137191790252114295",
       "role": "reply",
       "author": "@lyjxhxn",

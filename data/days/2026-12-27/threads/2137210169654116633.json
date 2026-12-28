@@ -27,8 +27,8 @@
       "bookmarks": 611,
       "views": 28809
     },
-    "numPosts": 19,
-    "repliesCount": 12,
+    "numPosts": 16,
+    "repliesCount": 9,
     "selfThreadCount": 6,
     "threadPath": "data/days/2026-12-27/threads/2137210169654116633.json",
     "firstSeenRun": "21:35",
@@ -502,116 +502,6 @@
       "urls": [],
       "media": [],
       "fetchedAt": 1798425568527
-    },
-    {
-      "id": "2137124310443786681",
-      "url": "https://x.com/pulse_petal/status/2137124310443786681",
-      "authorId": "2029329494667083776",
-      "authorHandle": "pulse_petal",
-      "authorName": "Heather",
-      "authorFollowersCount": 400,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T09:51:56.000Z",
-      "text": "BREAKING:\n\n$ANT caught fingerprinting customer's machines. Including what companies their machines are sitting in.\n\nOver 120 different attributes are collected. This is not good.",
-      "conversationId": "2137124310443786681",
-      "quotedPostId": "2137028909870858703",
-      "quotedPost": {
-        "id": "2137028909870858703",
-        "url": "https://x.com/WildVariable01/status/2137028909870858703",
-        "authorId": "2103499395375452160",
-        "authorHandle": "WildVariable01",
-        "authorName": "野生变量",
-        "authorFollowersCount": 12102,
-        "authorVerified": true,
-        "createdAt": "2026-12-27T03:32:50.000Z",
-        "text": "去他妈的，Anthropic ！！！\n\nClaude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。\n\n以下是目前公开披露的具体采集和检查项目。\n\n一、地理位置与语言\n\n1. 系统语言\n2. 系统国家及地区设置\n3. 系统时区\n4. 系统时间同步配置（NTP）\n\n二、设备唯一标识\n\n5. Windows MachineGuid\n6. Windows SQM MachineId\n7. Windows 产品 ID\n8. Windows 安装日期\n9. 硬件配置文件 GUID\n10. 系统开机 ID\n11. TPM 背书公钥\n12. TPM 存储根公钥\n13. 本地持久化随机标识\n14. 硬件密钥公钥及签名\n\n三、电脑硬件信息\n\n15. CPU 型号\n16. CPU 架构\n17. CPU 核心数量\n18. CPU 修订版本\n19. CPU 拓扑结构\n20. 内存容量\n21. 显卡厂商\n22. 显卡设备 ID\n23. 显卡驱动版本\n24. 硬盘型号\n25. 用户主目录所在磁盘容量\n26. 主板信息\n27. BIOS 厂商\n28. BIOS 型号\n29. ACPI 固件信息\n30. SMBIOS 固件信息\n31. 显示器参数\n32. 音频设备信息\n\n四、网络与代理信息\n\n33. 本地网络接口\n34. 本机 IP 地址表\n35. 本地正在监听的 TCP 端口\n36. DNS 配置\n37. 系统代理设置\n38. 代理解析结果\n39. Clash 代理特征\n40. Sing-box 代理特征\n41. 系统 TLS 证书环境\n42. 是否存在非公共根证书\n43. Hosts 文件是否修改了指定域名的解析\n44. 远程桌面服务状态（RDP）\n45. SSH 服务状态\n46. Windows 域加入状态\n47. Azure AD 加入状态\n\n五、用户操作行为\n\n48. 5 秒内键盘操作次数\n49. 5 秒内鼠标操作次数\n50. 电脑开机时长\n51. 电脑空闲时长分档\n52. 当前是否锁屏\n53. 当前是否使用电池供电\n54. 当前是否为远程会话\n55. Windows 会话类型\n56. 本机用户名\n57. 管理员用户名\n58. 系统环境变量\n59. 当前用户权限\n60. 用户所属权限组\n\n六、Windows 系统及安全状态\n\n61. 操作系统版本\n62. 操作系统构建号\n63. Windows 是否激活\n64. Windows 许可状态\n65. KMS 激活相关信息\n66. Windows 开发者模式\n67. Windows Insider 状态\n68. Secure Boot 安全启动状态\n69. TPM 安全芯片状态\n70. BitLocker 磁盘加密状态\n71. Windows Defender 服务状态\n72. Defender 实时防护状态\n73. Defender 防篡改状态\n74. Defender 病毒库签名状态\n75. 第三方安全软件信息\n76. Windows 安全中心提供程序\n77. 系统代码完整性策略\n78. 系统测试签名状态\n\n七、虚拟机及云服务器环境\n\n79. VMware 特征\n80. VirtualBox 特征\n81. QEMU 特征\n82. Parallels 特征\n83. Xen 特征\n84. AWS 云服务器特征\n85. Google Cloud 云服务器特征\n86. Azure 云服务器特征\n87. Hypervisor 虚拟化标记\n88. 沙箱运行环境特征\n\n八、客户端及运行环境\n\n89. Claude 客户端版本\n90. 客户端安装渠道\n91. 客户端构建距今时长\n92. 客户端启动耗时\n93. 是否开机自启动\n94. 是否以管理员权限运行\n95. 是否开启 GPU 硬件加速\n96. 是否开启开发者工具\n97. 是否存在调试器\n98. 客户端启动命令行参数\n99. 当前进程已加载的 DLL 模块\n100. 客户端数据目录完整路径\n101. 是否使用非默认数据目录\n102. 本地安全存储方式\n103. Node.js 版本\n104. Electron 版本\n105. 是否存在代码注入特征\n106. 是否存在 Hook 工具特征\n107. 是否存在无界面运行特征\n108. 是否存在网络重定向工具特征\n109. 是否存在系统时间伪造工具特征\n\n九、Claude Code 命令行版（CLI）\n\n命令行版还有另一套数据采集逻辑。\n\n110. 设备 ID\n111. 账号 ID\n112. 会话 ID\n113. 登录邮箱（部分场景）\n114. 订阅类型\n115. 当前工作目录完整路径\n116. Shell 类型\n117. 终端类型\n118. 包管理器\n119. 进程 CPU 占用\n120. 进程内存占用\n121. Git 当前分支\n122. Git 用户名\n123. Git 改动文件\n124. Git 最近提交记录\n125. Git 当前提交信息\n126. Git 仓库地址的哈希值\n127. 自定义服务地址的域名\n128. 网关软件类型\n\nGitHub 开源项目：\n\nhttps://github.com/LiteLoaderCC/LiteloaderCC",
-        "conversationId": "2137028909870858703",
-        "lang": "zh",
-        "metrics": {
-          "likes": 5388,
-          "retweets": 794,
-          "replies": 209,
-          "quotes": 292,
-          "bookmarks": 3711,
-          "views": 841698
-        },
-        "urls": [
-          {
-            "shortUrl": "https://t.co/U8fXP6A0Tp",
-            "expandedUrl": "https://github.com/LiteLoaderCC/LiteloaderCC",
-            "displayUrl": "github.com/LiteLoaderCC/L…"
-          }
-        ],
-        "media": [],
-        "fetchedAt": 1798425568527
-      },
-      "lang": "en",
-      "metrics": {
-        "likes": 5190,
-        "retweets": 546,
-        "replies": 84,
-        "quotes": 78,
-        "bookmarks": 1357,
-        "views": 531333
-      },
-      "urls": [],
-      "media": [],
-      "fetchedAt": 1798425568527
-    },
-    {
-      "id": "2136923689232855137",
-      "url": "https://x.com/trq212/status/2136923689232855137",
-      "authorId": "352806502",
-      "authorHandle": "trq212",
-      "authorName": "Thariq",
-      "authorFollowersCount": 445986,
-      "authorVerified": true,
-      "createdAt": "2026-12-26T20:34:44.000Z",
-      "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
-      "conversationId": "2136923689232855137",
-      "lang": "en",
-      "metrics": {
-        "likes": 20645,
-        "retweets": 892,
-        "replies": 411,
-        "quotes": 272,
-        "bookmarks": 29254,
-        "views": 1297925
-      },
-      "urls": [],
-      "media": [],
-      "fetchedAt": 1798425568527
-    },
-    {
-      "id": "2137165745285153208",
-      "url": "https://x.com/yasirahmadnoori/status/2137165745285153208",
-      "authorId": "1466093882282844165",
-      "authorHandle": "yasirahmadnoori",
-      "authorName": "Yasir",
-      "authorFollowersCount": 6229,
-      "authorVerified": true,
-      "createdAt": "2026-12-27T12:36:34.000Z",
-      "text": "Unslopping a vibecoded dashboard",
-      "conversationId": "2137165745285153208",
-      "lang": "en",
-      "metrics": {
-        "likes": 8046,
-        "retweets": 267,
-        "replies": 130,
-        "quotes": 21,
-        "bookmarks": 9048,
-        "views": 810159
-      },
-      "urls": [],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137165251992756224/vid/avc1/1546x1546/mTyWCOkIRdWbeKha.mp4?tag=29",
-          "width": 1546,
-          "height": 1546
-        }
-      ],
-      "fetchedAt": 1798425568527
     }
   ],
   "posts": [
@@ -818,91 +708,6 @@
     },
     {
       "index": 7,
-      "id": "2136923689232855137",
-      "role": "reply",
-      "author": "@trq212",
-      "authorHandle": "trq212",
-      "authorName": "Thariq",
-      "authorVerified": true,
-      "createdAt": "2026-12-26T20:34:44.000Z",
-      "url": "https://x.com/trq212/status/2136923689232855137",
-      "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
-      "urls": [],
-      "media": [],
-      "metrics": {
-        "likes": 20645,
-        "retweets": 892,
-        "replies": 411,
-        "quotes": 272,
-        "bookmarks": 29254,
-        "views": 1297925
-      },
-      "indentation": 0
-    },
-    {
-      "index": 8,
-      "id": "2137165745285153208",
-      "role": "reply",
-      "author": "@yasirahmadnoori",
-      "authorHandle": "yasirahmadnoori",
-      "authorName": "Yasir",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T12:36:34.000Z",
-      "url": "https://x.com/yasirahmadnoori/status/2137165745285153208",
-      "text": "Unslopping a vibecoded dashboard",
-      "urls": [],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137165251992756224/vid/avc1/1546x1546/mTyWCOkIRdWbeKha.mp4?tag=29",
-          "width": 1546,
-          "height": 1546
-        }
-      ],
-      "metrics": {
-        "likes": 8046,
-        "retweets": 267,
-        "replies": 130,
-        "quotes": 21,
-        "bookmarks": 9048,
-        "views": 810159
-      },
-      "indentation": 0
-    },
-    {
-      "index": 9,
-      "id": "2137124310443786681",
-      "role": "reply",
-      "author": "@pulse_petal",
-      "authorHandle": "pulse_petal",
-      "authorName": "Heather",
-      "authorVerified": true,
-      "createdAt": "2026-12-27T09:51:56.000Z",
-      "url": "https://x.com/pulse_petal/status/2137124310443786681",
-      "text": "BREAKING:\n\n$ANT caught fingerprinting customer's machines. Including what companies their machines are sitting in.\n\nOver 120 different attributes are collected. This is not good.",
-      "urls": [],
-      "media": [],
-      "quotedPost": {
-        "id": "2137028909870858703",
-        "url": "https://x.com/WildVariable01/status/2137028909870858703",
-        "authorHandle": "WildVariable01",
-        "authorName": "野生变量",
-        "createdAt": "2026-12-27T03:32:50.000Z",
-        "text": "去他妈的，Anthropic ！！！\n\nClaude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。\n\n以下是目前公开披露的具体采集和检查项目。\n\n一、地理位置与语言\n\n1. 系统语言\n2. 系统国家及地区设置\n3. 系统时区\n4. 系统时间同步配置（NTP）\n\n二、设备唯一标识\n\n5. Windows MachineGuid\n6. Windows SQM MachineId\n7. Windows 产品 ID\n8. Windows 安装日期\n9. 硬件配置文件 GUID\n10. 系统开机 ID\n11. TPM 背书公钥\n12. TPM 存储根公钥\n13. 本地持久化随机标识\n14. 硬件密钥公钥及签名\n\n三、电脑硬件信息\n\n15. CPU 型号\n16. CPU 架构\n17. CPU 核心数量\n18. CPU 修订版本\n19. CPU 拓扑结构\n20. 内存容量\n21. 显卡厂商\n22. 显卡设备 ID\n23. 显卡驱动版本\n24. 硬盘型号\n25. 用户主目录所在磁盘容量\n26. 主板信息\n27. BIOS 厂商\n28. BIOS 型号\n29. ACPI 固件信息\n30. SMBIOS 固件信息\n31. 显示器参数\n32. 音频设备信息\n\n四、网络与代理信息\n\n33. 本地网络接口\n34. 本机 IP 地址表\n35. 本地正在监听的 TCP 端口\n36. DNS 配置\n37. 系统代理设置\n38. 代理解析结果\n39. Clash 代理特征\n40. Sing-box 代理特征\n41. 系统 TLS 证书环境\n42. 是否存在非公共根证书\n43. Hosts 文件是否修改了指定域名的解析\n44. 远程桌面服务状态（RDP）\n45. SSH 服务状态\n46. Windows 域加入状态\n47. Azure AD 加入状态\n\n五、用户操作行为\n\n48. 5 秒内键盘操作次数\n49. 5 秒内鼠标操作次数\n50. 电脑开机时长\n51. 电脑空闲时长分档\n52. 当前是否锁屏\n53. 当前是否使用电池供电\n54. 当前是否为远程会话\n55. Windows 会话类型\n56. 本机用户名\n57. 管理员用户名\n58. 系统环境变量\n59. 当前用户权限\n60. 用户所属权限组\n\n六、Windows 系统及安全状态\n\n61. 操作系统版本\n62. 操作系统构建号\n63. Windows 是否激活\n64. Windows 许可状态\n65. KMS 激活相关信息\n66. Windows 开发者模式\n67. Windows Insider 状态\n68. Secure Boot 安全启动状态\n69. TPM 安全芯片状态\n70. BitLocker 磁盘加密状态\n71. Windows Defender 服务状态\n72. Defender 实时防护状态\n73. Defender 防篡改状态\n74. Defender 病毒库签名状态\n75. 第三方安全软件信息\n76. Windows 安全中心提供程序\n77. 系统代码完整性策略\n78. 系统测试签名状态\n\n七、虚拟机及云服务器环境\n\n79. VMware 特征\n80. VirtualBox 特征\n81. QEMU 特征\n82. Parallels 特征\n83. Xen 特征\n84. AWS 云服务器特征\n85. Google Cloud 云服务器特征\n86. Azure 云服务器特征\n87. Hypervisor 虚拟化标记\n88. 沙箱运行环境特征\n\n八、客户端及运行环境\n\n89. Claude 客户端版本\n90. 客户端安装渠道\n91. 客户端构建距今时长\n92. 客户端启动耗时\n93. 是否开机自启动\n94. 是否以管理员权限运行\n95. 是否开启 GPU 硬件加速\n96. 是否开启开发者工具\n97. 是否存在调试器\n98. 客户端启动命令行参数\n99. 当前进程已加载的 DLL 模块\n100. 客户端数据目录完整路径\n101. 是否使用非默认数据目录\n102. 本地安全存储方式\n103. Node.js 版本\n104. Electron 版本\n105. 是否存在代码注入特征\n106. 是否存在 Hook 工具特征\n107. 是否存在无界面运行特征\n108. 是否存在网络重定向工具特征\n109. 是否存在系统时间伪造工具特征\n\n九、Claude Code 命令行版（CLI）\n\n命令行版还有另一套数据采集逻辑。\n\n110. 设备 ID\n111. 账号 ID\n112. 会话 ID\n113. 登录邮箱（部分场景）\n114. 订阅类型\n115. 当前工作目录完整路径\n116. Shell 类型\n117. 终端类型\n118. 包管理器\n119. 进程 CPU 占用\n120. 进程内存占用\n121. Git 当前分支\n122. Git 用户名\n123. Git 改动文件\n124. Git 最近提交记录\n125. Git 当前提交信息\n126. Git 仓库地址的哈希值\n127. 自定义服务地址的域名\n128. 网关软件类型\n\nGitHub 开源项目：\n\nhttps://github.com/LiteLoaderCC/LiteloaderCC",
-        "media": []
-      },
-      "metrics": {
-        "likes": 5190,
-        "retweets": 546,
-        "replies": 84,
-        "quotes": 78,
-        "bookmarks": 1357,
-        "views": 531333
-      },
-      "indentation": 0
-    },
-    {
-      "index": 10,
       "id": "2137239678713548801",
       "role": "reply",
       "author": "@markfenner",
@@ -926,7 +731,7 @@
       "indentation": 0
     },
     {
-      "index": 11,
+      "index": 8,
       "id": "2137282972525211834",
       "role": "reply",
       "author": "@ItsCuthulhu",
@@ -950,7 +755,7 @@
       "indentation": 1
     },
     {
-      "index": 12,
+      "index": 9,
       "id": "2137332320923455782",
       "role": "reply",
       "author": "@gralzy",
@@ -974,7 +779,7 @@
       "indentation": 0
     },
     {
-      "index": 13,
+      "index": 10,
       "id": "2137337970390868378",
       "role": "reply",
       "author": "@0x6851",
@@ -998,7 +803,7 @@
       "indentation": 0
     },
     {
-      "index": 14,
+      "index": 11,
       "id": "2137286901786653092",
       "role": "reply",
       "author": "@Ezenitin_99",
@@ -1022,7 +827,7 @@
       "indentation": 0
     },
     {
-      "index": 15,
+      "index": 12,
       "id": "2137298539164348664",
       "role": "reply",
       "author": "@MrLobler",
@@ -1046,7 +851,7 @@
       "indentation": 0
     },
     {
-      "index": 16,
+      "index": 13,
       "id": "2137311907727941950",
       "role": "reply",
       "author": "@farrahsdadruns",
@@ -1070,7 +875,7 @@
       "indentation": 0
     },
     {
-      "index": 17,
+      "index": 14,
       "id": "2137353166391800238",
       "role": "reply",
       "author": "@CydeWeys",
@@ -1094,7 +899,7 @@
       "indentation": 0
     },
     {
-      "index": 18,
+      "index": 15,
       "id": "2137361378516087191",
       "role": "reply",
       "author": "@ItsCuthulhu",
