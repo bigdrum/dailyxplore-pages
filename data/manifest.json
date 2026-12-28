@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "siteTitle": "DailyXplore",
-  "generatedAt": "2026-12-28T02:35:41.322Z",
-  "latestDate": "2026-12-27",
+  "generatedAt": "2026-12-28T19:10:29.580Z",
+  "latestDate": "2026-12-28",
   "dates": [
+    "2026-12-28",
     "2026-12-27"
   ],
   "topics": [
@@ -11,19 +12,19 @@
       "slug": "agentic-game-making",
       "title": "Agentic Game Making",
       "shortTitle": "Game Making",
-      "description": "AI agents building playable games, 3D engines, shaders, assets, and autonomous game-dev workflows."
+      "description": "AI agents building playable games, 3D engines, shaders, assets, and autonomous game-dev workflows (EN + 中文)."
     },
     {
       "slug": "agentic-software-engineering",
       "title": "Agentic Software Engineering",
       "shortTitle": "Software Eng",
-      "description": "Coding agents, harnesses, MCP/skills, subagent workflows, benchmarks, and lessons from shipping software with AI agents."
+      "description": "Coding agents, harnesses, MCP/skills, subagent workflows, benchmarks, and lessons from shipping software with AI agents (EN + 中文)."
     },
     {
       "slug": "agentic-trading",
       "title": "Agentic Trading",
       "shortTitle": "Trading",
-      "description": "Autonomous trading agents, LLM quant research, Polymarket/crypto/equities bots, backtesting, and market-microstructure experiments."
+      "description": "Autonomous trading agents, LLM quant research, Polymarket/crypto/equities bots, backtesting, and market-microstructure experiments (EN + 中文)."
     }
   ]
 }

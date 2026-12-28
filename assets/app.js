@@ -1,94 +1,98 @@
-var e={manifest:null,dayIndex:null,date:"",topic:"all",threadId:null,opOnly:!1},c=document.getElementById("app"),y=document.getElementById("topic-tabs"),T=document.getElementById("date-controls"),k=document.getElementById("header-meta"),I=document.getElementById("brand-link");function a(t){return t.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;")}function p(t){if(t===void 0||Number.isNaN(t))return"0";if(t>=1e6)return`${(t/1e6).toFixed(1).replace(/\.0$/,"")}M`;if(t>=1e3)return`${(t/1e3).toFixed(1).replace(/\.0$/,"")}k`;return String(t)}function w(t){let s=Date.parse(t);if(Number.isNaN(s))return t;let n=Math.max(0,Math.floor((Date.now()-s)/1e3));if(n<60)return`${n}s ago`;let l=Math.floor(n/60);if(l<60)return`${l}m ago`;let o=Math.floor(l/60);if(o<48)return`${o}h ago`;return`${Math.floor(o/24)}d ago`}function g(t){let s=new Date(t);if(Number.isNaN(s.getTime()))return t;return s.toLocaleString(void 0,{month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})}function x(t){try{return new URL(t).hostname.replace(/^www\./,"")}catch{return t}}function E(t,s){let n=new Map(s.map((o)=>[o.shortUrl,o]));return a(t).replace(/https?:\/\/[^\s<]+/g,(o)=>{let d=n.get(o),i=d?.expandedUrl??o,r=d?.displayUrl??o;return`<a href="${a(i)}" target="_blank" rel="noopener">${a(r)}</a>`})}async function m(t){let s=await fetch(t,{cache:"no-cache"});if(!s.ok)throw Error(`HTTP ${s.status} loading ${t}`);return await s.json()}function L(){let t=new URLSearchParams(window.location.search);return{date:t.get("date")??"",topic:t.get("topic")??"all",threadId:t.get("t")}}function h(t){let s=new URLSearchParams,n=t.date??e.date,l=t.topic??e.topic,o=t.threadId===void 0?e.threadId:t.threadId;if(n&&e.manifest&&n!==e.manifest.latestDate)s.set("date",n);if(l&&l!=="all")s.set("topic",l);if(o){if(n)s.set("date",n);s.set("t",o)}let d=s.toString();return d?`?${d}`:"./"}function f(t){let s=h(t);window.history.pushState({},"",s),v()}function H(){if(!e.manifest||!e.dayIndex)return;let t=e.dayIndex.runs.length>0?`runs: ${e.dayIndex.runs.join(", ")}`:"";k.textContent=`${e.dayIndex.date}${t?` · ${t}`:""}`;let s=e.dayIndex.topics.reduce((i,r)=>i+r.items.length,0),n=[`<a class="tab-btn ${e.topic==="all"&&!e.threadId?"active":""}" href="${h({topic:"all",threadId:null})}" data-nav-topic="all">All <span class="tab-count">${s}</span></a>`];for(let i of e.dayIndex.topics){let r=e.topic===i.slug&&!e.threadId;n.push(`<a class="tab-btn ${r?"active":""}" href="${h({topic:i.slug,threadId:null})}" data-nav-topic="${a(i.slug)}">${a(i.shortTitle||i.title)} <span class="tab-count">${i.items.length}</span></a>`)}y.innerHTML=n.join(""),y.querySelectorAll("a[data-nav-topic]").forEach((i)=>{i.addEventListener("click",(r)=>{if(r.metaKey||r.ctrlKey||r.shiftKey)return;r.preventDefault(),f({topic:i.dataset.navTopic??"all",threadId:null})})});let o=e.manifest.dates.map((i,r)=>{let u=r===0?`${i} (Latest)`:i;return`<option value="${a(i)}" ${i===e.date?"selected":""}>${a(u)}</option>`}).join("");T.innerHTML=`<select class="date-select" id="date-select" aria-label="Select date">${o}</select>`;let d=document.getElementById("date-select");d?.addEventListener("change",()=>{f({date:d.value,threadId:null})})}function M(t,s){let n=h({date:e.date,topic:e.topic,threadId:t.id}),l=s?`<span class="badge">${a(t.topicTitle)}</span>`:"",o=t.hasArticle?'<span class="badge badge-article">Article</span>':"",d=t.reason?`<span class="badge badge-reason">${a(t.reason)}</span>`:"",i=t.refUrl?`<a class="ref-domain" href="${a(t.refUrl)}" target="_blank" rel="noopener">(${a(x(t.refUrl))})</a>`:"",r=t.pic?`<img class="item-thumb" src="${a(t.pic)}" alt="" loading="lazy" />`:"";return`
+function r(t){return t.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;")}function p(t){let e=r(t),n=[];return e=e.replace(/`([^`]+)`/g,(a,i)=>{let o=n.length;return n.push(`<code>${i}</code>`),`\x00CODE${o}\x00`}),e=e.replace(/!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)/g,(a,i,o)=>`<a href="${o}" target="_blank" rel="noopener"><img class="article-img" src="${o}" alt="${i}" loading="lazy" /></a>`),e=e.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,(a,i,o)=>`<a href="${o}" target="_blank" rel="noopener">${i}</a>`),e=e.replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>"),e=e.replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s).,!?:;]|$)/g,"$1<em>$2</em>"),e=e.replace(/(^|[\s(>])(https?:\/\/[^\s<)]+)/g,(a,i,o)=>`${i}<a href="${o}" target="_blank" rel="noopener">${o}</a>`),e=e.replace(/\u0000CODE(\d+)\u0000/g,(a,i)=>n[Number(i)]??""),e}function k(t){let e=t.replace(/\r\n/g,`
+`).split(`
+`),n=[],a=0;while(a<e.length){let o=e[a].trim();if(!o){a++;continue}if(o.startsWith("```")){let c=[];a++;while(a<e.length&&!e[a].trim().startsWith("```"))c.push(e[a]),a++;if(a<e.length)a++;n.push(`<pre class="article-pre"><code>${r(c.join(`
+`))}</code></pre>`);continue}if(/^(-{3,}|\*{3,}|_{3,})$/.test(o)){n.push("<hr />"),a++;continue}let d=o.match(/^(#{1,4})\s+(.+)$/);if(d){let c=Math.min(d[1].length+1,5);n.push(`<h${c}>${p(d[2])}</h${c}>`),a++;continue}if(o.startsWith(">")){let c=[];while(a<e.length&&e[a].trim().startsWith(">"))c.push(e[a].trim().replace(/^>\s?/,"")),a++;n.push(`<blockquote>${c.map(p).join("<br />")}</blockquote>`);continue}if(o.includes("|")&&a+1<e.length&&/^\s*\|?[\s:-]+\|[\s|:-]*$/.test(e[a+1])){let c=(g)=>g.trim().replace(/^\||\|$/g,"").split("|").map((y)=>y.trim()),m=c(o);a+=2;let T=[];while(a<e.length&&e[a].trim().includes("|"))T.push(c(e[a])),a++;let H=`<thead><tr>${m.map((g)=>`<th>${p(g)}</th>`).join("")}</tr></thead>`,_=`<tbody>${T.map((g)=>`<tr>${g.map((y)=>`<td>${p(y)}</td>`).join("")}</tr>`).join("")}</tbody>`;n.push(`<div class="article-table-wrap"><table>${H}${_}</table></div>`);continue}if(/^[-*•]\s+/.test(o)){let c=[];while(a<e.length&&/^[-*•]\s+/.test(e[a].trim()))c.push(e[a].trim().replace(/^[-*•]\s+/,"")),a++;n.push(`<ul>${c.map((m)=>`<li>${p(m)}</li>`).join("")}</ul>`);continue}if(/^\d+[.)]\s+/.test(o)){let c=[];while(a<e.length&&/^\d+[.)]\s+/.test(e[a].trim()))c.push(e[a].trim().replace(/^\d+[.)]\s+/,"")),a++;n.push(`<ol>${c.map((m)=>`<li>${p(m)}</li>`).join("")}</ol>`);continue}let l=[];while(a<e.length&&e[a].trim()!==""&&!e[a].trim().startsWith("```")&&!/^#{1,4}\s+/.test(e[a].trim())&&!e[a].trim().startsWith(">")&&!/^[-*•]\s+/.test(e[a].trim())&&!/^\d+[.)]\s+/.test(e[a].trim())&&!/^(-{3,}|\*{3,}|_{3,})$/.test(e[a].trim()))l.push(e[a].trim()),a++;n.push(`<p>${l.map(p).join("<br />")}</p>`)}return n.join(`
+`)}var s={manifest:null,dayIndex:null,date:"",topic:"all",threadId:null,opOnly:!1},u=document.getElementById("app"),w=document.getElementById("topic-tabs"),P=document.getElementById("date-controls"),A=document.getElementById("header-meta"),L=document.getElementById("brand-link");function h(t){if(t===void 0||Number.isNaN(t))return"0";if(t>=1e6)return`${(t/1e6).toFixed(1).replace(/\.0$/,"")}M`;if(t>=1e3)return`${(t/1e3).toFixed(1).replace(/\.0$/,"")}k`;return String(t)}function D(t){let e=Date.parse(t);if(Number.isNaN(e))return t;let n=Math.max(0,Math.floor((Date.now()-e)/1e3));if(n<60)return`${n}s ago`;let a=Math.floor(n/60);if(a<60)return`${a}m ago`;let i=Math.floor(a/60);if(i<48)return`${i}h ago`;return`${Math.floor(i/24)}d ago`}function I(t){let e=new Date(t);if(Number.isNaN(e.getTime()))return t;return e.toLocaleString(void 0,{month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"})}function M(t){try{return new URL(t).hostname.replace(/^www\./,"")}catch{return t}}function j(t,e){let n=new Map(e.map((i)=>[i.shortUrl,i]));return r(t).replace(/https?:\/\/[^\s<]+/g,(i)=>{let o=n.get(i),d=o?.expandedUrl??i,l=o?.displayUrl??i;return`<a href="${r(d)}" target="_blank" rel="noopener">${r(l)}</a>`})}async function b(t){let e=await fetch(t,{cache:"no-cache"});if(!e.ok)throw Error(`HTTP ${e.status} loading ${t}`);return await e.json()}function O(){let t=new URLSearchParams(window.location.search);return{date:t.get("date")??"",topic:t.get("topic")??"all",threadId:t.get("t")}}function f(t){let e=new URLSearchParams,n=t.date??s.date,a=t.topic??s.topic,i=t.threadId===void 0?s.threadId:t.threadId;if(n&&s.manifest&&n!==s.manifest.latestDate)e.set("date",n);if(a&&a!=="all")e.set("topic",a);if(i){if(n)e.set("date",n);e.set("t",i)}let o=e.toString();return o?`?${o}`:"./"}function v(t){let e=f(t);window.history.pushState({},"",e),x()}function S(){if(!s.manifest||!s.dayIndex)return;let t=s.dayIndex.runs.length>0?`runs: ${s.dayIndex.runs.join(", ")}`:"";A.textContent=`${s.dayIndex.date}${t?` · ${t}`:""}`;let e=s.dayIndex.topics.reduce((d,l)=>d+l.items.length,0),n=[`<a class="tab-btn ${s.topic==="all"&&!s.threadId?"active":""}" href="${f({topic:"all",threadId:null})}" data-nav-topic="all">All <span class="tab-count">${e}</span></a>`];for(let d of s.dayIndex.topics){let l=s.topic===d.slug&&!s.threadId;n.push(`<a class="tab-btn ${l?"active":""}" href="${f({topic:d.slug,threadId:null})}" data-nav-topic="${r(d.slug)}">${r(d.shortTitle||d.title)} <span class="tab-count">${d.items.length}</span></a>`)}w.innerHTML=n.join(""),w.querySelectorAll("a[data-nav-topic]").forEach((d)=>{d.addEventListener("click",(l)=>{if(l.metaKey||l.ctrlKey||l.shiftKey)return;l.preventDefault(),v({topic:d.dataset.navTopic??"all",threadId:null})})});let i=s.manifest.dates.map((d,l)=>{let c=l===0?`${d} (Latest)`:d;return`<option value="${r(d)}" ${d===s.date?"selected":""}>${r(c)}</option>`}).join("");P.innerHTML=`<select class="date-select" id="date-select" aria-label="Select date">${i}</select>`;let o=document.getElementById("date-select");o?.addEventListener("change",()=>{v({date:o.value,threadId:null})})}function U(t,e){let n=f({date:s.date,topic:s.topic,threadId:t.id}),a=e?`<span class="badge">${r(t.topicTitle)}</span>`:"",i=t.hasArticle?'<span class="badge badge-article">Article</span>':"",o=t.reason?`<span class="badge badge-reason">${r(t.reason)}</span>`:"",d=t.refUrl?`<a class="ref-domain" href="${r(t.refUrl)}" target="_blank" rel="noopener">(${r(M(t.refUrl))})</a>`:"",l=t.pic?`<img class="item-thumb" src="${r(t.pic)}" alt="" loading="lazy" />`:"";return`
     <li class="item-row">
       <div class="item-rank">${t.rank}</div>
       <div class="item-body">
         <div class="item-title-line">
-          ${l}
-          <a class="item-title" href="${n}" data-thread-id="${a(t.id)}">${a(t.title)}</a>
+          ${a}
+          <a class="item-title" href="${n}" data-thread-id="${r(t.id)}">${r(t.title)}</a>
+          ${i}
           ${o}
           ${d}
-          ${i}
         </div>
-        ${t.summary?`<div class="item-summary">${a(t.summary)}</div>`:""}
+        ${t.summary?`<div class="item-summary">${r(t.summary)}</div>`:""}
         <div class="item-meta">
-          <span class="author">@${a(t.authorHandle)}</span>
-          <span title="${a(g(t.createdAt))}">${a(w(t.createdAt))}</span>
-          <span>❤ ${p(t.metrics.likes)}</span>
-          <span>\uD83D\uDD16 ${p(t.metrics.bookmarks)}</span>
+          <span class="author">@${r(t.authorHandle)}</span>
+          <span title="${r(I(t.createdAt))}">${r(D(t.createdAt))}</span>
+          <span>❤ ${h(t.metrics.likes)}</span>
+          <span>\uD83D\uDD16 ${h(t.metrics.bookmarks)}</span>
           <span>\uD83D\uDCAC ${t.repliesCount} replies (${t.numPosts} posts)</span>
-          <a href="${a(t.xUrl)}" target="_blank" rel="noopener">View on X ↗</a>
+          <a href="${r(t.xUrl)}" target="_blank" rel="noopener">View on X ↗</a>
         </div>
       </div>
-      ${r}
+      ${l}
     </li>
-  `}function P(t,s){let n=t.items.length===0?'<div class="state-box">No curated posts for this topic today.</div>':`<ul class="item-list">${t.items.map((l)=>M(l,s)).join("")}</ul>`;return`
+  `}function N(t,e){let n=t.items.length===0?'<div class="state-box">No curated posts for this topic today.</div>':`<ul class="item-list">${t.items.map((a)=>U(a,e)).join("")}</ul>`;return`
     <section class="topic-section">
       <div class="topic-section-header">
-        <h2 class="topic-section-title">${a(t.title)}</h2>
-        <span class="topic-section-desc">${a(t.description)}</span>
+        <h2 class="topic-section-title">${r(t.title)}</h2>
+        <span class="topic-section-desc">${r(t.description)}</span>
       </div>
       ${n}
     </section>
-  `}function A(){if(!e.dayIndex)return;document.title=`${e.manifest?.siteTitle??"DailyXplore"} — ${e.dayIndex.date}`;let t=e.topic==="all"?e.dayIndex.topics:e.dayIndex.topics.filter((s)=>s.slug===e.topic);if(t.length===0){c.innerHTML='<div class="state-box">Topic not found.</div>';return}c.innerHTML=t.map((s)=>P(s,!1)).join(""),c.querySelectorAll("a[data-thread-id]").forEach((s)=>{s.addEventListener("click",(n)=>{if(n.metaKey||n.ctrlKey||n.shiftKey)return;n.preventDefault(),f({threadId:s.dataset.threadId??null})})})}function b(t){let s=t.role==="op"||t.role==="self_thread",n=t.role==="op"?"OP":t.role==="self_thread"?`OP #${t.index+1}`:`#${t.index+1}`,l=t.role==="reply"?t.indentation*18:0,o=t.media.length>0?`<div class="media-grid">${t.media.map((r)=>{if(!r.url)return"";if(r.type==="video"||r.type==="animated_gif"||/\.mp4(?:\?|$)/i.test(r.url))return`<video controls preload="metadata" playsinline ${r.type==="animated_gif"?"loop muted":""} src="${a(r.url)}"></video>`;return`<a href="${a(r.url)}" target="_blank" rel="noopener"><img src="${a(r.url)}" alt="${a(r.altText??"")}" loading="lazy" /></a>`}).join("")}</div>`:"",d=t.article?`<div class="post-article">
-        <div class="post-article-title">${a(t.article.title)}</div>
-        <div class="post-article-body">${a(t.article.text||t.article.previewText||"")}</div>
-      </div>`:"",i=t.quotedPost?`<div class="quoted-card">
+  `}function q(){if(!s.dayIndex)return;document.title=`${s.manifest?.siteTitle??"DailyXplore"} — ${s.dayIndex.date}`;let t=s.topic==="all"?s.dayIndex.topics:s.dayIndex.topics.filter((e)=>e.slug===s.topic);if(t.length===0){u.innerHTML='<div class="state-box">Topic not found.</div>';return}u.innerHTML=t.map((e)=>N(e,!1)).join(""),u.querySelectorAll("a[data-thread-id]").forEach((e)=>{e.addEventListener("click",(n)=>{if(n.metaKey||n.ctrlKey||n.shiftKey)return;n.preventDefault(),v({threadId:e.dataset.threadId??null})})})}function E(t){let e=t.role==="op"||t.role==="self_thread",n=t.role==="op"?"OP":t.role==="self_thread"?`OP #${t.index+1}`:`#${t.index+1}`,a=t.role==="reply"?t.indentation*18:0,i=t.media.length>0?`<div class="media-grid">${t.media.map((l)=>{if(!l.url)return"";if(l.type==="video"||l.type==="animated_gif"||/\.mp4(?:\?|$)/i.test(l.url))return`<video controls preload="metadata" playsinline ${l.type==="animated_gif"?"loop muted":""} src="${r(l.url)}"></video>`;return`<a href="${r(l.url)}" target="_blank" rel="noopener"><img src="${r(l.url)}" alt="${r(l.altText??"")}" loading="lazy" /></a>`}).join("")}</div>`:"",o=t.article?`<div class="post-article">
+        <div class="post-article-title">${r(t.article.title)}</div>
+        <div class="post-article-body">${k(t.article.text||t.article.previewText||"")}</div>
+      </div>`:"",d=t.quotedPost?`<div class="quoted-card">
         <div class="quoted-header">
-          <strong>${a(t.quotedPost.authorName)}</strong> @${a(t.quotedPost.authorHandle)} ·
-          <a href="${a(t.quotedPost.url)}" target="_blank" rel="noopener">Quoted post ↗</a>
+          <strong>${r(t.quotedPost.authorName)}</strong> @${r(t.quotedPost.authorHandle)} ·
+          <a href="${r(t.quotedPost.url)}" target="_blank" rel="noopener">Quoted post ↗</a>
         </div>
-        <div class="post-text">${a(t.quotedPost.text)}</div>
+        <div class="post-text">${r(t.quotedPost.text)}</div>
       </div>`:"";return`
-    <article class="post-card role-${t.role}" style="margin-left:${l}px">
+    <article class="post-card role-${t.role}" style="margin-left:${a}px">
       <div class="post-header">
         <span class="post-floor">${n}</span>
-        ${s?'<span class="op-tag">楼主 / OP</span>':""}
-        <span class="post-author-name">${a(t.authorName)}</span>
-        <span class="post-author-handle">@${a(t.authorHandle)}</span>
-        <span class="post-time" title="${a(t.createdAt)}">${a(g(t.createdAt))}</span>
+        ${e?'<span class="op-tag">楼主 / OP</span>':""}
+        <span class="post-author-name">${r(t.authorName)}</span>
+        <span class="post-author-handle">@${r(t.authorHandle)}</span>
+        <span class="post-time" title="${r(t.createdAt)}">${r(I(t.createdAt))}</span>
       </div>
-      ${t.text?`<div class="post-text">${E(t.text,t.urls)}</div>`:""}
+      ${t.text?`<div class="post-text">${j(t.text,t.urls)}</div>`:""}
+      ${o}
       ${d}
       ${i}
-      ${o}
       <div class="post-footer">
-        <span>❤ ${p(t.metrics.likes)}</span>
-        <span>\uD83D\uDD01 ${p(t.metrics.retweets)}</span>
-        <span>\uD83D\uDD16 ${p(t.metrics.bookmarks)}</span>
-        <a href="${a(t.url)}" target="_blank" rel="noopener">Original ↗</a>
+        <span>❤ ${h(t.metrics.likes)}</span>
+        <span>\uD83D\uDD01 ${h(t.metrics.retweets)}</span>
+        <span>\uD83D\uDD16 ${h(t.metrics.bookmarks)}</span>
+        <a href="${r(t.url)}" target="_blank" rel="noopener">Original ↗</a>
       </div>
     </article>
-  `}async function D(t){c.innerHTML='<div class="state-box">Loading thread…</div>';try{let s=await m(`./data/days/${encodeURIComponent(e.date)}/threads/${encodeURIComponent(t)}.json`),{item:n}=s;document.title=`${n.title} — ${e.manifest?.siteTitle??"DailyXplore"}`;let l=s.posts.filter((r)=>r.role!=="reply"),o=s.posts.filter((r)=>r.role==="reply"),d=h({date:e.date,topic:e.topic,threadId:null}),i=()=>{let r=e.opOnly?"":o.length>0?`<div class="replies-divider">Top Replies (${o.length})</div>${o.map(b).join("")}`:'<div class="state-box">No replies captured for this tweet.</div>';c.innerHTML=`
+  `}async function C(t){u.innerHTML='<div class="state-box">Loading thread…</div>';try{let e=await b(`./data/days/${encodeURIComponent(s.date)}/threads/${encodeURIComponent(t)}.json`),{item:n}=e;document.title=`${n.title} — ${s.manifest?.siteTitle??"DailyXplore"}`;let a=e.posts.filter((l)=>l.role!=="reply"),i=e.posts.filter((l)=>l.role==="reply"),o=f({date:s.date,topic:s.topic,threadId:null}),d=()=>{let l=s.opOnly?"":i.length>0?`<div class="replies-divider">Top Replies (${i.length})</div>${i.map(E).join("")}`:'<div class="state-box">No replies captured for this tweet.</div>';u.innerHTML=`
         <div class="thread-nav">
-          <a class="btn" href="${d}" id="back-btn">← Back to ${a(e.topic==="all"?e.date:n.topicTitle)}</a>
+          <a class="btn" href="${o}" id="back-btn">← Back to ${r(s.topic==="all"?s.date:n.topicTitle)}</a>
           <div class="thread-actions">
-            <button type="button" class="btn ${e.opOnly?"active":""}" id="op-only-btn">
-              ${e.opOnly?"Showing OP Only ✓":"OP Only (只看楼主)"}
+            <button type="button" class="btn ${s.opOnly?"active":""}" id="op-only-btn">
+              ${s.opOnly?"Showing OP Only ✓":"OP Only (只看楼主)"}
             </button>
-            <a class="btn" href="${a(n.xUrl)}" target="_blank" rel="noopener">View on X ↗</a>
-            <a class="btn" href="./${a(n.threadPath)}" target="_blank" rel="noopener">Thread JSON</a>
+            <a class="btn" href="${r(n.xUrl)}" target="_blank" rel="noopener">View on X ↗</a>
+            <a class="btn" href="./${r(n.threadPath)}" target="_blank" rel="noopener">Thread JSON</a>
           </div>
         </div>
 
         <header class="thread-header">
           <div>
-            <span class="badge">${a(n.topicTitle)}</span>
-            ${n.reason?`<span class="badge badge-reason">${a(n.reason)}</span>`:""}
+            <span class="badge">${r(n.topicTitle)}</span>
+            ${n.reason?`<span class="badge badge-reason">${r(n.reason)}</span>`:""}
           </div>
-          <h1 class="thread-title">${a(n.title)}</h1>
-          ${n.summary?`<div class="thread-summary-box">${a(n.summary)}</div>`:""}
+          <h1 class="thread-title">${r(n.title)}</h1>
+          ${n.summary?`<div class="thread-summary-box">${r(n.summary)}</div>`:""}
           <div class="item-meta">
-            <span class="author">${a(n.authorName)} (@${a(n.authorHandle)})</span>
-            <span>${a(g(n.createdAt))}</span>
-            <span>❤ ${p(n.metrics.likes)}</span>
-            <span>\uD83D\uDD16 ${p(n.metrics.bookmarks)}</span>
-            <span>\uD83D\uDCAC ${o.length} replies</span>
-            ${n.refUrl?`<a href="${a(n.refUrl)}" target="_blank" rel="noopener">Link: ${a(x(n.refUrl))} ↗</a>`:""}
+            <span class="author">${r(n.authorName)} (@${r(n.authorHandle)})</span>
+            <span>${r(I(n.createdAt))}</span>
+            <span>❤ ${h(n.metrics.likes)}</span>
+            <span>\uD83D\uDD16 ${h(n.metrics.bookmarks)}</span>
+            <span>\uD83D\uDCAC ${i.length} replies</span>
+            ${n.refUrl?`<a href="${r(n.refUrl)}" target="_blank" rel="noopener">Link: ${r(M(n.refUrl))} ↗</a>`:""}
           </div>
         </header>
 
         <section class="post-list">
-          ${l.map(b).join("")}
-          ${r}
+          ${a.map(E).join("")}
+          ${l}
         </section>
-      `,document.getElementById("back-btn")?.addEventListener("click",(u)=>{if(u.metaKey||u.ctrlKey)return;u.preventDefault(),f({threadId:null})}),document.getElementById("op-only-btn")?.addEventListener("click",()=>{e.opOnly=!e.opOnly,i()})};i()}catch(s){c.innerHTML=`<div class="state-box">Failed to load thread: ${a(s.message)}</div>`}}async function v(){if(!e.manifest)e.manifest=await m("./data/manifest.json"),I.textContent=e.manifest.siteTitle||"DailyXplore";let t=L(),s=t.date&&e.manifest.dates.includes(t.date)?t.date:e.manifest.latestDate,n=!e.dayIndex||e.date!==s;if(e.date=s,e.topic=t.topic||"all",e.threadId=t.threadId,n)e.dayIndex=await m(`./data/days/${encodeURIComponent(e.date)}/index.json`);if(H(),e.threadId)await D(e.threadId);else e.opOnly=!1,A()}I.addEventListener("click",(t)=>{if(t.metaKey||t.ctrlKey||t.shiftKey)return;t.preventDefault(),f({date:e.manifest?.latestDate,topic:"all",threadId:null})});window.addEventListener("popstate",()=>{v()});v().catch((t)=>{c.innerHTML=`<div class="state-box">Could not load digest data: ${a(t.message)}</div>`});
+      `,document.getElementById("back-btn")?.addEventListener("click",(c)=>{if(c.metaKey||c.ctrlKey)return;c.preventDefault(),v({threadId:null})}),document.getElementById("op-only-btn")?.addEventListener("click",()=>{s.opOnly=!s.opOnly,d()})};d()}catch(e){u.innerHTML=`<div class="state-box">Failed to load thread: ${r(e.message)}</div>`}}async function x(){if(!s.manifest)s.manifest=await b("./data/manifest.json"),L.textContent=s.manifest.siteTitle||"DailyXplore";let t=O(),e=t.date&&s.manifest.dates.includes(t.date)?t.date:s.manifest.latestDate,n=!s.dayIndex||s.date!==e;if(s.date=e,s.topic=t.topic||"all",s.threadId=t.threadId,n)s.dayIndex=await b(`./data/days/${encodeURIComponent(s.date)}/index.json`);if(S(),s.threadId)await C(s.threadId);else s.opOnly=!1,q()}L.addEventListener("click",(t)=>{if(t.metaKey||t.ctrlKey||t.shiftKey)return;t.preventDefault(),v({date:s.manifest?.latestDate,topic:"all",threadId:null})});window.addEventListener("popstate",()=>{x()});x().catch((t)=>{u.innerHTML=`<div class="state-box">Could not load digest data: ${r(t.message)}</div>`});

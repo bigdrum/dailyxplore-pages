@@ -1,0 +1,1225 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T19:10:29.580Z",
+  "item": {
+    "id": "2137539261385826754",
+    "rank": 3,
+    "score": 87,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Tencent Hypa reuses coding agent harnesses to double robot simulation success rates",
+    "summary": "Pairs a standard coding agent harness with five robot tools to build simulation environments at scale, lifting RoboDojo-Sim and RoboTwin 2.0 scores from 34.0% to 64.7%.",
+    "reason": "benchmark & architecture",
+    "authorHandle": "TencentHunyuan",
+    "authorName": "Tencent Hy",
+    "authorVerified": true,
+    "authorFollowersCount": 63759,
+    "createdAt": "2026-12-28T13:20:48.000Z",
+    "xUrl": "https://x.com/TencentHunyuan/status/2137539261385826754",
+    "refUrl": "https://hy.tencent.com/research/hypa",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 390,
+      "retweets": 60,
+      "replies": 52,
+      "quotes": 38,
+      "bookmarks": 156,
+      "views": 34682
+    },
+    "numPosts": 19,
+    "repliesCount": 12,
+    "selfThreadCount": 6,
+    "threadPath": "data/days/2026-12-28/threads/2137539261385826754.json",
+    "firstSeenRun": "14:10",
+    "lastUpdatedRun": "14:10"
+  },
+  "focalPost": {
+    "id": "2137539261385826754",
+    "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+    "authorId": "1810933558703493120",
+    "authorHandle": "TencentHunyuan",
+    "authorName": "Tencent Hy",
+    "authorFollowersCount": 63759,
+    "authorVerified": true,
+    "createdAt": "2026-12-28T13:20:48.000Z",
+    "text": "Meet Hypa: scaling digital agents into the physical world.\n\n🤖 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot.\n🛠️ Reuse coding agent harness + 5 robot tools.\n🌍 Let coding agents build simulation environments at scale.\n\n👉 https://hy.tencent.com/research/hypa",
+    "conversationId": "2137539261385826754",
+    "lang": "en",
+    "metrics": {
+      "likes": 390,
+      "retweets": 60,
+      "replies": 52,
+      "quotes": 38,
+      "bookmarks": 156,
+      "views": 34682
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/xEwqCzxiui",
+        "expandedUrl": "https://hy.tencent.com/research/hypa",
+        "displayUrl": "hy.tencent.com/research/hypa"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137536569896730624/vid/avc1/1920x1080/cas0CkYVvfWJ7Bu5.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798485129962
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2137539263969567087",
+      "url": "https://x.com/TencentHunyuan/status/2137539263969567087",
+      "authorId": "1810933558703493120",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorFollowersCount": 63759,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:48.000Z",
+      "text": "We kept Codex and Claude Code unchanged. Five tools connect them to a robot:\n\n/spec · /status · /observe · /act · /finish\n\nAgents can call tools directly or write code to chain actions. They have to judge success from camera views.\n\nThe simulator never gives them the answer.",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 23,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 2451
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoOWzabYAAMn5d.jpg",
+          "width": 2960,
+          "height": 1236
+        }
+      ],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137539266481926408",
+      "url": "https://x.com/TencentHunyuan/status/2137539266481926408",
+      "authorId": "1810933558703493120",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorFollowersCount": 63759,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:49.000Z",
+      "text": "What information helps a robot most?\n\nOn RoboDojo, removing depth maps alone cut success by at most 25%. Removing both depth and camera calibration cut it by 48.1–86.8% for Hy4, Hy4 flash and Kimi.\n\nExtra geometry tools helped some models and hurt others.",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539263969567087",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 15,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1600
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoOin6aMAAFoXw.png",
+          "width": 3284,
+          "height": 920
+        }
+      ],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137539269371785651",
+      "url": "https://x.com/TencentHunyuan/status/2137539269371785651",
+      "authorId": "1810933558703493120",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorFollowersCount": 63759,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:50.000Z",
+      "text": "Simulation is code. So we put coding agents to work building training environments.\n\nAutoRoboTask assembles tasks from assets or reconstructs them from demonstrations. Agents write the scoring code, too. We also turn demos into multi-turn training trajectories.",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539266481926408",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 6,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 947
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoOu8qaUAEmhRP.jpg",
+          "width": 4096,
+          "height": 2304
+        }
+      ],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137539271741554919",
+      "url": "https://x.com/TencentHunyuan/status/2137539271741554919",
+      "authorId": "1810933558703493120",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorFollowersCount": 63759,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:50.000Z",
+      "text": "We post-trained Hy4 Base on 300K general agent trajectories and 100K robot trajectories.\n\nHy4 → Hy4-Hypa on held-out tasks and scenes:\n\n• RoboDojo: 24.1% → 62.3%\n• RoboTwin 2.0 C2R: 44.0% → 67.0%\n• Average: 34.0% → 64.7%\n\nMean cost per task fell from $1.28 to $0.52.",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539269371785651",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 8,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 847
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoO4tebAAA8ecg.jpg",
+          "width": 4096,
+          "height": 1182
+        }
+      ],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137539273897422889",
+      "url": "https://x.com/TencentHunyuan/status/2137539273897422889",
+      "authorId": "1810933558703493120",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorFollowersCount": 63759,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:51.000Z",
+      "text": "Can skills transfer to a different robot?\n\nWe trained on fixed-base, dual-arm tabletop tasks. RoboCasa365 uses a mobile, single-arm kitchen robot we never trained on.\n\nHy4 → Hy4-Hypa\n50 atomic tasks: 36% → 66%\n50 composite tasks: 10% → 26%\nOverall: 23% → 46%",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539271741554919",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 10,
+        "retweets": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1595
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoPB1IbkAA-NQG.jpg",
+          "width": 3280,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137539276317606139",
+      "url": "https://x.com/TencentHunyuan/status/2137539276317606139",
+      "authorId": "1810933558703493120",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorFollowersCount": 63759,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:51.000Z",
+      "text": "What if the agent can’t run code?\n\nOn RoboDojo, we removed camera calibration and depth maps, then disabled code execution. Hy4-Hypa’s lead over DeepSeek V4.1 Flash grew from 5.5 to 16.1 percentage points.\n\nNext up: testing on real robots.",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539273897422889",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 12,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 1514
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoPIlZbwAAqULR.jpg",
+          "width": 4080,
+          "height": 1986
+        }
+      ],
+      "fetchedAt": 1798485129962
+    }
+  ],
+  "replies": [
+    {
+      "id": "2137569584886796480",
+      "url": "https://x.com/sshttai/status/2137569584886796480",
+      "authorId": "2092344898439503872",
+      "authorHandle": "sshttai",
+      "authorName": "Alex | AI & Crypto",
+      "authorFollowersCount": 3022,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T15:21:17.000Z",
+      "text": "@TencentHunyuan Doubling the score in sim is cool. The real benchmark is a messy kitchen",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 57
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137554224175366553",
+      "url": "https://x.com/cai_xu77719/status/2137554224175366553",
+      "authorId": "1780787884024537088",
+      "authorHandle": "cai_xu77719",
+      "authorName": "Xuhong Huang",
+      "authorFollowersCount": 796,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:20:15.000Z",
+      "text": "@TencentHunyuan Great work! Will you consider open-source the model or the harness?",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 5,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 185
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137589026958037490",
+      "url": "https://x.com/BruceXLoop/status/2137589026958037490",
+      "authorId": "2085301682125348864",
+      "authorHandle": "BruceXLoop",
+      "authorName": "Bruce | AGI × Robotics",
+      "authorFollowersCount": 23,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T16:38:33.000Z",
+      "text": "@TencentHunyuan 能否解决开放指令操作的问题？",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 35
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137543344607928744",
+      "url": "https://x.com/vishalsingh2972/status/2137543344607928744",
+      "authorId": "1647076250782162946",
+      "authorHandle": "vishalsingh2972",
+      "authorName": "Vishal Singh",
+      "authorFollowersCount": 16941,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:37:01.000Z",
+      "text": "@TencentHunyuan TL;DR\n\nthis costs 52 cents a task compared to same work done by Claude Fable 5.2 at $66.87 😭\n\nINSANE work team 👏\n\nhttps://x.com/vishalsingh2972/status/2137542466517827925?LW=WZMtY3LDwUw1yaoVRPU&s=20",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "quotedPostId": "2137542466517827925",
+      "quotedPost": {
+        "id": "2137542466517827925",
+        "url": "https://x.com/vishalsingh2972/status/2137542466517827925",
+        "authorId": "1647076250782162946",
+        "authorHandle": "vishalsingh2972",
+        "authorName": "Vishal Singh",
+        "authorFollowersCount": 16941,
+        "authorVerified": true,
+        "createdAt": "2026-12-28T13:33:32.000Z",
+        "text": "Damn cool, Tencent made an AI that folds shirts, pours from bottles and loads dishes with robot arms, just by writing code 🤯\n\nIt's called Hy4-Hypa, and in simulation it costs about 52 cents a task. The top scorer, Claude Fable 5.2, costs $66.87.\n\nHere's the top 5 by success rate and cost per task:\n\n- Claude Fable 5.2 - 88.4%, $66.87\n- GPT-6.3 Astra - 82.4%, $6.76\n- Gemini 4 Neon - 78.9%, $3.41\n- Hy4-Hypa - 64.7%, $0.52 🔥\n- DeepSeek V4.1 Flash - 58.4%, $0.61\n\nThat's 4th out of 9 on score, and the cheapest of the lot. Kimi, GLM and Qwen didn't even reach 43%.\n\nThe way it works is pretty simple. It looks through the robot's cameras, writes some Python to move the arm, then looks again to see if it worked.\n\nThe craziest part is they put it on a robot it was never trained on and it still got 46%. The base model only got 23%.\n\nIf this keeps improving, you might not need to train a new AI for every robot, and that could make home robots a lot cheaper.\n\nNo real robot yet though, they're working on that next. Can't wait to see it @TencentAI_News",
+        "conversationId": "2137542466517827925",
+        "quotedPostId": "2137539261385826754",
+        "lang": "en",
+        "metrics": {
+          "likes": 26,
+          "retweets": 3,
+          "replies": 4,
+          "quotes": 2,
+          "bookmarks": 6,
+          "views": 1765
+        },
+        "urls": [],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoSndIagAEBdaP.jpg",
+            "width": 2400,
+            "height": 1468
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoSwEEbwAA_zmb.jpg",
+            "width": 4096,
+            "height": 1182
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoTF7EbIAAEjrU.jpg",
+            "width": 2960,
+            "height": 1236
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoTCslbEAA36vR.jpg",
+            "width": 3280,
+            "height": 1080
+          }
+        ],
+        "fetchedAt": 1798485129962
+      },
+      "lang": "en",
+      "metrics": {
+        "likes": 8,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 298
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3jYfhxv6RQ",
+          "expandedUrl": "https://x.com/vishalsingh2972/status/2137542466517827925?LW=WZMtY3LDwUw1yaoVRPU&s=20",
+          "displayUrl": "x.com/vishalsingh297…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137556495978148148",
+      "url": "https://x.com/YSenqiao/status/2137556495978148148",
+      "authorId": "1483312587408293889",
+      "authorHandle": "YSenqiao",
+      "authorName": "Senqiao Yang",
+      "authorFollowersCount": 241,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:29:17.000Z",
+      "text": "Interesting! I am curious why you chose to set this, not use the official RoboDojo setting? Do you think this is more suitable for agent evaluation?🧐",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 300
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaogFOQbkAAUnT8.jpg",
+          "width": 1678,
+          "height": 280
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaogIQJbgAA8GGD.jpg",
+          "width": 1730,
+          "height": 346
+        }
+      ],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137550371577118893",
+      "url": "https://x.com/LiuweijiaVip/status/2137550371577118893",
+      "authorId": "2031285494081007620",
+      "authorHandle": "LiuweijiaVip",
+      "authorName": "Wei佳",
+      "authorFollowersCount": 4633,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:04:57.000Z",
+      "text": "@TencentHunyuan Coding agents building robot sims was not on my list today.",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 128
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137540428794822933",
+      "url": "https://x.com/erler_z/status/2137540428794822933",
+      "authorId": "1550085360864006144",
+      "authorHandle": "erler_z",
+      "authorName": "Erle Zhu",
+      "authorFollowersCount": 93,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:25:26.000Z",
+      "text": "@TencentHunyuan 欢迎大家关注我们最近的工作，我们相信 coding / cua 的思路可以进一步迁移到物理世界，并在 hypa 上进行了初步的实践。scaling还在持续，欢迎大家关注! 对rua感兴趣的同学欢迎交流合作~",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "zh",
+      "metrics": {
+        "likes": 9,
+        "retweets": 2,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 360
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137558876547616792",
+      "url": "https://x.com/qingke_ai/status/2137558876547616792",
+      "authorId": "1742018301751148544",
+      "authorHandle": "qingke_ai",
+      "authorName": "青稞社区",
+      "authorFollowersCount": 3850,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:38:44.000Z",
+      "text": "@TencentHunyuan 把 coding agent 的 harness 复用到机器人上，没见过的本体也从 23% 到 46%，泛化这块比 RoboDojo-Sim 和 RoboTwin 2.0 的 64.7% 更值得看。5 个 robot tool 里哪个贡献最大？让 coding agent 批量建仿真环境，环境质量方差怎么控？",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 107
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137539546036543995",
+      "url": "https://x.com/RohanMehta57w2/status/2137539546036543995",
+      "authorId": "2025888918563168256",
+      "authorHandle": "RohanMehta57w2",
+      "authorName": "Rohan Mehta",
+      "authorFollowersCount": 8,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:21:55.000Z",
+      "text": "@TencentHunyuan This could generate so many potential use cases :)",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 186
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137547333164560523",
+      "url": "https://x.com/a_lungeanu/status/2137547333164560523",
+      "authorId": "1768182462423633920",
+      "authorHandle": "a_lungeanu",
+      "authorName": "Andrei Lungeanu",
+      "authorFollowersCount": 2455,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:52:52.000Z",
+      "text": "@TencentHunyuan How much of the gain carries over to physical robots?",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 113
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137551042820935862",
+      "url": "https://x.com/panghuggggg/status/2137551042820935862",
+      "authorId": "2026593959745826820",
+      "authorHandle": "panghuggggg",
+      "authorName": "胖虎",
+      "authorFollowersCount": 48,
+      "authorVerified": false,
+      "createdAt": "2026-12-28T14:07:37.000Z",
+      "text": "@TencentHunyuan 代码智能体直接控机器人了",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 90
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    },
+    {
+      "id": "2137550823257514130",
+      "url": "https://x.com/Akjhj6/status/2137550823257514130",
+      "authorId": "2072349768928448512",
+      "authorHandle": "Akjhj6",
+      "authorName": "豆姐谈Ai",
+      "authorFollowersCount": 20,
+      "authorVerified": false,
+      "createdAt": "2026-12-28T14:06:44.000Z",
+      "text": "@TencentHunyuan 写代码那套直接拿去使唤机器人了，这步迈得够野的",
+      "conversationId": "2137539261385826754",
+      "inReplyToId": "2137539261385826754",
+      "inReplyToHandle": "TencentHunyuan",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 89
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798485129962
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137539261385826754",
+      "role": "op",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:48.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539261385826754",
+      "text": "Meet Hypa: scaling digital agents into the physical world.\n\n🤖 34.0→64.7% on RoboDojo-Sim & RoboTwin 2.0; 23→46% on an unseen robot.\n🛠️ Reuse coding agent harness + 5 robot tools.\n🌍 Let coding agents build simulation environments at scale.\n\n👉 https://hy.tencent.com/research/hypa",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/xEwqCzxiui",
+          "expandedUrl": "https://hy.tencent.com/research/hypa",
+          "displayUrl": "hy.tencent.com/research/hypa"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137536569896730624/vid/avc1/1920x1080/cas0CkYVvfWJ7Bu5.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 390,
+        "retweets": 60,
+        "replies": 52,
+        "quotes": 38,
+        "bookmarks": 156,
+        "views": 34682
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137539263969567087",
+      "role": "self_thread",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:48.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539263969567087",
+      "text": "We kept Codex and Claude Code unchanged. Five tools connect them to a robot:\n\n/spec · /status · /observe · /act · /finish\n\nAgents can call tools directly or write code to chain actions. They have to judge success from camera views.\n\nThe simulator never gives them the answer.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoOWzabYAAMn5d.jpg",
+          "width": 2960,
+          "height": 1236
+        }
+      ],
+      "metrics": {
+        "likes": 23,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 2451
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137539266481926408",
+      "role": "self_thread",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:49.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539266481926408",
+      "text": "What information helps a robot most?\n\nOn RoboDojo, removing depth maps alone cut success by at most 25%. Removing both depth and camera calibration cut it by 48.1–86.8% for Hy4, Hy4 flash and Kimi.\n\nExtra geometry tools helped some models and hurt others.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoOin6aMAAFoXw.png",
+          "width": 3284,
+          "height": 920
+        }
+      ],
+      "metrics": {
+        "likes": 15,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1600
+      },
+      "inReplyToId": "2137539263969567087",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137539269371785651",
+      "role": "self_thread",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:50.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539269371785651",
+      "text": "Simulation is code. So we put coding agents to work building training environments.\n\nAutoRoboTask assembles tasks from assets or reconstructs them from demonstrations. Agents write the scoring code, too. We also turn demos into multi-turn training trajectories.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoOu8qaUAEmhRP.jpg",
+          "width": 4096,
+          "height": 2304
+        }
+      ],
+      "metrics": {
+        "likes": 6,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 947
+      },
+      "inReplyToId": "2137539266481926408",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137539271741554919",
+      "role": "self_thread",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:50.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539271741554919",
+      "text": "We post-trained Hy4 Base on 300K general agent trajectories and 100K robot trajectories.\n\nHy4 → Hy4-Hypa on held-out tasks and scenes:\n\n• RoboDojo: 24.1% → 62.3%\n• RoboTwin 2.0 C2R: 44.0% → 67.0%\n• Average: 34.0% → 64.7%\n\nMean cost per task fell from $1.28 to $0.52.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoO4tebAAA8ecg.jpg",
+          "width": 4096,
+          "height": 1182
+        }
+      ],
+      "metrics": {
+        "likes": 8,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 847
+      },
+      "inReplyToId": "2137539269371785651",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137539273897422889",
+      "role": "self_thread",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:51.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539273897422889",
+      "text": "Can skills transfer to a different robot?\n\nWe trained on fixed-base, dual-arm tabletop tasks. RoboCasa365 uses a mobile, single-arm kitchen robot we never trained on.\n\nHy4 → Hy4-Hypa\n50 atomic tasks: 36% → 66%\n50 composite tasks: 10% → 26%\nOverall: 23% → 46%",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoPB1IbkAA-NQG.jpg",
+          "width": 3280,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 10,
+        "retweets": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1595
+      },
+      "inReplyToId": "2137539271741554919",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137539276317606139",
+      "role": "self_thread",
+      "author": "@TencentHunyuan",
+      "authorHandle": "TencentHunyuan",
+      "authorName": "Tencent Hy",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:20:51.000Z",
+      "url": "https://x.com/TencentHunyuan/status/2137539276317606139",
+      "text": "What if the agent can’t run code?\n\nOn RoboDojo, we removed camera calibration and depth maps, then disabled code execution. Hy4-Hypa’s lead over DeepSeek V4.1 Flash grew from 5.5 to 16.1 percentage points.\n\nNext up: testing on real robots.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaoPIlZbwAAqULR.jpg",
+          "width": 4080,
+          "height": 1986
+        }
+      ],
+      "metrics": {
+        "likes": 12,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 1514
+      },
+      "inReplyToId": "2137539273897422889",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2137540428794822933",
+      "role": "reply",
+      "author": "@erler_z",
+      "authorHandle": "erler_z",
+      "authorName": "Erle Zhu",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:25:26.000Z",
+      "url": "https://x.com/erler_z/status/2137540428794822933",
+      "text": "@TencentHunyuan 欢迎大家关注我们最近的工作，我们相信 coding / cua 的思路可以进一步迁移到物理世界，并在 hypa 上进行了初步的实践。scaling还在持续，欢迎大家关注! 对rua感兴趣的同学欢迎交流合作~",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 9,
+        "retweets": 2,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 360
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2137543344607928744",
+      "role": "reply",
+      "author": "@vishalsingh2972",
+      "authorHandle": "vishalsingh2972",
+      "authorName": "Vishal Singh",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:37:01.000Z",
+      "url": "https://x.com/vishalsingh2972/status/2137543344607928744",
+      "text": "@TencentHunyuan TL;DR\n\nthis costs 52 cents a task compared to same work done by Claude Fable 5.2 at $66.87 😭\n\nINSANE work team 👏\n\nhttps://x.com/vishalsingh2972/status/2137542466517827925?LW=WZMtY3LDwUw1yaoVRPU&s=20",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3jYfhxv6RQ",
+          "expandedUrl": "https://x.com/vishalsingh2972/status/2137542466517827925?LW=WZMtY3LDwUw1yaoVRPU&s=20",
+          "displayUrl": "x.com/vishalsingh297…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2137542466517827925",
+        "url": "https://x.com/vishalsingh2972/status/2137542466517827925",
+        "authorHandle": "vishalsingh2972",
+        "authorName": "Vishal Singh",
+        "createdAt": "2026-12-28T13:33:32.000Z",
+        "text": "Damn cool, Tencent made an AI that folds shirts, pours from bottles and loads dishes with robot arms, just by writing code 🤯\n\nIt's called Hy4-Hypa, and in simulation it costs about 52 cents a task. The top scorer, Claude Fable 5.2, costs $66.87.\n\nHere's the top 5 by success rate and cost per task:\n\n- Claude Fable 5.2 - 88.4%, $66.87\n- GPT-6.3 Astra - 82.4%, $6.76\n- Gemini 4 Neon - 78.9%, $3.41\n- Hy4-Hypa - 64.7%, $0.52 🔥\n- DeepSeek V4.1 Flash - 58.4%, $0.61\n\nThat's 4th out of 9 on score, and the cheapest of the lot. Kimi, GLM and Qwen didn't even reach 43%.\n\nThe way it works is pretty simple. It looks through the robot's cameras, writes some Python to move the arm, then looks again to see if it worked.\n\nThe craziest part is they put it on a robot it was never trained on and it still got 46%. The base model only got 23%.\n\nIf this keeps improving, you might not need to train a new AI for every robot, and that could make home robots a lot cheaper.\n\nNo real robot yet though, they're working on that next. Can't wait to see it @TencentAI_News",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoSndIagAEBdaP.jpg",
+            "width": 2400,
+            "height": 1468
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoSwEEbwAA_zmb.jpg",
+            "width": 4096,
+            "height": 1182
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoTF7EbIAAEjrU.jpg",
+            "width": 2960,
+            "height": 1236
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaoTCslbEAA36vR.jpg",
+            "width": 3280,
+            "height": 1080
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 8,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 298
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2137554224175366553",
+      "role": "reply",
+      "author": "@cai_xu77719",
+      "authorHandle": "cai_xu77719",
+      "authorName": "Xuhong Huang",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:20:15.000Z",
+      "url": "https://x.com/cai_xu77719/status/2137554224175366553",
+      "text": "@TencentHunyuan Great work! Will you consider open-source the model or the harness?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 5,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 185
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2137556495978148148",
+      "role": "reply",
+      "author": "@YSenqiao",
+      "authorHandle": "YSenqiao",
+      "authorName": "Senqiao Yang",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:29:17.000Z",
+      "url": "https://x.com/YSenqiao/status/2137556495978148148",
+      "text": "Interesting! I am curious why you chose to set this, not use the official RoboDojo setting? Do you think this is more suitable for agent evaluation?🧐",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaogFOQbkAAUnT8.jpg",
+          "width": 1678,
+          "height": 280
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaogIQJbgAA8GGD.jpg",
+          "width": 1730,
+          "height": 346
+        }
+      ],
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 300
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2137569584886796480",
+      "role": "reply",
+      "author": "@sshttai",
+      "authorHandle": "sshttai",
+      "authorName": "Alex | AI & Crypto",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T15:21:17.000Z",
+      "url": "https://x.com/sshttai/status/2137569584886796480",
+      "text": "@TencentHunyuan Doubling the score in sim is cool. The real benchmark is a messy kitchen",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 57
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2137589026958037490",
+      "role": "reply",
+      "author": "@BruceXLoop",
+      "authorHandle": "BruceXLoop",
+      "authorName": "Bruce | AGI × Robotics",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T16:38:33.000Z",
+      "url": "https://x.com/BruceXLoop/status/2137589026958037490",
+      "text": "@TencentHunyuan 能否解决开放指令操作的问题？",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 35
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 13,
+      "id": "2137558876547616792",
+      "role": "reply",
+      "author": "@qingke_ai",
+      "authorHandle": "qingke_ai",
+      "authorName": "青稞社区",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:38:44.000Z",
+      "url": "https://x.com/qingke_ai/status/2137558876547616792",
+      "text": "@TencentHunyuan 把 coding agent 的 harness 复用到机器人上，没见过的本体也从 23% 到 46%，泛化这块比 RoboDojo-Sim 和 RoboTwin 2.0 的 64.7% 更值得看。5 个 robot tool 里哪个贡献最大？让 coding agent 批量建仿真环境，环境质量方差怎么控？",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 107
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 14,
+      "id": "2137550371577118893",
+      "role": "reply",
+      "author": "@LiuweijiaVip",
+      "authorHandle": "LiuweijiaVip",
+      "authorName": "Wei佳",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:04:57.000Z",
+      "url": "https://x.com/LiuweijiaVip/status/2137550371577118893",
+      "text": "@TencentHunyuan Coding agents building robot sims was not on my list today.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 128
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 15,
+      "id": "2137551042820935862",
+      "role": "reply",
+      "author": "@panghuggggg",
+      "authorHandle": "panghuggggg",
+      "authorName": "胖虎",
+      "authorVerified": false,
+      "createdAt": "2026-12-28T14:07:37.000Z",
+      "url": "https://x.com/panghuggggg/status/2137551042820935862",
+      "text": "@TencentHunyuan 代码智能体直接控机器人了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 90
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 16,
+      "id": "2137550823257514130",
+      "role": "reply",
+      "author": "@Akjhj6",
+      "authorHandle": "Akjhj6",
+      "authorName": "豆姐谈Ai",
+      "authorVerified": false,
+      "createdAt": "2026-12-28T14:06:44.000Z",
+      "url": "https://x.com/Akjhj6/status/2137550823257514130",
+      "text": "@TencentHunyuan 写代码那套直接拿去使唤机器人了，这步迈得够野的",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 89
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 17,
+      "id": "2137539546036543995",
+      "role": "reply",
+      "author": "@RohanMehta57w2",
+      "authorHandle": "RohanMehta57w2",
+      "authorName": "Rohan Mehta",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:21:55.000Z",
+      "url": "https://x.com/RohanMehta57w2/status/2137539546036543995",
+      "text": "@TencentHunyuan This could generate so many potential use cases :)",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 186
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    },
+    {
+      "index": 18,
+      "id": "2137547333164560523",
+      "role": "reply",
+      "author": "@a_lungeanu",
+      "authorHandle": "a_lungeanu",
+      "authorName": "Andrei Lungeanu",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:52:52.000Z",
+      "url": "https://x.com/a_lungeanu/status/2137547333164560523",
+      "text": "@TencentHunyuan How much of the gain carries over to physical robots?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 113
+      },
+      "inReplyToId": "2137539261385826754",
+      "indentation": 0
+    }
+  ]
+}
