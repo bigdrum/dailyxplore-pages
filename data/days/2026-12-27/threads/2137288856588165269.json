@@ -1,0 +1,955 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137288856588165269",
+    "rank": 9,
+    "score": 70,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "14-repo pipeline connecting agent directors, Unity MCP, and 3D asset generators",
+    "summary": "Maps an end-to-end game creation stack from Claude-Code-Game-Studios and unity-mcp to Infinigen, TRELLIS.2, UniRig, and HY-Motion-1.0.",
+    "reason": "end-to-end tooling stack",
+    "authorHandle": "Ainne_Queen",
+    "authorName": "Ainne",
+    "authorVerified": true,
+    "authorFollowersCount": 11,
+    "createdAt": "2026-12-27T20:45:46.000Z",
+    "xUrl": "https://x.com/Ainne_Queen/status/2137288856588165269",
+    "refUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 78,
+      "retweets": 8,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 148,
+      "views": 5493
+    },
+    "numPosts": 11,
+    "repliesCount": 10,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137288856588165269.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137288856588165269",
+    "url": "https://x.com/Ainne_Queen/status/2137288856588165269",
+    "authorId": "1933148394421448704",
+    "authorHandle": "Ainne_Queen",
+    "authorName": "Ainne",
+    "authorFollowersCount": 11,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T20:45:46.000Z",
+    "text": "14 repos that let your AI agent build a game from blank screen to trailer\n\n1. http://github.com/Donchitos/Claude-Code-Game-Studios (Director)\n2. http://github.com/CoplayDev/unity-mcp (Unity dev)\n3. http://github.com/princeton-vl/infinigen (World builder)\n4. http://github.com/ahujasid/mcp-for-blender (3D artist)\n5. http://github.com/microsoft/TRELLIS.2 (Image to 3D)\n6. http://github.com/VAST-AI-Research/UniRig (Rigging)\n7. http://github.com/Tencent-Hunyuan/HY-Motion-1.0 (Animator)\n8. http://github.com/undreamai/LLMUnity (Talking NPCs)\n9. http://github.com/hexgrad/kokoro (Voice acting)\n10. http://github.com/ACE-Music/ACE-Step-1.5 (Composer)\n11. http://github.com/Tencent-Hunyuan/HunyuanVideo-Foley (Sound effects)\n12. http://github.com/MirrorNetworking/Mirror (Multiplayer)\n13. http://github.com/ramenvr/autopilot (Playtester)\n14. http://github.com/heygen-com/hyperframes (Trailer)\n\nthe only one without a job in this studio is you",
+    "conversationId": "2137288856588165269",
+    "lang": "en",
+    "metrics": {
+      "likes": 78,
+      "retweets": 8,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 148,
+      "views": 5493
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/dSgbUkjaTj",
+        "expandedUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+        "displayUrl": "github.com/Donchitos/Clau…"
+      },
+      {
+        "shortUrl": "https://t.co/TZnv52SYyu",
+        "expandedUrl": "https://github.com/CoplayDev/unity-mcp",
+        "displayUrl": "github.com/CoplayDev/unit…"
+      },
+      {
+        "shortUrl": "https://t.co/hmcBYAags6",
+        "expandedUrl": "https://github.com/princeton-vl/infinigen",
+        "displayUrl": "github.com/princeton-vl/i…"
+      },
+      {
+        "shortUrl": "https://t.co/2aEw6SxbDi",
+        "expandedUrl": "https://github.com/ahujasid/mcp-for-blender",
+        "displayUrl": "github.com/ahujasid/mcp-f…"
+      },
+      {
+        "shortUrl": "https://t.co/C9wEDSGAGf",
+        "expandedUrl": "https://github.com/microsoft/TRELLIS.2",
+        "displayUrl": "github.com/microsoft/TREL…"
+      },
+      {
+        "shortUrl": "https://t.co/3Hh0SN3BG5",
+        "expandedUrl": "http://github.com/Donchitos/Claude-Code-Game-Studios",
+        "displayUrl": "github.com/Donchitos/Clau…"
+      },
+      {
+        "shortUrl": "https://t.co/5Snn1pzN4i",
+        "expandedUrl": "http://github.com/CoplayDev/unity-mcp",
+        "displayUrl": "github.com/CoplayDev/unit…"
+      },
+      {
+        "shortUrl": "https://t.co/xeOfqedaJg",
+        "expandedUrl": "http://github.com/princeton-vl/infinigen",
+        "displayUrl": "github.com/princeton-vl/i…"
+      },
+      {
+        "shortUrl": "https://t.co/DxPd6gjAbA",
+        "expandedUrl": "http://github.com/ahujasid/mcp-for-blender",
+        "displayUrl": "github.com/ahujasid/mcp-f…"
+      },
+      {
+        "shortUrl": "https://t.co/fVEYAE6DRg",
+        "expandedUrl": "http://github.com/microsoft/TRELLIS.2",
+        "displayUrl": "github.com/microsoft/TREL…"
+      },
+      {
+        "shortUrl": "https://t.co/dp5LaPQqhP",
+        "expandedUrl": "http://github.com/VAST-AI-Research/UniRig",
+        "displayUrl": "github.com/VAST-AI-Resear…"
+      },
+      {
+        "shortUrl": "https://t.co/ZUgwQApGES",
+        "expandedUrl": "http://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+        "displayUrl": "github.com/Tencent-Hunyua…"
+      },
+      {
+        "shortUrl": "https://t.co/4aU7X0WmKk",
+        "expandedUrl": "http://github.com/undreamai/LLMUnity",
+        "displayUrl": "github.com/undreamai/LLMU…"
+      },
+      {
+        "shortUrl": "https://t.co/jDzeIWz1ir",
+        "expandedUrl": "http://github.com/hexgrad/kokoro",
+        "displayUrl": "github.com/hexgrad/kokoro"
+      },
+      {
+        "shortUrl": "https://t.co/EodUDJq6nJ",
+        "expandedUrl": "http://github.com/ACE-Music/ACE-Step-1.5",
+        "displayUrl": "github.com/ACE-Music/ACE-…"
+      },
+      {
+        "shortUrl": "https://t.co/GYwGdIwoVN",
+        "expandedUrl": "http://github.com/Tencent-Hunyuan/HunyuanVideo-Foley",
+        "displayUrl": "github.com/Tencent-Hunyua…"
+      },
+      {
+        "shortUrl": "https://t.co/raWat5qlHf",
+        "expandedUrl": "http://github.com/MirrorNetworking/Mirror",
+        "displayUrl": "github.com/MirrorNetworki…"
+      },
+      {
+        "shortUrl": "https://t.co/iYef6H78I1",
+        "expandedUrl": "http://github.com/ramenvr/autopilot",
+        "displayUrl": "github.com/ramenvr/autopi…"
+      },
+      {
+        "shortUrl": "https://t.co/LGNg0Lsrif",
+        "expandedUrl": "http://github.com/heygen-com/hyperframes",
+        "displayUrl": "github.com/heygen-com/hyp…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137285599950229504/vid/avc1/1920x1080/pXc72CAuhqOK3TV5.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798425462737
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137297351920271854",
+      "url": "https://x.com/kuprestilz/status/2137297351920271854",
+      "authorId": "1967362730651701248",
+      "authorHandle": "kuprestilz",
+      "authorName": "Kupres Tilzer",
+      "authorFollowersCount": 2059,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:19:32.000Z",
+      "text": "@Ainne_Queen rigging always killed my side projects, gonna try unirig this weekend",
+      "conversationId": "2137288856588165269",
+      "inReplyToId": "2137288856588165269",
+      "inReplyToHandle": "Ainne_Queen",
+      "lang": "en",
+      "metrics": {
+        "likes": 5,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 164
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137298750305354059",
+      "url": "https://x.com/Ainne_Queen/status/2137298750305354059",
+      "authorId": "1933148394421448704",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorFollowersCount": 11,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:25:05.000Z",
+      "text": "@kuprestilz If you try it, could you give me some feedback? I'm curious to hear how it compares",
+      "conversationId": "2137288856588165269",
+      "inReplyToId": "2137297351920271854",
+      "inReplyToHandle": "kuprestilz",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 146
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137297504542531709",
+      "url": "https://x.com/itshavis/status/2137297504542531709",
+      "authorId": "1973074959447568384",
+      "authorHandle": "itshavis",
+      "authorName": "Havis",
+      "authorFollowersCount": 533,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:20:08.000Z",
+      "text": "@Ainne_Queen blender mcp alone saved me so many hours.",
+      "conversationId": "2137288856588165269",
+      "inReplyToId": "2137288856588165269",
+      "inReplyToHandle": "Ainne_Queen",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 121
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137298117414318092",
+      "url": "https://x.com/Ainne_Queen/status/2137298117414318092",
+      "authorId": "1933148394421448704",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorFollowersCount": 11,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:22:34.000Z",
+      "text": "@itshavis Got it, I'll keep that in mind",
+      "conversationId": "2137288856588165269",
+      "inReplyToId": "2137297504542531709",
+      "inReplyToHandle": "itshavis",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 101
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137292952233758948",
+      "url": "https://x.com/0xAIlabs/status/2137292952233758948",
+      "authorId": "2079825840733351936",
+      "authorHandle": "0xAIlabs",
+      "authorName": "Lyren_o",
+      "authorFollowersCount": 3973,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:02:03.000Z",
+      "text": "@Ainne_Queen a whole game studio in 14 links, saved. talking npcs is the one im trying first",
+      "conversationId": "2137288856588165269",
+      "inReplyToId": "2137288856588165269",
+      "inReplyToHandle": "Ainne_Queen",
+      "lang": "en",
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 107
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137294403555467413",
+      "url": "https://x.com/Ainne_Queen/status/2137294403555467413",
+      "authorId": "1933148394421448704",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorFollowersCount": 11,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:07:49.000Z",
+      "text": "@0xAIlabs If you're working with Claude, I recommend the 3D artist's repository. It'll solve Claude's biggest problem",
+      "conversationId": "2137288856588165269",
+      "inReplyToId": "2137292952233758948",
+      "inReplyToHandle": "0xAIlabs",
+      "lang": "en",
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 85
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137270771038711922",
+      "url": "https://x.com/Qw0rthless/status/2137270771038711922",
+      "authorId": "2130031531557105664",
+      "authorHandle": "Qw0rthless",
+      "authorName": "worthless",
+      "authorFollowersCount": 500,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T19:33:55.000Z",
+      "text": "HOLY F*CK, I should've never put Grok in charge of Louvre security.\n\nImagine putting 4 AI models in charge of Louvre security during the jewelry heist.\n\nGPT-6.3 Astra locked down the entire museum.\n\nClaude was more concerned about the robbers cutting themselves.\n\nGemini thought they were replacing the glass.\n\nAnd Grok?\n\nBro was already checking the British Museum's new arrivals page",
+      "conversationId": "2137270771038711922",
+      "lang": "en",
+      "metrics": {
+        "likes": 597,
+        "retweets": 20,
+        "replies": 28,
+        "quotes": 9,
+        "bookmarks": 173,
+        "views": 78156
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137270633373343745/vid/avc1/1080x1350/-s15Znf_K6bEnrNf.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137160285081448595",
+      "url": "https://x.com/_Aquarelle/status/2137160285081448595",
+      "authorId": "2996231296",
+      "authorHandle": "_Aquarelle",
+      "authorName": "Eva Aquarelle",
+      "authorFollowersCount": 6920,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T12:14:53.000Z",
+      "text": "Got a blue checkmark on X?\nCreating content but still not getting payouts like this?\n\nGrab my entire AI toolkit for free\n\nhttps://xtools-ai.web.app/",
+      "conversationId": "2137160285081448595",
+      "lang": "en",
+      "metrics": {
+        "likes": 2364,
+        "retweets": 154,
+        "replies": 224,
+        "quotes": 14,
+        "bookmarks": 1645,
+        "views": 258236
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/kBNScKOgxn",
+          "expandedUrl": "https://xtools-ai.web.app/",
+          "displayUrl": "xtools-ai.web.app"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hai3k81WkAAhckS.jpg",
+          "width": 1280,
+          "height": 1166
+        }
+      ],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137283424872456458",
+      "url": "https://x.com/coolerwave/status/2137283424872456458",
+      "authorId": "2110371929794248704",
+      "authorHandle": "coolerwave",
+      "authorName": "Cooler",
+      "authorFollowersCount": 13984,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T20:24:11.000Z",
+      "text": "0 → 13,990 followers on X in 10 weeks.\n23.5M impressions.\n\n9 Grok Bots got me here. The full team is in the first reply.\nBut the next 10K needs new bots, so I hired 4 more Grok Bots.\nEach one can spin up its own Grok agents when a job is too big for one ↓\n\n[ 10 / HOOK CHECKER ] NEW\nOn day 6 my reach dropped 80%. I'd used the same opening for 3 weeks.\nThis Grok Bot makes sure it never happens again.\nPrompt: \"Before I post, compare my new opening with my last 30. If it's too close to any of them, flag it and give me 3 fresh versions.\"\nTool: http://github.com/rapidfuzz/RapidFuzz → finds lines that are too similar\n\n[ 11 / CAPTIONS ] NEW\nMost people watch with the sound off.\nPrompt: \"Make word-by-word captions for this video, then tell me which 3 seconds should be the on-screen hook.\"\nTool: http://github.com/ggerganov/whisper.cpp → fast local captions\n\n[ 12 / REPLY MINER ] NEW\nMy comments tell me what to post next.\nPrompt: \"Group the replies under my last 20 posts by topic. Show me the questions people keep asking that I haven't answered yet.\"\nTool: http://github.com/MaartenGr/BERTopic → groups thousands of replies into topics\n\n[ 13 / MEMORY ] NEW\nGrok Bots forget your rules. This one doesn't let them.\nPrompt: \"Save every rule and correction I give you. Read them before every task and tell me if a new task breaks one.\"\nTool: http://github.com/mem0ai/mem0 → shared memory for all your Grok Bots\n\nThey prepare it. I hit Publish. Nothing goes live without my yes.\n\nThanks @elonmusk for Grok agents. They turned a few Grok Bots into a whole team.\n\nMy take: bots don't grow an account. They give you more good shots. The posts that win are still the ones you'd actually stop scrolling for.",
+      "conversationId": "2137283424872456458",
+      "quotedPostId": "2133201441011458428",
+      "quotedPost": {
+        "id": "2133201441011458428",
+        "url": "https://x.com/coolerwave/status/2133201441011458428",
+        "authorId": "2110371929794248704",
+        "authorHandle": "coolerwave",
+        "authorName": "Cooler",
+        "authorFollowersCount": 13984,
+        "authorVerified": true,
+        "createdAt": "2026-12-16T14:03:51.000Z",
+        "text": "https://x.com/i/article/2133176049286488064",
+        "article": {
+          "id": "2133176049286488064",
+          "title": "AI is creating millionaires with zero employees. Here's how to become one.",
+          "text": "*One person, ten AI workers and seven businesses I would start with $100. With the math, the prompts and the real costs.*\n\nLook at the cover.\n\nIn 1932, eleven workers sat on a steel beam high above Manhattan and ate their lunch. That photo became the symbol of an era.\n\nWhen I was making the cover, I wondered what the same photo would look like in 2027.\n\nSame beam, eleven workers. Only one of them is human.\n\nThe other ten do the research, coding, marketing, sales, design and content. The guy in the middle has his laptop open, and he runs the whole company.\n\nThat's how I picture the next generation of millionaires: people who learned to build companies alone.\n\nAI has already created hundreds of millionaires, and Pieter Levels is one of them. He builds his products himself, with no employees and no investors. In March 2026 he wrote that his AI photo studio, Photo AI, makes [$105,000 a month](https://levels.io/photoai-40870-line-index-php-105k-mo-revenue), $80,000 of it profit. In September he put his business revenue at [$200,000 to $250,000 a month](https://levels.io/passed-10m-revenue-investment-gains).\n\nHe publishes these numbers himself, and he didn't get there overnight. He had an audience long before Photo AI.\n\nI'm not a millionaire yet, but in 60 days, with seven Grok bots, I got to 6,500 followers.\n\nNow go back two hundred years. You're standing at the gates of a London factory.\n\nEvery morning hundreds of people walk through those gates to work for one man, the owner.\n\nTo take his place, you would need a fortune, land, machines and hundreds of workers.\n\nThe Industrial Revolution created a whole generation of millionaires, and we're living through a similar moment now.\n\nOnly this time your factory fits in a laptop. Your workers run on AI. And starting production can cost less than dinner at a restaurant.\n\nDo you work in a warehouse, drive a truck, study or tend bar? You have the same AI models as the founders of multimillion-dollar companies.\n\nYou come home from work, open your laptop and build your business. Tomorrow morning you go to work again.\n\nUntil one day you don't have to.\n\n# 01. Meet your team\n\nBack to the ten workers on the cover.\n\nHere's how I would split the work between them if I were building my content factory again from scratch.\n\n![Image](https://pbs.twimg.com/media/HZqQ6lZWkAAP3V8.png)\n\nThe tools behind each role:\n\n- **/manager**: [CrewAI](https://github.com/crewAIInc/crewAI)\n- **/scout**: [last30days](https://github.com/mvanhorn/last30days-skill)\n- **/spy**: [Crawl4AI](https://github.com/unclecode/crawl4ai)\n- **/audience**: [YouTube Comments](https://github.com/egbertbouman/youtube-comment-downloader)\n- **/writer**: [Humanizer](https://github.com/blader/humanizer)\n- **/designer**: [ComfyUI](https://github.com/Comfy-Org/ComfyUI)\n- **/editor**: [Remotion](https://github.com/remotion-dev/remotion)\n- **/publisher**: [Postiz](https://github.com/gitroomhq/postiz-app)\n- **/analyst**: [Metabase](https://github.com/metabase/metabase)\n- **/sales**: [n8n](https://github.com/n8n-io/n8n)\n\nThe command names are just labels. You have to set them up yourself, along with the agents, integrations and access rights. Some of these tools will need paid APIs, servers or commercial licenses.\n\nI would start with three workers and add the rest over time.\n\nI have no desire to spend two weeks setting up ten bots for a business that doesn't have a single customer yet.\n\n# 02. Who gets paid for your productivity?\n\nSay you work at a marketing agency.\n\nA year ago it took you eight hours to study a client's competitors, gather the information, build a presentation and write a content plan. Today, with AI, you do it in one.\n\nCongratulations. You just freed up seven hours of your life.\n\nWhat happens when your boss finds out?\n\nMost likely you get a few more clients. The company makes more money, puts off hiring, and at the end of the month you get your usual paycheck.\n\nBut what if the client paid you directly for that work?\n\nSuddenly those seven hours are worth something very different.\n\nYou can take on a few more clients, work on your own product, finish the day at lunch, pick up your kid from school or go on a date.\n\nI think this is one of the most important money questions of the next few years:\n\n**Who gets paid for the work AI has learned to do instead of you?**\n\n# 03. Why I wouldn't wait until 2028\n\nWhen the internet arrived, people made money building websites for companies that had no idea why they needed one. Later, thousands of agencies charged to run Facebook and Instagram pages, and developers built businesses on mobile apps that solved small everyday problems.\n\nSomething similar is happening now, and the market looks strange.\n\nIn one browser tab, people argue about whether AI will replace programmers, designers and accountants.\n\nIn another tab, the owner of a small company is looking for someone to copy information from email into Excel by hand. And he's ready to pay for it every month.\n\nThere is a huge gap between what the technology can do and how an ordinary business uses it.\n\nThat gap is where I would make money.\n\nIt will shrink. Automation will become a normal part of software, there will be more competitors, and some services will get cheaper.\n\nBut if you start today, by then you can already have steady clients, your own audience, a working product and a few years of practice.\n\nYou keep all of that even when the current AI model is out of date.\n\n# 04. People were doing this alone before AI agents\n\nIn 2017, Brett Williams launched Designjoy, a graphic design service you pay for by subscription. According to the company's website, he still does the design work himself. He limits the number of clients and handles one request at a time. [Design as a Subscription](https://www.designjoy.co/)\n\nYou get to add a team of AI agents to what you already know.\n\n# 05. Seven businesses I would start from zero\n\nIf I lost my account and all my contacts tomorrow and had $100 in my pocket, these are the options I would look at.\n\n![Image](https://pbs.twimg.com/media/HZqRDcnWkAADEws.png)\n\nThese are example numbers, before costs and taxes. Below is who to offer each service to, what exactly to sell and where to start.\n\n## 1. A content agency with AI workers\n\nPicture a real estate agency owner in Miami. Let's call him Mike.\n\nOn Monday he films an apartment with an ocean view on his phone. On Tuesday he shows a house to a young family. On Wednesday he explains to a buyer why apartments in two neighboring areas differ in price by almost double.\n\nBy Friday he has 40 minutes of great footage.\n\nOn Sunday night Mike opens Instagram, posts a photo of a kitchen and writes:\n\n*New listing. DM for details.*\n\nEverything else stays on his phone forever.\n\nI would offer Mike a simple deal. Every Friday he drops his footage into one folder, and on Monday he gets finished content for the week ahead.\n\nFor $1,500 a month:\n\n- 20 vertical videos.\n- 30 text posts.\n- 8 educational carousels.\n- Versions for TikTok, Instagram, YouTube, Facebook, LinkedIn and X.\n- A weekly review of the results.\n\n**How to find your first client**\n\nOpen Instagram. Find ten real estate agencies with good properties and weak content.\n\nPrepare a few ideas made for them and write to the owner.\n\n> Hey Mike, I noticed you have some beautiful properties in Brickell, but I couldn't find a single video explaining what it actually costs to live there every month. I put together three video ideas around that and drafted the first one. Want me to send it over?\n\nI like this message because Mike can answer it with one word.\n\n**GitHub**\n\n- [last30days-skill](https://github.com/mvanhorn/last30days-skill): research on current topics.\n- [Whisper](https://github.com/openai/whisper): video transcription.\n- [Remotion](https://github.com/remotion-dev/remotion): making videos with code.\n- [Postiz](https://github.com/gitroomhq/postiz-app): scheduling and managing posts.\n\n**Prompt for Grok Bot**\n\n> Build a content team for a real estate agency in [city]. Research the questions buyers ask, analyze competitors and prepare a weekly content plan. Show how to turn one 30-minute video into material for six social platforms. List the tools needed, the costs and the review steps.\n\n## 2. An AI receptionist for a local business\n\nA plumber is lying under a client's sink when the phone rings in his pocket. He physically can't answer.\n\nThe person on the other end waits a few seconds, hangs up and calls the next company on Google Maps.\n\nBy the time the plumber calls back, a competitor may already have the job.\n\nHow many calls like that does he miss in a month?\n\nThat's the question I would open with.\n\nOffer him an AI voice receptionist that answers calls, asks about the problem, collects contact details, checks open times and passes difficult calls to a human.\n\n**How to find your first client**\n\nPick one trade in your city. Build a working demo and invite the owner to call the receptionist himself.\n\nLet him interrupt it, move the appointment and ask awkward questions. In five minutes he'll know if it works for him.\n\n**GitHub**\n\n- [LiveKit Agents](https://github.com/livekit/agents)\n- [Cal.com](https://github.com/calcom/cal.com)\n- [n8n](https://github.com/n8n-io/n8n)\n\n**Prompt for Grok Bot**\n\n> Help me build a demo voice receptionist for [type of business]. Prepare the call scripts, calendar integration, rules for handing calls to a human and an estimate of phone costs. Take into account privacy and the legal requirements for recording calls.\n\n## 3. A video studio for creators\n\nFind a YouTube channel that puts out an hour-long podcast every week but posts almost nothing on TikTok or Instagram.\n\nHow many good moments are hidden in its last 50 episodes?\n\nThe creator has already paid for the studio, cameras, microphones and editing, and spent hundreds of hours making the episodes.\n\nYou can help him get more out of that library.\n\nI would offer 20 short videos a month for $1,000.\n\n**How to find your first client**\n\nPick a creator you enjoy watching. Find three strong moments in the latest episode and send him the exact timestamps with title ideas.\n\nWith his permission, cut a demo clip.\n\n**GitHub**\n\n- [Whisper](https://github.com/openai/whisper)\n- [FFmpeg](https://github.com/FFmpeg/FFmpeg)\n- [Remotion](https://github.com/remotion-dev/remotion)\n\n**Prompt for Grok Bot**\n\n> Analyze this podcast transcript. Find 15 moments that make sense to someone who has never seen the episode. Give the timestamps and suggest the first three seconds of each clip, titles, subtitles and an editing plan.\n\n## 4. Product research for Amazon and Shopify\n\nImagine you're about to put $20,000 into your first batch of a product.\n\nYou have a supplier, photos of the samples and five competitors already selling something similar.\n\nWouldn't you want to know why buyers return their products before you send money to the manufacturer?\n\nTake gym bags.\n\nYou go through the reviews and keep finding the same complaints: weak zippers, an uncomfortable shoulder strap and no separate pocket for wet clothes.\n\nNow you have specific changes to discuss with the factory before production starts.\n\nA brand could pay you $2,000 for research like that.\n\n**How to find your first client**\n\nFind small brands that are adding new products. Prepare a short sample report on one of their products, using public data and customer reviews.\n\n**GitHub**\n\n- [Crawl4AI](https://github.com/unclecode/crawl4ai)\n- [last30days-skill](https://github.com/mvanhorn/last30days-skill)\n- [Pandas](https://github.com/pandas-dev/pandas)\n\n**Prompt for Grok Bot**\n\n> Research the [product] category. Analyze available reviews, discussions and competitor offers. Find repeated complaints, reasons for returns and unmet needs. For every conclusion, include sources, sample size and recommendations I can test before ordering the product.\n\n## 5. Automation for small businesses\n\nI think this is one of the most underrated options on the list.\n\nA normal day at a small company looks something like this.\n\nA request comes in by email. An employee copies the details into a spreadsheet, creates a client card, sends a confirmation, writes a quote and sets a reminder to call back in a few days. Tomorrow he does it all again.\n\nThat can happen hundreds of times a month.\n\nI would offer to automate it for $2,500, plus a monthly fee to keep it running.\n\n**How to find your first client**\n\nAsk a business owner you know:\n\n> If you could get rid of one task you have to do every week, starting tomorrow, which one would it be?\n\nIf several owners in the same industry give similar answers, take a close look at that task.\n\n**GitHub**\n\n- [n8n](https://github.com/n8n-io/n8n)\n- [Activepieces](https://github.com/activepieces/activepieces)\n- [Baserow](https://github.com/baserow/baserow)\n\n**Prompt for Grok Bot**\n\n> Break the following workflow into separate steps. Decide which ones can be automated, where a human is needed and what errors could happen. Prepare an integration diagram, a demo version and an estimate of time saved based on the data I provide.\n\n## 6. Your own software product\n\nBack to Mike.\n\nBy now you've been working with real estate agencies for six months.\n\nEvery Monday clients send you apartment photos, addresses and property details.\n\nYou load it all into your own tool, which writes the descriptions, posts and ads and makes the videos.\n\nOne day Mike asks:\n\n\"Hey, can my team get access to this thing?\"\n\nThat's when I would think about launching it as a separate product.\n\nYou already know the buyer, you understand how he works, and you're getting paid to solve this problem.\n\nOffer access for $99 a month.\n\n100 subscribers bring in $9,900 a month. 1,000 bring in $99,000, or $1,188,000 a year before costs.\n\nGetting and keeping a thousand customers is much harder than writing that line. So I would test demand with existing clients before building the full product.\n\n**GitHub**\n\n- [Next.js](https://github.com/vercel/next.js)\n- [Supabase](https://github.com/supabase/supabase)\n- [Stripe](https://github.com/stripe/stripe-node)\n\n**Prompt for Grok Bot**\n\n> Study the repeated tasks in my business. Find one that could become a standalone subscription product. Define the smallest useful set of features, prepare a prototype, calculate the cost of serving one user and suggest how to get the first five customers before full development.\n\n## 7. Your own small media\n\nThis one is close to home for me.\n\nMaybe you already spend a few hours a day going through new GitHub repos, AI tools, research and ways to make money.\n\nHow many other people would like to get the results in five minutes with their morning coffee?\n\nYou can build a small, focused media brand in almost any field. For example:\n\n- New AI tools for designers.\n- Promising products for Amazon sellers.\n- Real estate market research.\n- GitHub projects for entrepreneurs.\n- Growing trends on TikTok and Instagram.\n- New ways to automate a business.\n\nThe free material goes out on social media. Subscribers get the detailed research, databases and how-to guides.\n\n500 people paying $15 a month is $7,500 in monthly revenue.\n\nBuilding the audience can take months or years. I would only pick this one if I wanted to study the topic every day.\n\n**GitHub**\n\n- [FreshRSS](https://github.com/FreshRSS/FreshRSS)\n- [last30days-skill](https://github.com/mvanhorn/last30days-skill)\n- [Ghost](https://github.com/TryGhost/Ghost)\n- [Postiz](https://github.com/gitroomhq/postiz-app)\n\n**Prompt for Grok Bot**\n\n> Build an editorial team for a niche media brand about [topic]. Set up daily source monitoring, fact checking, a search for original topics and versions for different social platforms. Suggest a free format to attract an audience and a paid product readers will want to come back to every month.\n\n# 06. Why $15,000 in revenue can be a terrible business\n\nSay you found ten clients for your content agency, and each one pays $1,500 a month.\n\nIt looks great until you open a calculator.\n\n![Image](https://pbs.twimg.com/media/HZqRGwsWMAElc-m.png)\n\nThis example has one problem.\n\nYou promised every client 20 videos, 30 posts and eight carousels.\n\nThat's 580 pieces a month.\n\nIf checking each one takes ten minutes, you'll spend almost 97 hours a month on checking alone.\n\nYou still have to answer messages, make edits, look for new clients and sometimes sleep.\n\nSo I would look very carefully at the numbers on the first three clients before saying yes to a fourth.\n\nMaybe five companies at $3,000 will work out better for you than ten at $1,500.\n\nMaybe your most profitable product will be the one you first offered as an extra.\n\nYou only find out after the first orders.\n\n# 07. What I would do with $100 and three free hours a day\n\nMy plan for the next 30 days:\n\n**Days 1 to 3**\n\nPick one industry I already know something about. Look at the services people sell there and what they cost to deliver.\n\n**Days 4 to 7**\n\nFind 50 potential customers. Talk to business owners and find out what they regularly spend money and time on.\n\n**Days 8 to 12**\n\nPut together the first team of three AI agents. Build a working demo.\n\n**Days 13 to 16**\n\nMake five personal samples for potential clients. Check the quality and cost of each one.\n\n**Days 17 to 23**\n\nSend personal offers every day. Write down the replies, the reasons people say no and the questions they ask.\n\n**Days 24 to 27**\n\nIf someone ordered, deliver the first paid pilot. If nobody has said yes yet, change the offer based on the replies.\n\n**Days 28 to 30**\n\nAdd up the money earned, the costs and my own hours. Work out which tasks to automate next.\n\nI would be happy if by the end of the first month I had found one person who paid me and wanted to keep going.\n\nFinding the second one is much easier once you understand why the first one paid.\n\n# 08. The one prompt I would start with tonight\n\nCopy it into Grok Bot.\n\nPut in your real job, even if you work in a restaurant, on a construction site or in a store.\n\nYour experience may turn out to be your biggest advantage over someone who knows far more about AI than you do.\n\n```\nAct as my AI co-founder and business operator.\n\nHelp me build a profitable one-person business\nusing AI agents, GitHub projects and automation.\n\nMY STARTING POINT\n\nCurrent occupation: [your job]\nExisting skills: [your skills]\nIndustry experience: [your experience]\nLocation: [country or city]\nStarting budget: [$100]\nAvailable time: [3 hours per day]\nMonthly revenue goal: [$10,000]\nExisting audience: [0 followers]\n\n01. FIND MY OPPORTUNITY\n\nIdentify 10 recurring problems businesses\nalready spend money solving.\n\nPrioritize industries connected to my\nprofessional experience.\n\nResearch public discussions, customer reviews,\njob listings and competitor pricing.\n\nProvide sources and dates.\nSeparate verified facts from assumptions.\n\nRank opportunities by demand, startup costs,\nwillingness to pay, automation potential,\ncustomer acquisition difficulty and fit\nwith my existing skills.\n\n02. BUILD MY FIRST OFFER\n\nChoose the strongest opportunity.\n\nDefine my ideal customer, their current\nsolution, the exact deliverables, pricing,\ndelivery time and estimated costs.\n\nDesign a small paid pilot I can offer\nbefore building the full business.\n\n03. BUILD MY AI WORKFORCE\n\nDesign the smallest possible team of AI agents\nneeded to deliver the service.\n\nFor each agent provide:\n\n- Role and responsibilities\n- Complete system prompt\n- Relevant GitHub repositories\n- Required integrations\n- Installation instructions\n- Estimated operating costs\n- Example inputs and outputs\n- Quality control checklist\n\nVerify repository links, licenses and\ncommercial usage restrictions.\n\nNever invent capabilities or integrations.\n\n04. FIND MY FIRST CUSTOMER\n\nCreate a customer acquisition strategy\nthat works without paid advertising\nor an existing audience.\n\nPrepare:\n\n- Customer qualification criteria\n- A demonstration project\n- 10 personalized outreach templates\n- Discovery call questions\n- A sales proposal\n- Responses to common objections\n- A follow-up sequence\n\nRequire my approval before contacting anyone.\n\n05. CALCULATE THE ECONOMICS\n\nBuild conservative, realistic and optimistic\nfinancial scenarios.\n\nInclude API usage, infrastructure, subscriptions,\ncustomer acquisition, revisions, human review,\nmy working hours and customer churn.\n\nCalculate break-even and maximum capacity.\n\nExplain why this business might fail.\n\n06. CREATE MY 30-DAY PLAN\n\nGive me daily tasks based on my available\ntime and budget.\n\nSet measurable milestones and clear criteria\nfor changing direction.\n\nPrioritize customer conversations and paid\nvalidation before unnecessary development.\n\n07. HELP ME SCALE\n\nIdentify recurring tasks that could become\na subscription-based software product.\n\nExplain how to validate demand before\ninvesting in development.\n\nStart by asking me the five most important\nquestions about my situation.\n\nWait for my answers.\n\nThen help me execute one step at a time.\n```\n\n# 09. Back to the gates of that London factory\n\nSuppose you could go back two hundred years.\n\nYou know how steam engines will change production. You know which industries will grow and what fortunes the Industrial Revolution will create.\n\nAny businessman of that time would give everything for what you know.\n\nAnd still, standing at the gates of that factory, you have one small problem.\n\nYou don't have the money to buy it.\n\nToday you carry a device in your pocket that can run a business.\n\nYou have access to millions of lines of open code written by engineers all over the world. You can build an app, research a market in another country, make content in several languages and sell your services to people you've never met.\n\nYou can do all of that tonight, when you get home from work.\n\nI often think about how people will tell their kids, ten years from now, about the first years of AI.\n\nSomeone will say he wanted to start a business but didn't have the time.\n\nSomeone will say the technology looked too complicated.\n\nAnd someone will pull out an old laptop and show where his company began.\n\nLook at the cover one more time.\n\nImagine the guy in the middle of that beam is you.\n\nTomorrow morning your ten AI workers are ready to start.\n\n**What will you have them do first?**\n\n*by* [*@coolerwave*](https://x.com/coolerwave)",
+          "previewText": "One person, ten AI workers and seven businesses I would start with $100. With the math, the prompts and the real costs.\nLook at the cover.\nIn 1932, eleven workers sat on a steel beam high above",
+          "coverImageUrl": "https://pbs.twimg.com/media/HZqQnCQXgAACI19.jpg",
+          "isFull": true
+        },
+        "conversationId": "2133201441011458428",
+        "lang": "zxx",
+        "metrics": {
+          "likes": 316,
+          "retweets": 34,
+          "replies": 23,
+          "quotes": 15,
+          "bookmarks": 443,
+          "views": 120727
+        },
+        "urls": [
+          {
+            "shortUrl": "https://t.co/w7dmPLy0Ja",
+            "expandedUrl": "https://x.com/i/article/2133176049286488064",
+            "displayUrl": "x.com/i/article/2133…"
+          }
+        ],
+        "media": [],
+        "fetchedAt": 1798425462737
+      },
+      "lang": "en",
+      "metrics": {
+        "likes": 120,
+        "retweets": 2,
+        "replies": 68,
+        "quotes": 0,
+        "bookmarks": 47,
+        "views": 4452
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3iDpdLTOGE",
+          "expandedUrl": "http://github.com/rapidfuzz/RapidFuzz",
+          "displayUrl": "github.com/rapidfuzz/Rapi…"
+        },
+        {
+          "shortUrl": "https://t.co/q0WM5qE7NJ",
+          "expandedUrl": "http://github.com/ggerganov/whisper.cpp",
+          "displayUrl": "github.com/ggerganov/whis…"
+        },
+        {
+          "shortUrl": "https://t.co/2EYUNoK91z",
+          "expandedUrl": "http://github.com/MaartenGr/BERTopic",
+          "displayUrl": "github.com/MaartenGr/BERT…"
+        },
+        {
+          "shortUrl": "https://t.co/bncrhSy7Jq",
+          "expandedUrl": "http://github.com/mem0ai/mem0",
+          "displayUrl": "github.com/mem0ai/mem0"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137282912168882176/vid/avc1/1080x1350/uIdRiQIeAH_48DDZ.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "fetchedAt": 1798425462737
+    },
+    {
+      "id": "2137241969499987970",
+      "url": "https://x.com/AleiahLock/status/2137241969499987970",
+      "authorId": "1766240902551609344",
+      "authorHandle": "AleiahLock",
+      "authorName": "Aleiah",
+      "authorFollowersCount": 28278,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T17:39:28.000Z",
+      "text": "HENTAI LOVERS, HERE'S MY CHRISTMAS GIFT FOR YOU\n\ni put 88,000+ adult titles in one place\n\nhentai manga, manhwa,  yaoi, doujinshi & comics from around the world\n\nexplore every genre and find your next obsession\n\nhttps://hentaiatlas.app\n\nsave this and thank me later.\n\n18+ only",
+      "conversationId": "2137241969499987970",
+      "lang": "en",
+      "metrics": {
+        "likes": 17278,
+        "retweets": 840,
+        "replies": 245,
+        "quotes": 124,
+        "bookmarks": 38016,
+        "views": 4837060
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/yCinNwta4f",
+          "expandedUrl": "https://hentaiatlas.app",
+          "displayUrl": "hentaiatlas.app"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137233903463063553/vid/avc1/1920x1080/VWHMAcWEZiJkg8Te.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798425462737
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137288856588165269",
+      "role": "op",
+      "author": "@Ainne_Queen",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T20:45:46.000Z",
+      "url": "https://x.com/Ainne_Queen/status/2137288856588165269",
+      "text": "14 repos that let your AI agent build a game from blank screen to trailer\n\n1. http://github.com/Donchitos/Claude-Code-Game-Studios (Director)\n2. http://github.com/CoplayDev/unity-mcp (Unity dev)\n3. http://github.com/princeton-vl/infinigen (World builder)\n4. http://github.com/ahujasid/mcp-for-blender (3D artist)\n5. http://github.com/microsoft/TRELLIS.2 (Image to 3D)\n6. http://github.com/VAST-AI-Research/UniRig (Rigging)\n7. http://github.com/Tencent-Hunyuan/HY-Motion-1.0 (Animator)\n8. http://github.com/undreamai/LLMUnity (Talking NPCs)\n9. http://github.com/hexgrad/kokoro (Voice acting)\n10. http://github.com/ACE-Music/ACE-Step-1.5 (Composer)\n11. http://github.com/Tencent-Hunyuan/HunyuanVideo-Foley (Sound effects)\n12. http://github.com/MirrorNetworking/Mirror (Multiplayer)\n13. http://github.com/ramenvr/autopilot (Playtester)\n14. http://github.com/heygen-com/hyperframes (Trailer)\n\nthe only one without a job in this studio is you",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/dSgbUkjaTj",
+          "expandedUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+          "displayUrl": "github.com/Donchitos/Clau…"
+        },
+        {
+          "shortUrl": "https://t.co/TZnv52SYyu",
+          "expandedUrl": "https://github.com/CoplayDev/unity-mcp",
+          "displayUrl": "github.com/CoplayDev/unit…"
+        },
+        {
+          "shortUrl": "https://t.co/hmcBYAags6",
+          "expandedUrl": "https://github.com/princeton-vl/infinigen",
+          "displayUrl": "github.com/princeton-vl/i…"
+        },
+        {
+          "shortUrl": "https://t.co/2aEw6SxbDi",
+          "expandedUrl": "https://github.com/ahujasid/mcp-for-blender",
+          "displayUrl": "github.com/ahujasid/mcp-f…"
+        },
+        {
+          "shortUrl": "https://t.co/C9wEDSGAGf",
+          "expandedUrl": "https://github.com/microsoft/TRELLIS.2",
+          "displayUrl": "github.com/microsoft/TREL…"
+        },
+        {
+          "shortUrl": "https://t.co/3Hh0SN3BG5",
+          "expandedUrl": "http://github.com/Donchitos/Claude-Code-Game-Studios",
+          "displayUrl": "github.com/Donchitos/Clau…"
+        },
+        {
+          "shortUrl": "https://t.co/5Snn1pzN4i",
+          "expandedUrl": "http://github.com/CoplayDev/unity-mcp",
+          "displayUrl": "github.com/CoplayDev/unit…"
+        },
+        {
+          "shortUrl": "https://t.co/xeOfqedaJg",
+          "expandedUrl": "http://github.com/princeton-vl/infinigen",
+          "displayUrl": "github.com/princeton-vl/i…"
+        },
+        {
+          "shortUrl": "https://t.co/DxPd6gjAbA",
+          "expandedUrl": "http://github.com/ahujasid/mcp-for-blender",
+          "displayUrl": "github.com/ahujasid/mcp-f…"
+        },
+        {
+          "shortUrl": "https://t.co/fVEYAE6DRg",
+          "expandedUrl": "http://github.com/microsoft/TRELLIS.2",
+          "displayUrl": "github.com/microsoft/TREL…"
+        },
+        {
+          "shortUrl": "https://t.co/dp5LaPQqhP",
+          "expandedUrl": "http://github.com/VAST-AI-Research/UniRig",
+          "displayUrl": "github.com/VAST-AI-Resear…"
+        },
+        {
+          "shortUrl": "https://t.co/ZUgwQApGES",
+          "expandedUrl": "http://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+          "displayUrl": "github.com/Tencent-Hunyua…"
+        },
+        {
+          "shortUrl": "https://t.co/4aU7X0WmKk",
+          "expandedUrl": "http://github.com/undreamai/LLMUnity",
+          "displayUrl": "github.com/undreamai/LLMU…"
+        },
+        {
+          "shortUrl": "https://t.co/jDzeIWz1ir",
+          "expandedUrl": "http://github.com/hexgrad/kokoro",
+          "displayUrl": "github.com/hexgrad/kokoro"
+        },
+        {
+          "shortUrl": "https://t.co/EodUDJq6nJ",
+          "expandedUrl": "http://github.com/ACE-Music/ACE-Step-1.5",
+          "displayUrl": "github.com/ACE-Music/ACE-…"
+        },
+        {
+          "shortUrl": "https://t.co/GYwGdIwoVN",
+          "expandedUrl": "http://github.com/Tencent-Hunyuan/HunyuanVideo-Foley",
+          "displayUrl": "github.com/Tencent-Hunyua…"
+        },
+        {
+          "shortUrl": "https://t.co/raWat5qlHf",
+          "expandedUrl": "http://github.com/MirrorNetworking/Mirror",
+          "displayUrl": "github.com/MirrorNetworki…"
+        },
+        {
+          "shortUrl": "https://t.co/iYef6H78I1",
+          "expandedUrl": "http://github.com/ramenvr/autopilot",
+          "displayUrl": "github.com/ramenvr/autopi…"
+        },
+        {
+          "shortUrl": "https://t.co/LGNg0Lsrif",
+          "expandedUrl": "http://github.com/heygen-com/hyperframes",
+          "displayUrl": "github.com/heygen-com/hyp…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137285599950229504/vid/avc1/1920x1080/pXc72CAuhqOK3TV5.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 78,
+        "retweets": 8,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 148,
+        "views": 5493
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137241969499987970",
+      "role": "reply",
+      "author": "@AleiahLock",
+      "authorHandle": "AleiahLock",
+      "authorName": "Aleiah",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T17:39:28.000Z",
+      "url": "https://x.com/AleiahLock/status/2137241969499987970",
+      "text": "HENTAI LOVERS, HERE'S MY CHRISTMAS GIFT FOR YOU\n\ni put 88,000+ adult titles in one place\n\nhentai manga, manhwa,  yaoi, doujinshi & comics from around the world\n\nexplore every genre and find your next obsession\n\nhttps://hentaiatlas.app\n\nsave this and thank me later.\n\n18+ only",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/yCinNwta4f",
+          "expandedUrl": "https://hentaiatlas.app",
+          "displayUrl": "hentaiatlas.app"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137233903463063553/vid/avc1/1920x1080/VWHMAcWEZiJkg8Te.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 17278,
+        "retweets": 840,
+        "replies": 245,
+        "quotes": 124,
+        "bookmarks": 38016,
+        "views": 4837060
+      },
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137160285081448595",
+      "role": "reply",
+      "author": "@_Aquarelle",
+      "authorHandle": "_Aquarelle",
+      "authorName": "Eva Aquarelle",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T12:14:53.000Z",
+      "url": "https://x.com/_Aquarelle/status/2137160285081448595",
+      "text": "Got a blue checkmark on X?\nCreating content but still not getting payouts like this?\n\nGrab my entire AI toolkit for free\n\nhttps://xtools-ai.web.app/",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/kBNScKOgxn",
+          "expandedUrl": "https://xtools-ai.web.app/",
+          "displayUrl": "xtools-ai.web.app"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hai3k81WkAAhckS.jpg",
+          "width": 1280,
+          "height": 1166
+        }
+      ],
+      "metrics": {
+        "likes": 2364,
+        "retweets": 154,
+        "replies": 224,
+        "quotes": 14,
+        "bookmarks": 1645,
+        "views": 258236
+      },
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137270771038711922",
+      "role": "reply",
+      "author": "@Qw0rthless",
+      "authorHandle": "Qw0rthless",
+      "authorName": "worthless",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T19:33:55.000Z",
+      "url": "https://x.com/Qw0rthless/status/2137270771038711922",
+      "text": "HOLY F*CK, I should've never put Grok in charge of Louvre security.\n\nImagine putting 4 AI models in charge of Louvre security during the jewelry heist.\n\nGPT-6.3 Astra locked down the entire museum.\n\nClaude was more concerned about the robbers cutting themselves.\n\nGemini thought they were replacing the glass.\n\nAnd Grok?\n\nBro was already checking the British Museum's new arrivals page",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137270633373343745/vid/avc1/1080x1350/-s15Znf_K6bEnrNf.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "metrics": {
+        "likes": 597,
+        "retweets": 20,
+        "replies": 28,
+        "quotes": 9,
+        "bookmarks": 173,
+        "views": 78156
+      },
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137283424872456458",
+      "role": "reply",
+      "author": "@coolerwave",
+      "authorHandle": "coolerwave",
+      "authorName": "Cooler",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T20:24:11.000Z",
+      "url": "https://x.com/coolerwave/status/2137283424872456458",
+      "text": "0 → 13,990 followers on X in 10 weeks.\n23.5M impressions.\n\n9 Grok Bots got me here. The full team is in the first reply.\nBut the next 10K needs new bots, so I hired 4 more Grok Bots.\nEach one can spin up its own Grok agents when a job is too big for one ↓\n\n[ 10 / HOOK CHECKER ] NEW\nOn day 6 my reach dropped 80%. I'd used the same opening for 3 weeks.\nThis Grok Bot makes sure it never happens again.\nPrompt: \"Before I post, compare my new opening with my last 30. If it's too close to any of them, flag it and give me 3 fresh versions.\"\nTool: http://github.com/rapidfuzz/RapidFuzz → finds lines that are too similar\n\n[ 11 / CAPTIONS ] NEW\nMost people watch with the sound off.\nPrompt: \"Make word-by-word captions for this video, then tell me which 3 seconds should be the on-screen hook.\"\nTool: http://github.com/ggerganov/whisper.cpp → fast local captions\n\n[ 12 / REPLY MINER ] NEW\nMy comments tell me what to post next.\nPrompt: \"Group the replies under my last 20 posts by topic. Show me the questions people keep asking that I haven't answered yet.\"\nTool: http://github.com/MaartenGr/BERTopic → groups thousands of replies into topics\n\n[ 13 / MEMORY ] NEW\nGrok Bots forget your rules. This one doesn't let them.\nPrompt: \"Save every rule and correction I give you. Read them before every task and tell me if a new task breaks one.\"\nTool: http://github.com/mem0ai/mem0 → shared memory for all your Grok Bots\n\nThey prepare it. I hit Publish. Nothing goes live without my yes.\n\nThanks @elonmusk for Grok agents. They turned a few Grok Bots into a whole team.\n\nMy take: bots don't grow an account. They give you more good shots. The posts that win are still the ones you'd actually stop scrolling for.",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3iDpdLTOGE",
+          "expandedUrl": "http://github.com/rapidfuzz/RapidFuzz",
+          "displayUrl": "github.com/rapidfuzz/Rapi…"
+        },
+        {
+          "shortUrl": "https://t.co/q0WM5qE7NJ",
+          "expandedUrl": "http://github.com/ggerganov/whisper.cpp",
+          "displayUrl": "github.com/ggerganov/whis…"
+        },
+        {
+          "shortUrl": "https://t.co/2EYUNoK91z",
+          "expandedUrl": "http://github.com/MaartenGr/BERTopic",
+          "displayUrl": "github.com/MaartenGr/BERT…"
+        },
+        {
+          "shortUrl": "https://t.co/bncrhSy7Jq",
+          "expandedUrl": "http://github.com/mem0ai/mem0",
+          "displayUrl": "github.com/mem0ai/mem0"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137282912168882176/vid/avc1/1080x1350/uIdRiQIeAH_48DDZ.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "quotedPost": {
+        "id": "2133201441011458428",
+        "url": "https://x.com/coolerwave/status/2133201441011458428",
+        "authorHandle": "coolerwave",
+        "authorName": "Cooler",
+        "createdAt": "2026-12-16T14:03:51.000Z",
+        "text": "https://x.com/i/article/2133176049286488064",
+        "media": []
+      },
+      "metrics": {
+        "likes": 120,
+        "retweets": 2,
+        "replies": 68,
+        "quotes": 0,
+        "bookmarks": 47,
+        "views": 4452
+      },
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137297351920271854",
+      "role": "reply",
+      "author": "@kuprestilz",
+      "authorHandle": "kuprestilz",
+      "authorName": "Kupres Tilzer",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:19:32.000Z",
+      "url": "https://x.com/kuprestilz/status/2137297351920271854",
+      "text": "@Ainne_Queen rigging always killed my side projects, gonna try unirig this weekend",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 5,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 164
+      },
+      "inReplyToId": "2137288856588165269",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137298750305354059",
+      "role": "reply",
+      "author": "@Ainne_Queen",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:25:05.000Z",
+      "url": "https://x.com/Ainne_Queen/status/2137298750305354059",
+      "text": "@kuprestilz If you try it, could you give me some feedback? I'm curious to hear how it compares",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 146
+      },
+      "inReplyToId": "2137297351920271854",
+      "indentation": 1
+    },
+    {
+      "index": 7,
+      "id": "2137292952233758948",
+      "role": "reply",
+      "author": "@0xAIlabs",
+      "authorHandle": "0xAIlabs",
+      "authorName": "Lyren_o",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:02:03.000Z",
+      "url": "https://x.com/0xAIlabs/status/2137292952233758948",
+      "text": "@Ainne_Queen a whole game studio in 14 links, saved. talking npcs is the one im trying first",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 107
+      },
+      "inReplyToId": "2137288856588165269",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2137294403555467413",
+      "role": "reply",
+      "author": "@Ainne_Queen",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:07:49.000Z",
+      "url": "https://x.com/Ainne_Queen/status/2137294403555467413",
+      "text": "@0xAIlabs If you're working with Claude, I recommend the 3D artist's repository. It'll solve Claude's biggest problem",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 85
+      },
+      "inReplyToId": "2137292952233758948",
+      "indentation": 1
+    },
+    {
+      "index": 9,
+      "id": "2137297504542531709",
+      "role": "reply",
+      "author": "@itshavis",
+      "authorHandle": "itshavis",
+      "authorName": "Havis",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:20:08.000Z",
+      "url": "https://x.com/itshavis/status/2137297504542531709",
+      "text": "@Ainne_Queen blender mcp alone saved me so many hours.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 121
+      },
+      "inReplyToId": "2137288856588165269",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2137298117414318092",
+      "role": "reply",
+      "author": "@Ainne_Queen",
+      "authorHandle": "Ainne_Queen",
+      "authorName": "Ainne",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:22:34.000Z",
+      "url": "https://x.com/Ainne_Queen/status/2137298117414318092",
+      "text": "@itshavis Got it, I'll keep that in mind",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 101
+      },
+      "inReplyToId": "2137297504542531709",
+      "indentation": 1
+    }
+  ]
+}

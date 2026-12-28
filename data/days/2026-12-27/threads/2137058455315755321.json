@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137058455315755321",
+    "rank": 4,
+    "score": 84,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "OpenPersonGS v0.2.0: 8-stage single-photo to 3D Gaussian Splatting human pipeline",
+    "summary": "MIT-licensed workflow swaps Orbit LoRAs for fixed-camera self-rotation to generate 1.63M SH2 splats on a single RTX 3090 with a 60 fps WebGL viewer.",
+    "reason": "open-source 3D asset pipeline",
+    "authorHandle": "NO8D_2026",
+    "authorName": "NO8D",
+    "authorVerified": true,
+    "authorFollowersCount": 1467,
+    "createdAt": "2026-12-27T05:30:15.000Z",
+    "xUrl": "https://x.com/NO8D_2026/status/2137058455315755321",
+    "refUrl": "https://github.com/justianbuilds/OpenPersonGS",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 27,
+      "retweets": 2,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 35,
+      "views": 1888
+    },
+    "numPosts": 7,
+    "repliesCount": 6,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137058455315755321.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137058455315755321",
+    "url": "https://x.com/NO8D_2026/status/2137058455315755321",
+    "authorId": "2025158726853025792",
+    "authorHandle": "NO8D_2026",
+    "authorName": "NO8D",
+    "authorFollowersCount": 1467,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T05:30:15.000Z",
+    "text": "Turning a single portrait photo into a 3D Gaussian Splatting human usually ends in sliced calves, doubled heels, and plastic skin.\n\nOpenPersonGS v0.2.0 (MIT) breaks that into an 8-stage render-and-inspect pipeline verified end-to-end on a single RTX 3090 (24 GB), with presets from 16 GB cards up to RTX 5090.\n\nWhat actually moved the needle in their RTX 3090 run (1.63M SH2 splats, 60 fps offline WebGL viewer):\n- Ditched Orbit LoRAs for fixed-camera self-rotation (MiniMax H3 Ref2VA, 124 frames, ~14.5 min) -> 0.975 px median calibration error\n- Lower-body non-rigid dewarp before multi-view refinement -> ankle drift 19.64 px -> 5.23 px, sole drift 6.99 px -> 2.19 px\n- Differentiable per-splat attribution cut wrist halo hits from 147/392 to 0/392; 1,080-view QA sweep finished with 0 alerts\n- Ships a drop-in Codex / Claude Code skill so your agent enforces the stage gates\n\nTrade-offs to know: it's an 8-stage workflow (~14.5 min for the turnaround alone), relies on an external turnaround video pass, and so far only the 24 GB RTX 3090 preset is hardware-verified on a standing synthetic portrait.\n\nhttps://github.com/justianbuilds/OpenPersonGS",
+    "conversationId": "2137058455315755321",
+    "lang": "en",
+    "metrics": {
+      "likes": 27,
+      "retweets": 2,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 35,
+      "views": 1888
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/JBfjOGNep6",
+        "expandedUrl": "https://github.com/justianbuilds/OpenPersonGS",
+        "displayUrl": "github.com/justianbuilds/…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/ext_tw_video/2137058444662206464/pu/vid/avc1/760x464/Q1ERwiGJMGxdT3Ho.mp4?tag=14",
+        "width": 760,
+        "height": 464
+      }
+    ],
+    "fetchedAt": 1798425412616
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137178614861074628",
+      "url": "https://x.com/vanchYe/status/2137178614861074628",
+      "authorId": "1780455266263396352",
+      "authorHandle": "vanchYe",
+      "authorName": "Vanch Ye · Mac Local AI",
+      "authorFollowersCount": 370,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T13:27:43.000Z",
+      "text": "@NO8D_2026 Doubled heels and plastic skin are the classic single-photo 3D splat failure mode. On M3 Max MLX I've had better luck bypassing splats with distilled mesh ports like TRELLIS 2 Turbo Q8 (78s at 512), though hair still needs work. How's back-view hallucination on OpenPersonGS?",
+      "conversationId": "2137058455315755321",
+      "inReplyToId": "2137058455315755321",
+      "inReplyToHandle": "NO8D_2026",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 23
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425412616
+    },
+    {
+      "id": "2137187881739248020",
+      "url": "https://x.com/NO8D_2026/status/2137187881739248020",
+      "authorId": "2025158726853025792",
+      "authorHandle": "NO8D_2026",
+      "authorName": "NO8D",
+      "authorFollowersCount": 1467,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T14:04:32.000Z",
+      "text": "@vanchYe Still needs more testing on that front. The author notes back-view hair and seams come from the turnaround video pass, so how cleanly it holds up in practice remains to be seen. A 78s mesh sounds great though, and hair is always the toughest part.",
+      "conversationId": "2137058455315755321",
+      "inReplyToId": "2137178614861074628",
+      "inReplyToHandle": "vanchYe",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 34
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425412616
+    },
+    {
+      "id": "2137293608961147028",
+      "url": "https://x.com/ediz_mercan/status/2137293608961147028",
+      "authorId": "1282388428882153473",
+      "authorHandle": "ediz_mercan",
+      "authorName": "Eddiz",
+      "authorFollowersCount": 740,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:04:40.000Z",
+      "text": "a lot of you took a close look at him, thank you for all the interest! now you can look inside too.\n\nthe code behind this face is on github, all 17,393 lines:\nhttps://github.com/EddizEge/nobody",
+      "conversationId": "2137293608961147028",
+      "quotedPostId": "2137246287665782863",
+      "quotedPost": {
+        "id": "2137246287665782863",
+        "url": "https://x.com/ediz_mercan/status/2137246287665782863",
+        "authorId": "1282388428882153473",
+        "authorHandle": "ediz_mercan",
+        "authorName": "Eddiz",
+        "authorFollowersCount": 740,
+        "authorVerified": true,
+        "createdAt": "2026-12-27T17:56:37.000Z",
+        "text": "this man is 17,000 lines of code. claude opus 5.6 wrote every one of them, and you can pull his cheek.\n\nno 3d scans, no image files. your browser draws him live. splash him and he flinches. drag one slider and he goes from 8 to 90.\n\ntry it yourself, link below.",
+        "conversationId": "2137246287665782863",
+        "lang": "en",
+        "metrics": {
+          "likes": 2624,
+          "retweets": 203,
+          "replies": 155,
+          "quotes": 47,
+          "bookmarks": 2246,
+          "views": 171002
+        },
+        "urls": [],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137246126642241536/vid/avc1/1080x1350/bQgfAJRxAAQFMHoh.mp4?tag=29",
+            "width": 1080,
+            "height": 1350
+          }
+        ],
+        "fetchedAt": 1798425412616
+      },
+      "lang": "en",
+      "metrics": {
+        "likes": 132,
+        "retweets": 5,
+        "replies": 7,
+        "quotes": 1,
+        "bookmarks": 177,
+        "views": 5482
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/A3XvToxXHp",
+          "expandedUrl": "https://github.com/EddizEge/nobody",
+          "displayUrl": "github.com/EddizEge/nobody"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HakxK_uXYAAuoBW.jpg",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "fetchedAt": 1798425412616
+    },
+    {
+      "id": "2137312157406785803",
+      "url": "https://x.com/Michael_Moroz_/status/2137312157406785803",
+      "authorId": "840468656299618304",
+      "authorHandle": "Michael_Moroz_",
+      "authorName": "Mykhailo Moroz",
+      "authorFollowersCount": 13391,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T22:18:22.000Z",
+      "text": "My tiny side project on shadertoy, an improved version my bidirectional path tracer shader, but more physically accurate: https://www.shadertoy.com/view/NfsfWf\nThis time I do an analytical integral over the sampled laser paths  visible from each paths vertex to get exact scattered light",
+      "conversationId": "2137312157406785803",
+      "lang": "en",
+      "metrics": {
+        "likes": 319,
+        "retweets": 18,
+        "replies": 16,
+        "quotes": 3,
+        "bookmarks": 144,
+        "views": 7610
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/F3Xvfot3qP",
+          "expandedUrl": "https://www.shadertoy.com/view/NfsfWf",
+          "displayUrl": "shadertoy.com/view/NfsfWf"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137310667937918976/vid/avc1/1604x900/WA1mPIAugvuvxj5p.mp4?tag=29",
+          "width": 1604,
+          "height": 900
+        }
+      ],
+      "fetchedAt": 1798425412616
+    },
+    {
+      "id": "2137005982467428692",
+      "url": "https://x.com/ZDi____/status/2137005982467428692",
+      "authorId": "1801038031849160704",
+      "authorHandle": "ZDi____",
+      "authorName": "ZD1908",
+      "authorFollowersCount": 683,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T02:01:44.000Z",
+      "text": "I've vibed a cross-platform Vulkan implementation of Intel's Open Image Denoise 3, and a pruned version which reduces convolution MACs by ~70% and ~3x speedup over the base model in RTX 3060, 2x in 5090 with close results.\n\nhttps://github.com/ZDisket/oidn3-vulkan",
+      "conversationId": "2137005982467428692",
+      "lang": "en",
+      "metrics": {
+        "likes": 299,
+        "retweets": 12,
+        "replies": 15,
+        "quotes": 1,
+        "bookmarks": 234,
+        "views": 15400
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Hz5lLgUu3Z",
+          "expandedUrl": "https://github.com/ZDisket/oidn3-vulkan",
+          "displayUrl": "github.com/ZDisket/oidn3-…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137003916692766722/vid/avc1/1920x1080/pfADsw69MZgWdwlI.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798425412616
+    },
+    {
+      "id": "2137035751141539947",
+      "url": "https://x.com/cutetoxicguy/status/2137035751141539947",
+      "authorId": "979737336",
+      "authorHandle": "cutetoxicguy",
+      "authorName": "CuteGuy☣️",
+      "authorFollowersCount": 626,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T04:00:01.000Z",
+      "text": "🎨 NVIDIA’s Texture Space Material Diffusion generates PBR maps directly in a mesh’s UV layout. It can work from photos, text, or lower-resolution material maps.\n\nJacob Munkberg, Peter Kocsis (@KocsisPeter), and Jon Hasselgren start by projecting input views into texture space. The model can see which parts of the same surface each camera observed.\n\nIt also receives world positions and normals for the texels. Those signals help connect neighboring points on the 3D surface when a UV seam puts them far apart on the map.\n\nThe model adapts Wan 2.1-1.3B, a video diffusion transformer. Here the sequence dimension carries projected views and material inputs that the transformer can process together.\n\n🧱 The outputs include base color and a packed image for height, roughness, and metallicity. The model also estimates material colors without the lighting baked into the source photos.\n\nWhen only one view is available, unseen texels are inferred. Additional views give the model more observed surface to work with.\n\nThe authors trained on 120,000 path-traced TexVerse objects. Training resolution was progressively increased from 512² to 2,048².\n\n🔍 Inference can scale beyond that training resolution. The method refines 2K crops on an 8K map and shifts the crop grid between denoising steps to hide boundaries.\n\nFor very large captures, it divides the input views into overlapping groups. Each texel uses predictions from the groups that observed it best.\n\nOne comparison shows the same object using 17 views at 2K and 117 views at 8K. The denser capture and higher resolution recovered finer material details, with the results shown under new lighting.\n\n🔗 https://nvlabs.github.io/texdiffusion/\n\n#PBR #3DTexturing",
+      "conversationId": "2137035751141539947",
+      "lang": "en",
+      "metrics": {
+        "likes": 26,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 41,
+        "views": 1291
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3mb9mphOUM",
+          "expandedUrl": "https://nvlabs.github.io/texdiffusion/",
+          "displayUrl": "nvlabs.github.io/texdiffusion/"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136864828975095808/vid/avc1/1920x1080/eUGDtMXtEk-Mv6zZ.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaerP4FXIAExeyN.jpg",
+          "width": 2683,
+          "height": 1108
+        }
+      ],
+      "fetchedAt": 1798425412616
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137058455315755321",
+      "role": "op",
+      "author": "@NO8D_2026",
+      "authorHandle": "NO8D_2026",
+      "authorName": "NO8D",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T05:30:15.000Z",
+      "url": "https://x.com/NO8D_2026/status/2137058455315755321",
+      "text": "Turning a single portrait photo into a 3D Gaussian Splatting human usually ends in sliced calves, doubled heels, and plastic skin.\n\nOpenPersonGS v0.2.0 (MIT) breaks that into an 8-stage render-and-inspect pipeline verified end-to-end on a single RTX 3090 (24 GB), with presets from 16 GB cards up to RTX 5090.\n\nWhat actually moved the needle in their RTX 3090 run (1.63M SH2 splats, 60 fps offline WebGL viewer):\n- Ditched Orbit LoRAs for fixed-camera self-rotation (MiniMax H3 Ref2VA, 124 frames, ~14.5 min) -> 0.975 px median calibration error\n- Lower-body non-rigid dewarp before multi-view refinement -> ankle drift 19.64 px -> 5.23 px, sole drift 6.99 px -> 2.19 px\n- Differentiable per-splat attribution cut wrist halo hits from 147/392 to 0/392; 1,080-view QA sweep finished with 0 alerts\n- Ships a drop-in Codex / Claude Code skill so your agent enforces the stage gates\n\nTrade-offs to know: it's an 8-stage workflow (~14.5 min for the turnaround alone), relies on an external turnaround video pass, and so far only the 24 GB RTX 3090 preset is hardware-verified on a standing synthetic portrait.\n\nhttps://github.com/justianbuilds/OpenPersonGS",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/JBfjOGNep6",
+          "expandedUrl": "https://github.com/justianbuilds/OpenPersonGS",
+          "displayUrl": "github.com/justianbuilds/…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2137058444662206464/pu/vid/avc1/760x464/Q1ERwiGJMGxdT3Ho.mp4?tag=14",
+          "width": 760,
+          "height": 464
+        }
+      ],
+      "metrics": {
+        "likes": 27,
+        "retweets": 2,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 35,
+        "views": 1888
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137005982467428692",
+      "role": "reply",
+      "author": "@ZDi____",
+      "authorHandle": "ZDi____",
+      "authorName": "ZD1908",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T02:01:44.000Z",
+      "url": "https://x.com/ZDi____/status/2137005982467428692",
+      "text": "I've vibed a cross-platform Vulkan implementation of Intel's Open Image Denoise 3, and a pruned version which reduces convolution MACs by ~70% and ~3x speedup over the base model in RTX 3060, 2x in 5090 with close results.\n\nhttps://github.com/ZDisket/oidn3-vulkan",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Hz5lLgUu3Z",
+          "expandedUrl": "https://github.com/ZDisket/oidn3-vulkan",
+          "displayUrl": "github.com/ZDisket/oidn3-…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137003916692766722/vid/avc1/1920x1080/pfADsw69MZgWdwlI.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 299,
+        "retweets": 12,
+        "replies": 15,
+        "quotes": 1,
+        "bookmarks": 234,
+        "views": 15400
+      },
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137312157406785803",
+      "role": "reply",
+      "author": "@Michael_Moroz_",
+      "authorHandle": "Michael_Moroz_",
+      "authorName": "Mykhailo Moroz",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T22:18:22.000Z",
+      "url": "https://x.com/Michael_Moroz_/status/2137312157406785803",
+      "text": "My tiny side project on shadertoy, an improved version my bidirectional path tracer shader, but more physically accurate: https://www.shadertoy.com/view/NfsfWf\nThis time I do an analytical integral over the sampled laser paths  visible from each paths vertex to get exact scattered light",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/F3Xvfot3qP",
+          "expandedUrl": "https://www.shadertoy.com/view/NfsfWf",
+          "displayUrl": "shadertoy.com/view/NfsfWf"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137310667937918976/vid/avc1/1604x900/WA1mPIAugvuvxj5p.mp4?tag=29",
+          "width": 1604,
+          "height": 900
+        }
+      ],
+      "metrics": {
+        "likes": 319,
+        "retweets": 18,
+        "replies": 16,
+        "quotes": 3,
+        "bookmarks": 144,
+        "views": 7610
+      },
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137293608961147028",
+      "role": "reply",
+      "author": "@ediz_mercan",
+      "authorHandle": "ediz_mercan",
+      "authorName": "Eddiz",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T21:04:40.000Z",
+      "url": "https://x.com/ediz_mercan/status/2137293608961147028",
+      "text": "a lot of you took a close look at him, thank you for all the interest! now you can look inside too.\n\nthe code behind this face is on github, all 17,393 lines:\nhttps://github.com/EddizEge/nobody",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/A3XvToxXHp",
+          "expandedUrl": "https://github.com/EddizEge/nobody",
+          "displayUrl": "github.com/EddizEge/nobody"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HakxK_uXYAAuoBW.jpg",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "quotedPost": {
+        "id": "2137246287665782863",
+        "url": "https://x.com/ediz_mercan/status/2137246287665782863",
+        "authorHandle": "ediz_mercan",
+        "authorName": "Eddiz",
+        "createdAt": "2026-12-27T17:56:37.000Z",
+        "text": "this man is 17,000 lines of code. claude opus 5.6 wrote every one of them, and you can pull his cheek.\n\nno 3d scans, no image files. your browser draws him live. splash him and he flinches. drag one slider and he goes from 8 to 90.\n\ntry it yourself, link below.",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137246126642241536/vid/avc1/1080x1350/bQgfAJRxAAQFMHoh.mp4?tag=29",
+            "width": 1080,
+            "height": 1350
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 132,
+        "retweets": 5,
+        "replies": 7,
+        "quotes": 1,
+        "bookmarks": 177,
+        "views": 5482
+      },
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137035751141539947",
+      "role": "reply",
+      "author": "@cutetoxicguy",
+      "authorHandle": "cutetoxicguy",
+      "authorName": "CuteGuy☣️",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T04:00:01.000Z",
+      "url": "https://x.com/cutetoxicguy/status/2137035751141539947",
+      "text": "🎨 NVIDIA’s Texture Space Material Diffusion generates PBR maps directly in a mesh’s UV layout. It can work from photos, text, or lower-resolution material maps.\n\nJacob Munkberg, Peter Kocsis (@KocsisPeter), and Jon Hasselgren start by projecting input views into texture space. The model can see which parts of the same surface each camera observed.\n\nIt also receives world positions and normals for the texels. Those signals help connect neighboring points on the 3D surface when a UV seam puts them far apart on the map.\n\nThe model adapts Wan 2.1-1.3B, a video diffusion transformer. Here the sequence dimension carries projected views and material inputs that the transformer can process together.\n\n🧱 The outputs include base color and a packed image for height, roughness, and metallicity. The model also estimates material colors without the lighting baked into the source photos.\n\nWhen only one view is available, unseen texels are inferred. Additional views give the model more observed surface to work with.\n\nThe authors trained on 120,000 path-traced TexVerse objects. Training resolution was progressively increased from 512² to 2,048².\n\n🔍 Inference can scale beyond that training resolution. The method refines 2K crops on an 8K map and shifts the crop grid between denoising steps to hide boundaries.\n\nFor very large captures, it divides the input views into overlapping groups. Each texel uses predictions from the groups that observed it best.\n\nOne comparison shows the same object using 17 views at 2K and 117 views at 8K. The denser capture and higher resolution recovered finer material details, with the results shown under new lighting.\n\n🔗 https://nvlabs.github.io/texdiffusion/\n\n#PBR #3DTexturing",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3mb9mphOUM",
+          "expandedUrl": "https://nvlabs.github.io/texdiffusion/",
+          "displayUrl": "nvlabs.github.io/texdiffusion/"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136864828975095808/vid/avc1/1920x1080/eUGDtMXtEk-Mv6zZ.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaerP4FXIAExeyN.jpg",
+          "width": 2683,
+          "height": 1108
+        }
+      ],
+      "metrics": {
+        "likes": 26,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 41,
+        "views": 1291
+      },
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137178614861074628",
+      "role": "reply",
+      "author": "@vanchYe",
+      "authorHandle": "vanchYe",
+      "authorName": "Vanch Ye · Mac Local AI",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T13:27:43.000Z",
+      "url": "https://x.com/vanchYe/status/2137178614861074628",
+      "text": "@NO8D_2026 Doubled heels and plastic skin are the classic single-photo 3D splat failure mode. On M3 Max MLX I've had better luck bypassing splats with distilled mesh ports like TRELLIS 2 Turbo Q8 (78s at 512), though hair still needs work. How's back-view hallucination on OpenPersonGS?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 23
+      },
+      "inReplyToId": "2137058455315755321",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137187881739248020",
+      "role": "reply",
+      "author": "@NO8D_2026",
+      "authorHandle": "NO8D_2026",
+      "authorName": "NO8D",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T14:04:32.000Z",
+      "url": "https://x.com/NO8D_2026/status/2137187881739248020",
+      "text": "@vanchYe Still needs more testing on that front. The author notes back-view hair and seams come from the turnaround video pass, so how cleanly it holds up in practice remains to be seen. A 78s mesh sounds great though, and hair is always the toughest part.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 34
+      },
+      "inReplyToId": "2137178614861074628",
+      "indentation": 1
+    }
+  ]
+}

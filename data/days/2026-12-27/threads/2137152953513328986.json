@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137152953513328986",
+    "rank": 3,
+    "score": 82,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Technical Teardown of Liquid's Co-Invest Agents Architecture and Guardrails",
+    "summary": "Breaks down Liquid's alpha agent docs vs. marketing: scheduled routines split into 8 report-only templates and 3 trading templates gated behind an explicit Auto Trade toggle.",
+    "reason": "product teardown",
+    "authorHandle": "EthoChain",
+    "authorName": "Etho",
+    "authorVerified": true,
+    "authorFollowersCount": 100940,
+    "createdAt": "2026-12-27T11:45:45.000Z",
+    "xUrl": "https://x.com/EthoChain/status/2137152953513328986",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 99,
+      "retweets": 2,
+      "replies": 13,
+      "quotes": 0,
+      "bookmarks": 1,
+      "views": 1629
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137152953513328986.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137152953513328986",
+    "url": "https://x.com/EthoChain/status/2137152953513328986",
+    "authorId": "766641426356514816",
+    "authorHandle": "EthoChain",
+    "authorName": "Etho",
+    "authorFollowersCount": 100940,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T11:45:45.000Z",
+    "text": "Liquid launched Co-Invest Agents on Dec 25. the pitch: a personal AI trading agent that works 24/7 and executes trades automatically.\n\nthe docs are more careful than that.\n\nit's in alpha and rolling out gradually. if you don't see it in the app, it isn't enabled for your account yet.\n\nthe unit is a routine, a task that runs on a schedule. there are 11 templates. 8 are reports that never place orders. 3 are trading routines, and those only place orders while Auto Trade is on. Auto Trade is off until you turn it on.\n\nwhen you turn it on, you set three limits:\n\n> per order\n> total\n> an end date, up to 90 days out\n\nthe form starts at $100 per order, $1,000 total and 30 days.\n\nthose limits are notional. that's the full order size including leverage, not the margin.\n\nand they don't cover everything a routine can do. closing a position, setting or changing a take-profit or stop-loss, cancelling an order and selling a prediction position don't count toward them. so a routine can close a position bigger than your per-order limit.\n\nPaper mode is separate. paper routines trade a simulated account and run without these limits.\n\ncredits decide how often it runs. one credit is one answered message or one routine run. free gets 100 credits once, 3 active routines, daily at most. every 5 minutes needs Pro at $99 a month, and Liquid says that pace can use up to 288 credits a day, against 2,500 credits a month on Pro.\n\nan agent that can trade is only as safe as the limits around it. read those before the launch video.",
+    "conversationId": "2137152953513328986",
+    "lang": "en",
+    "metrics": {
+      "likes": 99,
+      "retweets": 2,
+      "replies": 13,
+      "quotes": 0,
+      "bookmarks": 1,
+      "views": 1629
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137152909145944064/vid/avc1/1280x720/rnLRiwvJLP2pWP7y.mp4?tag=29",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "fetchedAt": 1798425578456
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137152953513328986",
+      "role": "op",
+      "author": "@EthoChain",
+      "authorHandle": "EthoChain",
+      "authorName": "Etho",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T11:45:45.000Z",
+      "url": "https://x.com/EthoChain/status/2137152953513328986",
+      "text": "Liquid launched Co-Invest Agents on Dec 25. the pitch: a personal AI trading agent that works 24/7 and executes trades automatically.\n\nthe docs are more careful than that.\n\nit's in alpha and rolling out gradually. if you don't see it in the app, it isn't enabled for your account yet.\n\nthe unit is a routine, a task that runs on a schedule. there are 11 templates. 8 are reports that never place orders. 3 are trading routines, and those only place orders while Auto Trade is on. Auto Trade is off until you turn it on.\n\nwhen you turn it on, you set three limits:\n\n> per order\n> total\n> an end date, up to 90 days out\n\nthe form starts at $100 per order, $1,000 total and 30 days.\n\nthose limits are notional. that's the full order size including leverage, not the margin.\n\nand they don't cover everything a routine can do. closing a position, setting or changing a take-profit or stop-loss, cancelling an order and selling a prediction position don't count toward them. so a routine can close a position bigger than your per-order limit.\n\nPaper mode is separate. paper routines trade a simulated account and run without these limits.\n\ncredits decide how often it runs. one credit is one answered message or one routine run. free gets 100 credits once, 3 active routines, daily at most. every 5 minutes needs Pro at $99 a month, and Liquid says that pace can use up to 288 credits a day, against 2,500 credits a month on Pro.\n\nan agent that can trade is only as safe as the limits around it. read those before the launch video.",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137152909145944064/vid/avc1/1280x720/rnLRiwvJLP2pWP7y.mp4?tag=29",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 99,
+        "retweets": 2,
+        "replies": 13,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1629
+      },
+      "indentation": 0
+    }
+  ]
+}

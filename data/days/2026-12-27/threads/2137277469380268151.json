@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137277469380268151",
+    "rank": 2,
+    "score": 87,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Stress-Testing a Trading Agent Backtest Across 1,000 Randomized Schedules",
+    "summary": "Audits a 394.8% (2020-2026) backtest with modeled costs using walk-forward validation, look-ahead bias checks, and 1,000 randomized review dates, beating SPY in 999 runs.",
+    "reason": "backtest validation",
+    "authorHandle": "WheelieInvestor",
+    "authorName": "The Wheelie Investor",
+    "authorVerified": true,
+    "authorFollowersCount": 35499,
+    "createdAt": "2026-12-27T20:00:32.000Z",
+    "xUrl": "https://x.com/WheelieInvestor/status/2137277469380268151",
+    "pic": "https://pbs.twimg.com/media/Hakf_qEaEAAzb1M.jpg",
+    "hasArticle": false,
+    "hasQuotedPost": true,
+    "metrics": {
+      "likes": 34,
+      "retweets": 0,
+      "replies": 15,
+      "quotes": 0,
+      "bookmarks": 65,
+      "views": 5758
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137277469380268151.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137277469380268151",
+    "url": "https://x.com/WheelieInvestor/status/2137277469380268151",
+    "authorId": "1808275871188262913",
+    "authorHandle": "WheelieInvestor",
+    "authorName": "The Wheelie Investor",
+    "authorFollowersCount": 35499,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T20:00:32.000Z",
+    "text": "I built a trading agent that returned 394.8% in a June 2020–Dec 2026 backtest after modeled trading costs.\n\nThis return seemed too good to believe so I tried to break it\n\nI ran walk-forward tests, checked for look-ahead bias and randomized the review day across 1,000 schedules.\n\nIt beat QQQ in 973 of them and SPY in 999.\n\nWant to run an independent review? Give your LLM the prompt on slide 8.",
+    "conversationId": "2137277469380268151",
+    "quotedPostId": "2136258718065168487",
+    "quotedPost": {
+      "id": "2136258718065168487",
+      "url": "https://x.com/WheelieInvestor/status/2136258718065168487",
+      "authorId": "1808275871188262913",
+      "authorHandle": "WheelieInvestor",
+      "authorName": "The Wheelie Investor",
+      "authorFollowersCount": 35499,
+      "authorVerified": true,
+      "createdAt": "2026-12-25T00:32:22.000Z",
+      "text": "https://x.com/i/article/2136197429225717760",
+      "article": {
+        "id": "2136197429225717760",
+        "title": "I built a trading agent for $QQQ. It’s yours for Christmas 🎄",
+        "text": "I hope you guys asked Santa for a trading agent.\nA few days ago, I asked you if you wanted an agent that buys when everybody else is scared. Well, we built it at ATG, and we’re giving it away for free",
+        "previewText": "I hope you guys asked Santa for a trading agent.\nA few days ago, I asked you if you wanted an agent that buys when everybody else is scared. Well, we built it at ATG, and we’re giving it away for free",
+        "coverImageUrl": "https://pbs.twimg.com/media/HaVRXn9bEAAWR8_.jpg",
+        "isFull": false
+      },
+      "conversationId": "2136258718065168487",
+      "lang": "zxx",
+      "metrics": {
+        "likes": 106,
+        "retweets": 7,
+        "replies": 13,
+        "quotes": 2,
+        "bookmarks": 196,
+        "views": 43717
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/WiybhUePqF",
+          "expandedUrl": "https://x.com/i/article/2136197429225717760",
+          "displayUrl": "x.com/i/article/2136…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798425578456
+    },
+    "lang": "en",
+    "metrics": {
+      "likes": 34,
+      "retweets": 0,
+      "replies": 15,
+      "quotes": 0,
+      "bookmarks": 65,
+      "views": 5758
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_qEaEAAzb1M.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_p7a4AEJM1h.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_qDasAA4vL_.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_p2a4AE1op1.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_p8a0AAXlbi.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_qBa8AAAtNV.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_p5agAEqOIu.jpg",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hakf_p9bYAAwlts.jpg",
+        "width": 960,
+        "height": 1200
+      }
+    ],
+    "fetchedAt": 1798425578456
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137277469380268151",
+      "role": "op",
+      "author": "@WheelieInvestor",
+      "authorHandle": "WheelieInvestor",
+      "authorName": "The Wheelie Investor",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T20:00:32.000Z",
+      "url": "https://x.com/WheelieInvestor/status/2137277469380268151",
+      "text": "I built a trading agent that returned 394.8% in a June 2020–Dec 2026 backtest after modeled trading costs.\n\nThis return seemed too good to believe so I tried to break it\n\nI ran walk-forward tests, checked for look-ahead bias and randomized the review day across 1,000 schedules.\n\nIt beat QQQ in 973 of them and SPY in 999.\n\nWant to run an independent review? Give your LLM the prompt on slide 8.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_qEaEAAzb1M.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_p7a4AEJM1h.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_qDasAA4vL_.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_p2a4AE1op1.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_p8a0AAXlbi.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_qBa8AAAtNV.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_p5agAEqOIu.jpg",
+          "width": 960,
+          "height": 1200
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hakf_p9bYAAwlts.jpg",
+          "width": 960,
+          "height": 1200
+        }
+      ],
+      "quotedPost": {
+        "id": "2136258718065168487",
+        "url": "https://x.com/WheelieInvestor/status/2136258718065168487",
+        "authorHandle": "WheelieInvestor",
+        "authorName": "The Wheelie Investor",
+        "createdAt": "2026-12-25T00:32:22.000Z",
+        "text": "https://x.com/i/article/2136197429225717760",
+        "media": []
+      },
+      "metrics": {
+        "likes": 34,
+        "retweets": 0,
+        "replies": 15,
+        "quotes": 0,
+        "bookmarks": 65,
+        "views": 5758
+      },
+      "indentation": 0
+    }
+  ]
+}

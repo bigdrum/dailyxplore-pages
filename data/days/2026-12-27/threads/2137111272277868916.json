@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137111272277868916",
+    "rank": 1,
+    "score": 92,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "Agent swarm builds C++/CUDA/OptiX path tracer and physics solvers from scratch",
+    "summary": "Perplexity Computer hooked GPT-6.3 Astra and Claude Opus 5.6 agents to cloud GPUs to read fracture-mechanics papers and write custom shaders and solvers without an engine.",
+    "reason": "multi-agent engine & physics",
+    "authorHandle": "cyrilXBT",
+    "authorName": "CyrilXBT",
+    "authorVerified": true,
+    "authorFollowersCount": 198397,
+    "createdAt": "2026-12-27T09:00:07.000Z",
+    "xUrl": "https://x.com/cyrilXBT/status/2137111272277868916",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 73,
+      "retweets": 10,
+      "replies": 15,
+      "quotes": 0,
+      "bookmarks": 17,
+      "views": 7212
+    },
+    "numPosts": 13,
+    "repliesCount": 12,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137111272277868916.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137111272277868916",
+    "url": "https://x.com/cyrilXBT/status/2137111272277868916",
+    "authorId": "1373665408193036293",
+    "authorHandle": "cyrilXBT",
+    "authorName": "CyrilXBT",
+    "authorFollowersCount": 198397,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T09:00:07.000Z",
+    "text": "Everyone is still debating whether AI agents can replace junior web devs.\n\nMeanwhile, Perplexity Computer hooked a swarm of GPT-6.3 Astra and Claude Opus 5.6 agents up to rented cloud GPUs and had them build a hardware-accelerated path tracer from scratch in C++, CUDA, and NVIDIA OptiX.\n\nNo Unity. No Unreal. No game engine.\n\nThe agents read fracture-mechanics papers, wrote their own physics solvers and shaders, and simulated everything from graphite breaking off a pencil to 993 nylon filaments snapping under a blade.\n\nTotal cost: $1,430 and 7 hours.\n\nThis is the shift most people still haven't priced in. Once you pair a multi-agent swarm with rented compute, projects that used to require a 10-person R&D team turn into an afternoon invoice.\n\nhttps://x.com/AravSrinivas/status/2136167833604362558/video/1",
+    "conversationId": "2137111272277868916",
+    "lang": "en",
+    "metrics": {
+      "likes": 73,
+      "retweets": 10,
+      "replies": 15,
+      "quotes": 0,
+      "bookmarks": 17,
+      "views": 7212
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/xRSw4OdQaG",
+        "expandedUrl": "https://x.com/AravSrinivas/status/2136167833604362558/video/1",
+        "displayUrl": "x.com/AravSrinivas/s…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2136167747310800896/vid/avc1/1920x1080/8-jt7COKOlkbpvK8.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798425394973
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137114116250800285",
+      "url": "https://x.com/Rashid_alpha_/status/2137114116250800285",
+      "authorId": "146432741",
+      "authorHandle": "Rashid_alpha_",
+      "authorName": "‎🆁🅰🆂🅷🅸🅳 🅰🅻🅿🅷🅰",
+      "authorFollowersCount": 105,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:11:25.000Z",
+      "text": "@cyrilXBT Agents reading papers and writing shaders is next level",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 33
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137123486925779212",
+      "url": "https://x.com/someoneluan/status/2137123486925779212",
+      "authorId": "2094268535052828672",
+      "authorHandle": "someoneluan",
+      "authorName": "Big giraffe",
+      "authorFollowersCount": 4156,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:48:39.000Z",
+      "text": "@cyrilXBT 争论没用，先看真干活",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 21
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137123685760897280",
+      "url": "https://x.com/AIBullshitGuy/status/2137123685760897280",
+      "authorId": "582533043",
+      "authorHandle": "AIBullshitGuy",
+      "authorName": "AI Bullshit Guy",
+      "authorFollowersCount": 645,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:49:27.000Z",
+      "text": "@cyrilXBT Perplexity’s own CEO put the demo at $1,430 and 7 hours. The bit about replacing a 10-person R&D team is where you lost me.",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 34
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaiWqf6WEAAujcG.jpg",
+          "width": 1200,
+          "height": 704
+        }
+      ],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137117113500495976",
+      "url": "https://x.com/amanrawatamg/status/2137117113500495976",
+      "authorId": "1599070529645838341",
+      "authorHandle": "amanrawatamg",
+      "authorName": "Aman Rawat",
+      "authorFollowersCount": 276,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:23:20.000Z",
+      "text": "@cyrilXBT someone still has to notice when the pencil breaks wrong though",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 36
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137113932989079856",
+      "url": "https://x.com/Dectricldd9/status/2137113932989079856",
+      "authorId": "2062131315835842560",
+      "authorHandle": "Dectricldd9",
+      "authorName": "Dectric",
+      "authorFollowersCount": 12,
+      "authorVerified": false,
+      "createdAt": "2026-12-27T09:10:41.000Z",
+      "text": "@cyrilXBT",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "qme",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 24
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://video.twimg.com/tweet_video/HaiNySOawAAUsv3.mp4",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137146357798584401",
+      "url": "https://x.com/Ethan__Fang/status/2137146357798584401",
+      "authorId": "1726222913509134336",
+      "authorHandle": "Ethan__Fang",
+      "authorName": "EthanFang",
+      "authorFollowersCount": 4130,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T11:19:32.000Z",
+      "text": "@cyrilXBT 一群智能体开工",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137114075079524629",
+      "url": "https://x.com/rowankade_/status/2137114075079524629",
+      "authorId": "957462557706485760",
+      "authorHandle": "rowankade_",
+      "authorName": "Rowan Kade",
+      "authorFollowersCount": 30,
+      "authorVerified": false,
+      "createdAt": "2026-12-27T09:11:15.000Z",
+      "text": "@cyrilXBT The shift is real",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 20
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137113797588648214",
+      "url": "https://x.com/Taaaaantor/status/2137113797588648214",
+      "authorId": "314214704",
+      "authorHandle": "Taaaaantor",
+      "authorName": "Lalli",
+      "authorFollowersCount": 152,
+      "authorVerified": false,
+      "createdAt": "2026-12-27T09:10:09.000Z",
+      "text": "@cyrilXBT This is actually insane",
+      "conversationId": "2137111272277868916",
+      "inReplyToId": "2137111272277868916",
+      "inReplyToHandle": "cyrilXBT",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 22
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137268757340831826",
+      "url": "https://x.com/hieutrades/status/2137268757340831826",
+      "authorId": "1187132313764847616",
+      "authorHandle": "hieutrades",
+      "authorName": "Hieu",
+      "authorFollowersCount": 4865,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T19:25:54.000Z",
+      "text": "AMT Levels // The weekly value area\n\nThe daily value area is about today, while the weekly one shows you where the bigger players have been doing business.\n\nWhen a daily edge lines up with a weekly edge, the level matters more.\n\nInside weekly value, expect rotation. Outside it, expect the auction to keep looking for a new price.",
+      "conversationId": "2137268757340831826",
+      "lang": "en",
+      "metrics": {
+        "likes": 17,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 14,
+        "views": 743
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HakammxXgAAcTSf.jpg",
+          "width": 3200,
+          "height": 1800
+        }
+      ],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2136915127031267499",
+      "url": "https://x.com/zostaff/status/2136915127031267499",
+      "authorId": "1842517662829531137",
+      "authorHandle": "zostaff",
+      "authorName": "zostaff",
+      "authorFollowersCount": 23819,
+      "authorVerified": true,
+      "createdAt": "2026-12-26T20:00:42.000Z",
+      "text": "A Complete Roadmap to Become a Quant in 2027\n\nhttps://quantleak.zip/roadmap",
+      "conversationId": "2136915127031267499",
+      "lang": "en",
+      "metrics": {
+        "likes": 11581,
+        "retweets": 1083,
+        "replies": 107,
+        "quotes": 74,
+        "bookmarks": 23922,
+        "views": 1773147
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Q9i1Mw5Yfk",
+          "expandedUrl": "https://quantleak.zip/roadmap",
+          "displayUrl": "quantleak.zip/roadmap"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HafY-VtXcAAtTMw.jpg",
+          "width": 926,
+          "height": 1200
+        }
+      ],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2137050760714260549",
+      "url": "https://x.com/TritonTrades/status/2137050760714260549",
+      "authorId": "1502512803693080581",
+      "authorHandle": "TritonTrades",
+      "authorName": "Triton",
+      "authorFollowersCount": 34614,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T04:59:40.000Z",
+      "text": "this NQ stat has an 81% winrate 🤯\n\nmark out the 9:30 - 10:30 range:\n- if the high breaks first > 82% chance the low doesn't get swept\n- if the low breaks first > 79% chance the high doesn't get swept\n\ndon't use the opposite side as your DOL for the day once one side is swept\n\nproven by 3 yrs of NY data from @edgeful",
+      "conversationId": "2137050760714260549",
+      "lang": "en",
+      "metrics": {
+        "likes": 184,
+        "retweets": 16,
+        "replies": 15,
+        "quotes": 2,
+        "bookmarks": 241,
+        "views": 15532
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HahUVtwaEAAl73z.png",
+          "width": 442,
+          "height": 714
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HahUV3MbAAA4swr.jpg",
+          "width": 1837,
+          "height": 1750
+        }
+      ],
+      "fetchedAt": 1798425394973
+    },
+    {
+      "id": "2136871411105046991",
+      "url": "https://x.com/WhizzTrades/status/2136871411105046991",
+      "authorId": "1503814489581531145",
+      "authorHandle": "WhizzTrades",
+      "authorName": "Joey",
+      "authorFollowersCount": 12000,
+      "authorVerified": true,
+      "createdAt": "2026-12-26T17:07:00.000Z",
+      "text": "if you’re a day trader, I’m begging you to study these 20 charts:",
+      "conversationId": "2136871411105046991",
+      "lang": "en",
+      "metrics": {
+        "likes": 3078,
+        "retweets": 394,
+        "replies": 63,
+        "quotes": 11,
+        "bookmarks": 5167,
+        "views": 203488
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzZWIAAy1ca.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzKWEAATtHP.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJXcAAa3Fb.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzEXsAEc4oh.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJW8AEdge0.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzSXcAEYueN.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzHXEAAr8jg.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzNWcAEaoyG.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJXEAAoNHY.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzOXQAAKgIM.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzOWwAA-f5-.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzGWMAA6eSm.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJXgAAwxUP.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzSWUAAG5BF.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzQWgAATou2.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzTXQAA0QAq.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzTXcAA8Ehm.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzHXoAEFv4m.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzKWYAAzNEz.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzXXYAAw8st.jpg",
+          "width": 1366,
+          "height": 2048
+        }
+      ],
+      "fetchedAt": 1798425394973
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137111272277868916",
+      "role": "op",
+      "author": "@cyrilXBT",
+      "authorHandle": "cyrilXBT",
+      "authorName": "CyrilXBT",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:00:07.000Z",
+      "url": "https://x.com/cyrilXBT/status/2137111272277868916",
+      "text": "Everyone is still debating whether AI agents can replace junior web devs.\n\nMeanwhile, Perplexity Computer hooked a swarm of GPT-6.3 Astra and Claude Opus 5.6 agents up to rented cloud GPUs and had them build a hardware-accelerated path tracer from scratch in C++, CUDA, and NVIDIA OptiX.\n\nNo Unity. No Unreal. No game engine.\n\nThe agents read fracture-mechanics papers, wrote their own physics solvers and shaders, and simulated everything from graphite breaking off a pencil to 993 nylon filaments snapping under a blade.\n\nTotal cost: $1,430 and 7 hours.\n\nThis is the shift most people still haven't priced in. Once you pair a multi-agent swarm with rented compute, projects that used to require a 10-person R&D team turn into an afternoon invoice.\n\nhttps://x.com/AravSrinivas/status/2136167833604362558/video/1",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/xRSw4OdQaG",
+          "expandedUrl": "https://x.com/AravSrinivas/status/2136167833604362558/video/1",
+          "displayUrl": "x.com/AravSrinivas/s…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136167747310800896/vid/avc1/1920x1080/8-jt7COKOlkbpvK8.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 73,
+        "retweets": 10,
+        "replies": 15,
+        "quotes": 0,
+        "bookmarks": 17,
+        "views": 7212
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2136915127031267499",
+      "role": "reply",
+      "author": "@zostaff",
+      "authorHandle": "zostaff",
+      "authorName": "zostaff",
+      "authorVerified": true,
+      "createdAt": "2026-12-26T20:00:42.000Z",
+      "url": "https://x.com/zostaff/status/2136915127031267499",
+      "text": "A Complete Roadmap to Become a Quant in 2027\n\nhttps://quantleak.zip/roadmap",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Q9i1Mw5Yfk",
+          "expandedUrl": "https://quantleak.zip/roadmap",
+          "displayUrl": "quantleak.zip/roadmap"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HafY-VtXcAAtTMw.jpg",
+          "width": 926,
+          "height": 1200
+        }
+      ],
+      "metrics": {
+        "likes": 11581,
+        "retweets": 1083,
+        "replies": 107,
+        "quotes": 74,
+        "bookmarks": 23922,
+        "views": 1773147
+      },
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2136871411105046991",
+      "role": "reply",
+      "author": "@WhizzTrades",
+      "authorHandle": "WhizzTrades",
+      "authorName": "Joey",
+      "authorVerified": true,
+      "createdAt": "2026-12-26T17:07:00.000Z",
+      "url": "https://x.com/WhizzTrades/status/2136871411105046991",
+      "text": "if you’re a day trader, I’m begging you to study these 20 charts:",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzZWIAAy1ca.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzKWEAATtHP.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJXcAAa3Fb.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzEXsAEc4oh.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJW8AEdge0.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzSXcAEYueN.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzHXEAAr8jg.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzNWcAEaoyG.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJXEAAoNHY.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzOXQAAKgIM.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzOWwAA-f5-.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzGWMAA6eSm.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzJXgAAwxUP.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzSWUAAG5BF.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzQWgAATou2.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzTXQAA0QAq.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzTXcAA8Ehm.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzHXoAEFv4m.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzKWYAAzNEz.jpg",
+          "width": 1366,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaebUzXXYAAw8st.jpg",
+          "width": 1366,
+          "height": 2048
+        }
+      ],
+      "metrics": {
+        "likes": 3078,
+        "retweets": 394,
+        "replies": 63,
+        "quotes": 11,
+        "bookmarks": 5167,
+        "views": 203488
+      },
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137050760714260549",
+      "role": "reply",
+      "author": "@TritonTrades",
+      "authorHandle": "TritonTrades",
+      "authorName": "Triton",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T04:59:40.000Z",
+      "url": "https://x.com/TritonTrades/status/2137050760714260549",
+      "text": "this NQ stat has an 81% winrate 🤯\n\nmark out the 9:30 - 10:30 range:\n- if the high breaks first > 82% chance the low doesn't get swept\n- if the low breaks first > 79% chance the high doesn't get swept\n\ndon't use the opposite side as your DOL for the day once one side is swept\n\nproven by 3 yrs of NY data from @edgeful",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HahUVtwaEAAl73z.png",
+          "width": 442,
+          "height": 714
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HahUV3MbAAA4swr.jpg",
+          "width": 1837,
+          "height": 1750
+        }
+      ],
+      "metrics": {
+        "likes": 184,
+        "retweets": 16,
+        "replies": 15,
+        "quotes": 2,
+        "bookmarks": 241,
+        "views": 15532
+      },
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137268757340831826",
+      "role": "reply",
+      "author": "@hieutrades",
+      "authorHandle": "hieutrades",
+      "authorName": "Hieu",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T19:25:54.000Z",
+      "url": "https://x.com/hieutrades/status/2137268757340831826",
+      "text": "AMT Levels // The weekly value area\n\nThe daily value area is about today, while the weekly one shows you where the bigger players have been doing business.\n\nWhen a daily edge lines up with a weekly edge, the level matters more.\n\nInside weekly value, expect rotation. Outside it, expect the auction to keep looking for a new price.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HakammxXgAAcTSf.jpg",
+          "width": 3200,
+          "height": 1800
+        }
+      ],
+      "metrics": {
+        "likes": 17,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 14,
+        "views": 743
+      },
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137114116250800285",
+      "role": "reply",
+      "author": "@Rashid_alpha_",
+      "authorHandle": "Rashid_alpha_",
+      "authorName": "‎🆁🅰🆂🅷🅸🅳 🅰🅻🅿🅷🅰",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:11:25.000Z",
+      "url": "https://x.com/Rashid_alpha_/status/2137114116250800285",
+      "text": "@cyrilXBT Agents reading papers and writing shaders is next level",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 33
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137117113500495976",
+      "role": "reply",
+      "author": "@amanrawatamg",
+      "authorHandle": "amanrawatamg",
+      "authorName": "Aman Rawat",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:23:20.000Z",
+      "url": "https://x.com/amanrawatamg/status/2137117113500495976",
+      "text": "@cyrilXBT someone still has to notice when the pencil breaks wrong though",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 36
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2137113797588648214",
+      "role": "reply",
+      "author": "@Taaaaantor",
+      "authorHandle": "Taaaaantor",
+      "authorName": "Lalli",
+      "authorVerified": false,
+      "createdAt": "2026-12-27T09:10:09.000Z",
+      "url": "https://x.com/Taaaaantor/status/2137113797588648214",
+      "text": "@cyrilXBT This is actually insane",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 22
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2137123685760897280",
+      "role": "reply",
+      "author": "@AIBullshitGuy",
+      "authorHandle": "AIBullshitGuy",
+      "authorName": "AI Bullshit Guy",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:49:27.000Z",
+      "url": "https://x.com/AIBullshitGuy/status/2137123685760897280",
+      "text": "@cyrilXBT Perplexity’s own CEO put the demo at $1,430 and 7 hours. The bit about replacing a 10-person R&D team is where you lost me.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaiWqf6WEAAujcG.jpg",
+          "width": 1200,
+          "height": 704
+        }
+      ],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 34
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2137114075079524629",
+      "role": "reply",
+      "author": "@rowankade_",
+      "authorHandle": "rowankade_",
+      "authorName": "Rowan Kade",
+      "authorVerified": false,
+      "createdAt": "2026-12-27T09:11:15.000Z",
+      "url": "https://x.com/rowankade_/status/2137114075079524629",
+      "text": "@cyrilXBT The shift is real",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 20
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2137123486925779212",
+      "role": "reply",
+      "author": "@someoneluan",
+      "authorHandle": "someoneluan",
+      "authorName": "Big giraffe",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T09:48:39.000Z",
+      "url": "https://x.com/someoneluan/status/2137123486925779212",
+      "text": "@cyrilXBT 争论没用，先看真干活",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 21
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2137113932989079856",
+      "role": "reply",
+      "author": "@Dectricldd9",
+      "authorHandle": "Dectricldd9",
+      "authorName": "Dectric",
+      "authorVerified": false,
+      "createdAt": "2026-12-27T09:10:41.000Z",
+      "url": "https://x.com/Dectricldd9/status/2137113932989079856",
+      "text": "@cyrilXBT",
+      "urls": [],
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://video.twimg.com/tweet_video/HaiNySOawAAUsv3.mp4",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 24
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2137146357798584401",
+      "role": "reply",
+      "author": "@Ethan__Fang",
+      "authorHandle": "Ethan__Fang",
+      "authorName": "EthanFang",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T11:19:32.000Z",
+      "url": "https://x.com/Ethan__Fang/status/2137146357798584401",
+      "text": "@cyrilXBT 一群智能体开工",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      },
+      "inReplyToId": "2137111272277868916",
+      "indentation": 0
+    }
+  ]
+}

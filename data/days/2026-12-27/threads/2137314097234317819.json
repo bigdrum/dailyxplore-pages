@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137314097234317819",
+    "rank": 8,
+    "score": 73,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "9 open-source repos for building an FPS with AI agents in Godot and Blender",
+    "summary": "Pairs godot-mcp and mcp-for-blender with specialized modules for FPS weapons, LimboAI enemy behavior, Terrain3D, Sky3D, VFX, and jsfxr audio.",
+    "reason": "curated agentic FPS stack",
+    "authorHandle": "HoodieFade_",
+    "authorName": "Hoodie",
+    "authorVerified": true,
+    "authorFollowersCount": 6031,
+    "createdAt": "2026-12-27T22:26:04.000Z",
+    "xUrl": "https://x.com/HoodieFade_/status/2137314097234317819",
+    "refUrl": "https://github.com/tugcantopaloglu/godot-mcp",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 183,
+      "retweets": 18,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 268,
+      "views": 11173
+    },
+    "numPosts": 5,
+    "repliesCount": 4,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137314097234317819.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137314097234317819",
+    "url": "https://x.com/HoodieFade_/status/2137314097234317819",
+    "authorId": "2014424671379136512",
+    "authorHandle": "HoodieFade_",
+    "authorName": "Hoodie",
+    "authorFollowersCount": 6031,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T22:26:04.000Z",
+    "text": "9 repos that turn your AI agent into a full FPS studio\n\n1. http://github.com/tugcantopaloglu/godot-mcp (Game dev)\n2. http://github.com/ahujasid/mcp-for-blender (3D models)\n3. http://github.com/Jeh3no/Godot-simple-FPS-weapon-system (Weapons)\n4. http://github.com/limbonaut/limboai (Enemy brains)\n5. http://github.com/TokisanGames/Terrain3D (Map)\n6. http://github.com/TokisanGames/Sky3D (Sky)\n7. http://github.com/francosae/maneki-vfx (Explosions)\n8. http://github.com/chr15m/jsfxr (Sound effects)\n9. http://github.com/bitwes/Gut (Tester)\n\nall of it is free, so if you die on level one, that's on you",
+    "conversationId": "2137314097234317819",
+    "lang": "en",
+    "metrics": {
+      "likes": 183,
+      "retweets": 18,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 268,
+      "views": 11173
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/Qt0l5I2Jfs",
+        "expandedUrl": "https://github.com/tugcantopaloglu/godot-mcp",
+        "displayUrl": "github.com/tugcantopalogl…"
+      },
+      {
+        "shortUrl": "https://t.co/28uf4Mnz10",
+        "expandedUrl": "https://github.com/ahujasid/mcp-for-blender",
+        "displayUrl": "github.com/ahujasid/mcp-f…"
+      },
+      {
+        "shortUrl": "https://t.co/XOuPwihL96",
+        "expandedUrl": "https://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+        "displayUrl": "github.com/Jeh3no/Godot-s…"
+      },
+      {
+        "shortUrl": "https://t.co/iHaS6QstmQ",
+        "expandedUrl": "https://github.com/limbonaut/limboai",
+        "displayUrl": "github.com/limbonaut/limb…"
+      },
+      {
+        "shortUrl": "https://t.co/CsBBARYFUY",
+        "expandedUrl": "https://github.com/TokisanGames/Terrain3D",
+        "displayUrl": "github.com/TokisanGames/T…"
+      },
+      {
+        "shortUrl": "https://t.co/cPIb73XpcA",
+        "expandedUrl": "https://github.com/TokisanGames/Sky3D",
+        "displayUrl": "github.com/TokisanGames/S…"
+      },
+      {
+        "shortUrl": "https://t.co/gC34EPgYXQ",
+        "expandedUrl": "http://github.com/tugcantopaloglu/godot-mcp",
+        "displayUrl": "github.com/tugcantopalogl…"
+      },
+      {
+        "shortUrl": "https://t.co/sXsfLu1oMX",
+        "expandedUrl": "http://github.com/ahujasid/mcp-for-blender",
+        "displayUrl": "github.com/ahujasid/mcp-f…"
+      },
+      {
+        "shortUrl": "https://t.co/lafSBeuZdK",
+        "expandedUrl": "http://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+        "displayUrl": "github.com/Jeh3no/Godot-s…"
+      },
+      {
+        "shortUrl": "https://t.co/x0NcEW85bS",
+        "expandedUrl": "http://github.com/limbonaut/limboai",
+        "displayUrl": "github.com/limbonaut/limb…"
+      },
+      {
+        "shortUrl": "https://t.co/XNVyTOVho4",
+        "expandedUrl": "http://github.com/TokisanGames/Terrain3D",
+        "displayUrl": "github.com/TokisanGames/T…"
+      },
+      {
+        "shortUrl": "https://t.co/JfYRbOwThz",
+        "expandedUrl": "http://github.com/TokisanGames/Sky3D",
+        "displayUrl": "github.com/TokisanGames/S…"
+      },
+      {
+        "shortUrl": "https://t.co/QfreO5CwU1",
+        "expandedUrl": "http://github.com/francosae/maneki-vfx",
+        "displayUrl": "github.com/francosae/mane…"
+      },
+      {
+        "shortUrl": "https://t.co/Wlmm5nsf6W",
+        "expandedUrl": "http://github.com/chr15m/jsfxr",
+        "displayUrl": "github.com/chr15m/jsfxr"
+      },
+      {
+        "shortUrl": "https://t.co/78lcbzf4YE",
+        "expandedUrl": "http://github.com/bitwes/Gut",
+        "displayUrl": "github.com/bitwes/Gut"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137313534958608384/vid/avc1/1920x1080/lR1TyX-YU1N0D5ce.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798425451135
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137178032917930148",
+      "url": "https://x.com/maxt3chno/status/2137178032917930148",
+      "authorId": "2062272813000433664",
+      "authorHandle": "maxt3chno",
+      "authorName": "Max",
+      "authorFollowersCount": 2717,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T13:25:24.000Z",
+      "text": "Don't repeat these mistakes with AI 3D animations\n\nleft = bad prompt\nright = proper setup\n\ndoesn't matter if it's Astra 6.3, Opus 5.6, Neon, or Fable... weak setup = broken hands + wasted quota\n\n7 tips that fixed it:\n\n1 - have the AI research locomotion biomechanics before generating keyframes\n2 - define gait parameters for each movement, including cadence, stride length, and torso lean\n3 - set anatomical limits for joint rotation, wrist deviation, and elbow flexion\n4 - use IK for foot planting and hip-driven FK for leg recovery\n5 - implement pelvis–torso counter-rotation and head stabilization\n6 - add timing offsets between shoulders, elbows, and wrists for natural follow-through\n7 - require automated checks for foot sliding, joint snapping, and animation loop continuity",
+      "conversationId": "2137178032917930148",
+      "lang": "en",
+      "metrics": {
+        "likes": 2988,
+        "retweets": 149,
+        "replies": 72,
+        "quotes": 12,
+        "bookmarks": 5562,
+        "views": 192290
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137177737185873920/vid/avc1/1920x1080/qVR-O7JbhF1B4k02.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798425451135
+    },
+    {
+      "id": "2136887838734262741",
+      "url": "https://x.com/MohammedAshraf/status/2136887838734262741",
+      "authorId": "966376879",
+      "authorHandle": "MohammedAshraf",
+      "authorName": "Mohamed Ashraf",
+      "authorFollowersCount": 1697,
+      "authorVerified": true,
+      "createdAt": "2026-12-26T18:12:16.000Z",
+      "text": "ladies and gentlemen, allow me to blow your minds!!\n\nbuilt this little engine with Astra 6.3 for my game\n\nprompt a creature, fully rigged & animated by default\n\npure @threejs no premade models xD\n\nI'll open source it soon",
+      "conversationId": "2136887838734262741",
+      "lang": "en",
+      "metrics": {
+        "likes": 3928,
+        "retweets": 173,
+        "replies": 121,
+        "quotes": 14,
+        "bookmarks": 1850,
+        "views": 258916
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136883254737379328/vid/avc1/1920x1080/3854Oo9j_4WlqJXo.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798425451135
+    },
+    {
+      "id": "2137246287665782863",
+      "url": "https://x.com/ediz_mercan/status/2137246287665782863",
+      "authorId": "1282388428882153473",
+      "authorHandle": "ediz_mercan",
+      "authorName": "Eddiz",
+      "authorFollowersCount": 740,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T17:56:37.000Z",
+      "text": "this man is 17,000 lines of code. claude opus 5.6 wrote every one of them, and you can pull his cheek.\n\nno 3d scans, no image files. your browser draws him live. splash him and he flinches. drag one slider and he goes from 8 to 90.\n\ntry it yourself, link below.",
+      "conversationId": "2137246287665782863",
+      "lang": "en",
+      "metrics": {
+        "likes": 2624,
+        "retweets": 203,
+        "replies": 155,
+        "quotes": 47,
+        "bookmarks": 2246,
+        "views": 171108
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137246126642241536/vid/avc1/1080x1350/bQgfAJRxAAQFMHoh.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "fetchedAt": 1798425451135
+    },
+    {
+      "id": "2137212996241764446",
+      "url": "https://x.com/LeBunkerBtc/status/2137212996241764446",
+      "authorId": "1851383143519174656",
+      "authorHandle": "LeBunkerBtc",
+      "authorName": "Le ₿unker 🪖",
+      "authorFollowersCount": 48478,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T15:44:20.000Z",
+      "text": "On assiste à la fin de l’industrie du jeu vidéo.",
+      "conversationId": "2137212996241764446",
+      "lang": "fr",
+      "metrics": {
+        "likes": 2728,
+        "retweets": 152,
+        "replies": 100,
+        "quotes": 16,
+        "bookmarks": 3134,
+        "views": 225919
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137212571727921152/vid/avc1/720x1280/GVs2SI5_M6bS5KGT.mp4?tag=29",
+          "width": 720,
+          "height": 1280
+        }
+      ],
+      "fetchedAt": 1798425451135
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137314097234317819",
+      "role": "op",
+      "author": "@HoodieFade_",
+      "authorHandle": "HoodieFade_",
+      "authorName": "Hoodie",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T22:26:04.000Z",
+      "url": "https://x.com/HoodieFade_/status/2137314097234317819",
+      "text": "9 repos that turn your AI agent into a full FPS studio\n\n1. http://github.com/tugcantopaloglu/godot-mcp (Game dev)\n2. http://github.com/ahujasid/mcp-for-blender (3D models)\n3. http://github.com/Jeh3no/Godot-simple-FPS-weapon-system (Weapons)\n4. http://github.com/limbonaut/limboai (Enemy brains)\n5. http://github.com/TokisanGames/Terrain3D (Map)\n6. http://github.com/TokisanGames/Sky3D (Sky)\n7. http://github.com/francosae/maneki-vfx (Explosions)\n8. http://github.com/chr15m/jsfxr (Sound effects)\n9. http://github.com/bitwes/Gut (Tester)\n\nall of it is free, so if you die on level one, that's on you",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Qt0l5I2Jfs",
+          "expandedUrl": "https://github.com/tugcantopaloglu/godot-mcp",
+          "displayUrl": "github.com/tugcantopalogl…"
+        },
+        {
+          "shortUrl": "https://t.co/28uf4Mnz10",
+          "expandedUrl": "https://github.com/ahujasid/mcp-for-blender",
+          "displayUrl": "github.com/ahujasid/mcp-f…"
+        },
+        {
+          "shortUrl": "https://t.co/XOuPwihL96",
+          "expandedUrl": "https://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+          "displayUrl": "github.com/Jeh3no/Godot-s…"
+        },
+        {
+          "shortUrl": "https://t.co/iHaS6QstmQ",
+          "expandedUrl": "https://github.com/limbonaut/limboai",
+          "displayUrl": "github.com/limbonaut/limb…"
+        },
+        {
+          "shortUrl": "https://t.co/CsBBARYFUY",
+          "expandedUrl": "https://github.com/TokisanGames/Terrain3D",
+          "displayUrl": "github.com/TokisanGames/T…"
+        },
+        {
+          "shortUrl": "https://t.co/cPIb73XpcA",
+          "expandedUrl": "https://github.com/TokisanGames/Sky3D",
+          "displayUrl": "github.com/TokisanGames/S…"
+        },
+        {
+          "shortUrl": "https://t.co/gC34EPgYXQ",
+          "expandedUrl": "http://github.com/tugcantopaloglu/godot-mcp",
+          "displayUrl": "github.com/tugcantopalogl…"
+        },
+        {
+          "shortUrl": "https://t.co/sXsfLu1oMX",
+          "expandedUrl": "http://github.com/ahujasid/mcp-for-blender",
+          "displayUrl": "github.com/ahujasid/mcp-f…"
+        },
+        {
+          "shortUrl": "https://t.co/lafSBeuZdK",
+          "expandedUrl": "http://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+          "displayUrl": "github.com/Jeh3no/Godot-s…"
+        },
+        {
+          "shortUrl": "https://t.co/x0NcEW85bS",
+          "expandedUrl": "http://github.com/limbonaut/limboai",
+          "displayUrl": "github.com/limbonaut/limb…"
+        },
+        {
+          "shortUrl": "https://t.co/XNVyTOVho4",
+          "expandedUrl": "http://github.com/TokisanGames/Terrain3D",
+          "displayUrl": "github.com/TokisanGames/T…"
+        },
+        {
+          "shortUrl": "https://t.co/JfYRbOwThz",
+          "expandedUrl": "http://github.com/TokisanGames/Sky3D",
+          "displayUrl": "github.com/TokisanGames/S…"
+        },
+        {
+          "shortUrl": "https://t.co/QfreO5CwU1",
+          "expandedUrl": "http://github.com/francosae/maneki-vfx",
+          "displayUrl": "github.com/francosae/mane…"
+        },
+        {
+          "shortUrl": "https://t.co/Wlmm5nsf6W",
+          "expandedUrl": "http://github.com/chr15m/jsfxr",
+          "displayUrl": "github.com/chr15m/jsfxr"
+        },
+        {
+          "shortUrl": "https://t.co/78lcbzf4YE",
+          "expandedUrl": "http://github.com/bitwes/Gut",
+          "displayUrl": "github.com/bitwes/Gut"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137313534958608384/vid/avc1/1920x1080/lR1TyX-YU1N0D5ce.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 183,
+        "retweets": 18,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 268,
+        "views": 11173
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137178032917930148",
+      "role": "reply",
+      "author": "@maxt3chno",
+      "authorHandle": "maxt3chno",
+      "authorName": "Max",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T13:25:24.000Z",
+      "url": "https://x.com/maxt3chno/status/2137178032917930148",
+      "text": "Don't repeat these mistakes with AI 3D animations\n\nleft = bad prompt\nright = proper setup\n\ndoesn't matter if it's Astra 6.3, Opus 5.6, Neon, or Fable... weak setup = broken hands + wasted quota\n\n7 tips that fixed it:\n\n1 - have the AI research locomotion biomechanics before generating keyframes\n2 - define gait parameters for each movement, including cadence, stride length, and torso lean\n3 - set anatomical limits for joint rotation, wrist deviation, and elbow flexion\n4 - use IK for foot planting and hip-driven FK for leg recovery\n5 - implement pelvis–torso counter-rotation and head stabilization\n6 - add timing offsets between shoulders, elbows, and wrists for natural follow-through\n7 - require automated checks for foot sliding, joint snapping, and animation loop continuity",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137177737185873920/vid/avc1/1920x1080/qVR-O7JbhF1B4k02.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 2988,
+        "retweets": 149,
+        "replies": 72,
+        "quotes": 12,
+        "bookmarks": 5562,
+        "views": 192290
+      },
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137212996241764446",
+      "role": "reply",
+      "author": "@LeBunkerBtc",
+      "authorHandle": "LeBunkerBtc",
+      "authorName": "Le ₿unker 🪖",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T15:44:20.000Z",
+      "url": "https://x.com/LeBunkerBtc/status/2137212996241764446",
+      "text": "On assiste à la fin de l’industrie du jeu vidéo.",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137212571727921152/vid/avc1/720x1280/GVs2SI5_M6bS5KGT.mp4?tag=29",
+          "width": 720,
+          "height": 1280
+        }
+      ],
+      "metrics": {
+        "likes": 2728,
+        "retweets": 152,
+        "replies": 100,
+        "quotes": 16,
+        "bookmarks": 3134,
+        "views": 225919
+      },
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2136887838734262741",
+      "role": "reply",
+      "author": "@MohammedAshraf",
+      "authorHandle": "MohammedAshraf",
+      "authorName": "Mohamed Ashraf",
+      "authorVerified": true,
+      "createdAt": "2026-12-26T18:12:16.000Z",
+      "url": "https://x.com/MohammedAshraf/status/2136887838734262741",
+      "text": "ladies and gentlemen, allow me to blow your minds!!\n\nbuilt this little engine with Astra 6.3 for my game\n\nprompt a creature, fully rigged & animated by default\n\npure @threejs no premade models xD\n\nI'll open source it soon",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136883254737379328/vid/avc1/1920x1080/3854Oo9j_4WlqJXo.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 3928,
+        "retweets": 173,
+        "replies": 121,
+        "quotes": 14,
+        "bookmarks": 1850,
+        "views": 258916
+      },
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137246287665782863",
+      "role": "reply",
+      "author": "@ediz_mercan",
+      "authorHandle": "ediz_mercan",
+      "authorName": "Eddiz",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T17:56:37.000Z",
+      "url": "https://x.com/ediz_mercan/status/2137246287665782863",
+      "text": "this man is 17,000 lines of code. claude opus 5.6 wrote every one of them, and you can pull his cheek.\n\nno 3d scans, no image files. your browser draws him live. splash him and he flinches. drag one slider and he goes from 8 to 90.\n\ntry it yourself, link below.",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137246126642241536/vid/avc1/1080x1350/bQgfAJRxAAQFMHoh.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "metrics": {
+        "likes": 2624,
+        "retweets": 203,
+        "replies": 155,
+        "quotes": 47,
+        "bookmarks": 2246,
+        "views": 171108
+      },
+      "indentation": 0
+    }
+  ]
+}

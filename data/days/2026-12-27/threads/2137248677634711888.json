@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137248677634711888",
+    "rank": 6,
+    "score": 76,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "TradeLocal Proposes an MIT-Licensed Local Shell with 11 Plugin Sockets",
+    "summary": "Argues for a local-first trading shell with 11 open MIT plugin sockets over $150/month cloud charting SaaS or fragile from-scratch vibe-coded apps.",
+    "reason": "system architecture",
+    "authorHandle": "StoicTA",
+    "authorName": "Stoic Trader",
+    "authorVerified": true,
+    "authorFollowersCount": 51461,
+    "createdAt": "2026-12-27T18:06:07.000Z",
+    "xUrl": "https://x.com/StoicTA/status/2137248677634711888",
+    "hasArticle": false,
+    "hasQuotedPost": true,
+    "metrics": {
+      "likes": 38,
+      "retweets": 3,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 29,
+      "views": 3813
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026-12-27/threads/2137248677634711888.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137248677634711888",
+    "url": "https://x.com/StoicTA/status/2137248677634711888",
+    "authorId": "1527766215636156416",
+    "authorHandle": "StoicTA",
+    "authorName": "Stoic Trader",
+    "authorFollowersCount": 51461,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T18:06:07.000Z",
+    "text": "The shell + plugin idea inside TradeLocal is the part that actually lets you cancel all of the trading software subscriptions.\n\nThink about every trading idea that hit you at midnight and died right there because you couldn't code it and TradingView would never build it.\n\nTrying to vibe-code a whole trading app from scratch traps you in broken charts and messy data. Renting cloud software traps you inside someone else's buttons for $150/month.\n\nPutting 11 open MIT plugin sockets on top of one free local shell blows the roof off both traps.\n\nTradeLocal gives you the full engine out of the box: live charts, orderflow, candle replay, and a private SQLite database on your own drive.\n\nNow put AI on top of those sockets, and you can literally build ANYTHING you can imagine straight into your own trading app.\n\nDescribe any indicator or custom drag-on-chart tool in plain English inside Cmd+J, or point Claude or Codex at the MIT SDK, and watch it snap onto live candles in minutes.\n\nBuild a private scanner hunting your exact setup across hundreds of tickers. Wire a ruthless trade grader to your own trade log that calls you out every time you chase or size up after a red trade. Plug in custom data feeds, build whole new panels, backtest candle-by-candle, or spin up read-only local AI agents that tear apart your mistakes after the close.\n\nOnce AI writes a plugin for you, plain deterministic code runs it locally on your machine forever. Zero token burn when candles close and zero cloud login holding your edge hostage.\n\nFor twenty years, custom trading software belonged to hedge funds with 20-person dev teams while regular traders rented rigid tools and begged in feature forums.\n\nObsidian did this to notes. VS Code did this to coding.\n\nGive one trader this free shell and an AI chat window, and you just handed them their own software engineering team.\n\nWhatever trading tool lives in your head, you can build it tonight.",
+    "conversationId": "2137248677634711888",
+    "quotedPostId": "2137207558137938160",
+    "quotedPost": {
+      "id": "2137207558137938160",
+      "url": "https://x.com/StoicTA/status/2137207558137938160",
+      "authorId": "1527766215636156416",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorFollowersCount": 51461,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T15:22:43.000Z",
+      "text": "One person just killed TradingView\n\nFor a long time, the best charting, orderflow, and journaling tools belonged to billion-dollar companies who rented them back to retail traders for $150/month and locked your own data behind a login.\n\nFelt like someone needed to take all of that and just hand it back to regular traders for free.\n\nSo I built TradeLocal. Any trader can chart locally for $0 right now, keep their trade history on their own computer, and let built-in AI write custom indicators right onto the chart in seconds.\n\nI'm still working on it every day and there's plenty more coming, I'm just too excited to keep it to myself anymore. It's ready for first users to jump in, kick the tires, and tell me what you want built next.\n\nLinks right below.",
+      "conversationId": "2137207558137938160",
+      "lang": "en",
+      "metrics": {
+        "likes": 273,
+        "retweets": 16,
+        "replies": 27,
+        "quotes": 2,
+        "bookmarks": 375,
+        "views": 25362
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137207516165476352/vid/avc1/1920x1080/ghg3yr1FdnWPFL4h.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798425590993
+    },
+    "lang": "en",
+    "metrics": {
+      "likes": 38,
+      "retweets": 3,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 29,
+      "views": 3813
+    },
+    "urls": [],
+    "media": [],
+    "fetchedAt": 1798425590993
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137248677634711888",
+      "role": "op",
+      "author": "@StoicTA",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T18:06:07.000Z",
+      "url": "https://x.com/StoicTA/status/2137248677634711888",
+      "text": "The shell + plugin idea inside TradeLocal is the part that actually lets you cancel all of the trading software subscriptions.\n\nThink about every trading idea that hit you at midnight and died right there because you couldn't code it and TradingView would never build it.\n\nTrying to vibe-code a whole trading app from scratch traps you in broken charts and messy data. Renting cloud software traps you inside someone else's buttons for $150/month.\n\nPutting 11 open MIT plugin sockets on top of one free local shell blows the roof off both traps.\n\nTradeLocal gives you the full engine out of the box: live charts, orderflow, candle replay, and a private SQLite database on your own drive.\n\nNow put AI on top of those sockets, and you can literally build ANYTHING you can imagine straight into your own trading app.\n\nDescribe any indicator or custom drag-on-chart tool in plain English inside Cmd+J, or point Claude or Codex at the MIT SDK, and watch it snap onto live candles in minutes.\n\nBuild a private scanner hunting your exact setup across hundreds of tickers. Wire a ruthless trade grader to your own trade log that calls you out every time you chase or size up after a red trade. Plug in custom data feeds, build whole new panels, backtest candle-by-candle, or spin up read-only local AI agents that tear apart your mistakes after the close.\n\nOnce AI writes a plugin for you, plain deterministic code runs it locally on your machine forever. Zero token burn when candles close and zero cloud login holding your edge hostage.\n\nFor twenty years, custom trading software belonged to hedge funds with 20-person dev teams while regular traders rented rigid tools and begged in feature forums.\n\nObsidian did this to notes. VS Code did this to coding.\n\nGive one trader this free shell and an AI chat window, and you just handed them their own software engineering team.\n\nWhatever trading tool lives in your head, you can build it tonight.",
+      "urls": [],
+      "media": [],
+      "quotedPost": {
+        "id": "2137207558137938160",
+        "url": "https://x.com/StoicTA/status/2137207558137938160",
+        "authorHandle": "StoicTA",
+        "authorName": "Stoic Trader",
+        "createdAt": "2026-12-27T15:22:43.000Z",
+        "text": "One person just killed TradingView\n\nFor a long time, the best charting, orderflow, and journaling tools belonged to billion-dollar companies who rented them back to retail traders for $150/month and locked your own data behind a login.\n\nFelt like someone needed to take all of that and just hand it back to regular traders for free.\n\nSo I built TradeLocal. Any trader can chart locally for $0 right now, keep their trade history on their own computer, and let built-in AI write custom indicators right onto the chart in seconds.\n\nI'm still working on it every day and there's plenty more coming, I'm just too excited to keep it to myself anymore. It's ready for first users to jump in, kick the tires, and tell me what you want built next.\n\nLinks right below.",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137207516165476352/vid/avc1/1920x1080/ghg3yr1FdnWPFL4h.mp4?tag=29",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 38,
+        "retweets": 3,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 29,
+        "views": 3813
+      },
+      "indentation": 0
+    }
+  ]
+}

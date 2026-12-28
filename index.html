@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DailyXplore</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-top">
+          <a class="brand" href="./" id="brand-link">DailyXplore</a>
+          <span class="header-meta" id="header-meta"></span>
+          <a class="json-link" href="./data/latest.json" target="_blank" rel="noopener">JSON</a>
+        </div>
+        <nav class="controls-bar" aria-label="Filters">
+          <div class="topic-tabs" id="topic-tabs"></div>
+          <div class="date-controls" id="date-controls"></div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content" id="app">
+      <div class="state-box">Loading today's digest…</div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>DailyXplore · Updated daily at 07:00 &amp; 17:00</span>
+        <span class="footer-links">
+          <a href="./data/manifest.json" target="_blank" rel="noopener">manifest.json</a>
+          ·
+          <a href="./data/latest.json" target="_blank" rel="noopener">latest.json</a>
+        </span>
+      </div>
+    </footer>
+
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
