@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T22:00:36.755Z",
+  "item": {
+    "id": "2137894444087271694",
+    "rank": 2,
+    "score": 89,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "Solo-building a 6-chapter 3D browser game in 17 days for ~$50 in AI credits",
+    "summary": "Detailed devlog covering 83 TripoAI hero models, rigging, boss VFX, 400+ AI playtests, and zero-cost audio/hosting, complete with copy-paste prompts and agent rules.",
+    "reason": "first-hand 3D game devlog",
+    "authorHandle": "rionaifantasy",
+    "authorName": "Rion Wu",
+    "authorVerified": true,
+    "authorFollowersCount": 19737,
+    "createdAt": "2026-12-29T12:52:10.000Z",
+    "xUrl": "https://x.com/rionaifantasy/status/2137894444087271694",
+    "pic": "https://pbs.twimg.com/media/HatGJaObwAAGLgd.jpg",
+    "hasArticle": true,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 101,
+      "retweets": 8,
+      "replies": 69,
+      "quotes": 11,
+      "bookmarks": 82,
+      "views": 24913
+    },
+    "numPosts": 17,
+    "repliesCount": 12,
+    "selfThreadCount": 4,
+    "threadPath": "data/days/2026/12/29/threads/2137894444087271694.json",
+    "firstSeenRun": "17:00",
+    "lastUpdatedRun": "17:00"
+  },
+  "focalPost": {
+    "id": "2137894444087271694",
+    "url": "https://x.com/rionaifantasy/status/2137894444087271694",
+    "authorId": "1451831560991170569",
+    "authorHandle": "rionaifantasy",
+    "authorName": "Rion Wu",
+    "authorFollowersCount": 19737,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T12:52:10.000Z",
+    "text": "No 3D artist. No Unity. 17 days solo. ~$50 in 3D credits.\n\n230k+ views on the clips—full guide:\n- 83 hero models via @tripoai\n- Natural rigging & animations\n- Boss VFX & 400+ AI playtests\n- $0 orchestral score & $0 hosting\n\nCopy-paste prompts 👇 https://x.com/i/article/2137869689871273985",
+    "article": {
+      "id": "2137869689871273985",
+      "title": "How I Built a 6-Chapter 3D Browser Game Solo in 17 Days with ~$50 in AI 3D Credits (No 3D Artist)",
+      "text": "**Everything I used to build a 6-chapter 3D browser game solo in 17 days—with about $50 worth of AI 3D credits—is below, with copy-paste prompts and agent rules at the end of every step.**\n\nOver the past two weeks, my gameplay clips of *20,000 Leagues Under the Seas* crossed **230,000+ views on X** (**123k+** on the 88-second main clip, **96k+** on the submarine close-up). No Unity. No Unreal. No download—just open a browser tab and play.\n\n> A lot of you have been waiting for the full step-by-step guide on how one person built something this polished in such a short window on a tight budget.\n\n> **Honestly, my first six versions were awful.**\n\nHalf the sea monsters looked like wet clay. Whenever my four main characters raised an arm, their sleeves ripped into giant spikes across the screen. And walking into a boss fight froze Chrome for almost **3 seconds**.\n\nIt took 17 days of breaking things and fixing them before all 6 chapters and 10 bosses loaded in **0.86 MB** and held **58.6 FPS** in a normal desktop browser tab.\n\nIf you haven't tried it yet, [walk around inside the submarine for two minutes in your browser](https://20000leagues.rionwu.com/) (desktop Chrome or Edge works best).\n\nhttps://x.com/i/web/status/2133578382357168607\n\n**How to read this guide:**\n\nI kept the main text completely readable in plain English. Even if you have never touched Blender or written a line of 3D code, you will be able to follow every decision, every mistake, and every fix.\n\nAll the technical parameters, Blender settings, and commands live inside the **copy-paste blocks at the end of each step**. You don't need to memorize the jargon—just hand those blocks straight to Claude Code, Codex, or Antigravity.\n\n## **What's inside (9 steps)**\n\n1. Don't spend a single credit until Chapter 1 works with grey boxes\n2. Stop gambling on text-to-3D — make clean reference sheets first\n3. 83 hero models for ~$50 in Tripo credits (without wasting a single run)\n4. How to make close-up characters and props look crisp instead of plastic\n5. Natural rigging and smooth animations: 44 character clips, a 267-bone squid, and a 17-part mech\n6. Cinematic scenes and boss effects—plus having AI play the game 400+ times to catch bugs\n7. Zero AI music tools, zero Premiere: how code scored 14 orchestral tracks and cut the 123k-view trailer\n8. Shipping 395 heavy assets for $0 in bandwidth at a 0.86 MB load (works for any indie site)\n9. Copy the whole playbook at once (3D_GAME_PIPELINE.md)\n\n## **First, the team split and real receipt**\n\nEarly on, I got lazy and tried letting one model do everything—story, art direction, 3D generation, rigging, shaders, and web deployment. It fell apart every single time.\n\nEach frontier model has its own personality. One is great at big-picture structure, another has strong visual taste and scene building, and another is relentless at batch scripts, testing, and shipping. Once I split the job by what each tool is naturally good at, the whole project clicked:\n\n- **World plan & asset list — Gemini 4 Neon:** Read 113 original 1871 French book engravings and mapped out 6 chapters + 75 assets.\n- **Clean color reference sheets — Nano Banana 3 & GPT Image 2.6:** Turned monochrome engravings into shadow-free studio reference sheets built for 3D.\n- **Hero 3D models — Tripo API:** Ran **171 tasks → 83 hero models** in under 2 hours (**4,985 credits**, ~$50 list value).\n- **Cleanup, faces & rigging — Blender (via AI scripts):** Shrank 1.5M–1.9M-triangle masters, wired 44 clips per hero & 267 bones for the giant squid.\n- **Scenes, lighting & score — Claude Opus 5.6:** Built 7 Nautilus rooms, 6 chapters, 10 bosses, ocean/lava effects, and 14 orchestral scores.\n- **Mermaids, testing & deploy — GPT 6.3 Astra:** Scripted 6 interactive mermaids from scratch, ran 181 tests, and cut first load from 3.85 MB to 0.86 MB.\n- **Engine & free hosting —** [**Three.js**](https://threejs.org/) **+** [**Cloudflare Pages**](https://pages.cloudflare.com/)**:** 395 assets hosted at $0 bandwidth, running at **58.6 FPS**.\n\n![Image](https://pbs.twimg.com/media/HatCEaMbkAA0ndd.jpg)\n\nLet's walk through it step by step.\n\n---\n\n# 1. Don't spend a single credit until Chapter 1 works with grey boxes\n\nThe fastest way to waste 3D credits and lose a week is opening your coding agent on Day 1, typing *\"build me a 3D underwater game,\"* and firing off model generation calls right away.\n\nBefore touching a single credit, I forced myself to finish two boring things first:\n\nFirst, **lock a real visual anchor**. I pulled 113 public-domain wood engravings from the 1871 illustrated French edition of *Twenty Thousand Leagues Under the Seas* (Bibliothèque nationale de France). Grounding everything in 1860s brass, riveted iron, crimson velvet, and cast copper stopped the AI from drifting into generic glowing sci-fi.\n\nSecond, **write one master asset list**. Every character, submarine part, prop, and boss got a row before a single API call ran: its ID, its real-world height in meters, and how close the player gets to it. Spend detail on things two meters from the camera; save credits on background filler.\n\nSimple rules. And then midway through Week 2, I got impatient and broke my own rule—which gave me the worst setback of the entire 17 days.\n\nTrying to finish faster, I spun up parallel agent sessions to build Chapters 2 through 6 *without* making reference images for the bosses first.\n\nBy Wednesday night, the game was a horror show. The Chapter 2 Crab King looked like a red kidney bean with glowing eyes. My 61-meter Cthulhu was a jagged silhouette stuck onto a few black spheres. The whole thing looked like a cheap browser ad from 2012.\n\nAt 2:00 a.m., I stopped every running window and wrote **four hard rules** before anyone touched another line of code:\n\n1. **No approved reference image, no 3D generation.**\n2. **Finish Chapter 1 completely before expanding to Chapters 2–6.** Movement, combat, UI, sound, and visuals all had to pass end-to-end in one chapter first.\n3. **Never let AI grade visuals from terminal logs.** Every visual change had to launch a headless browser, snap 3 fixed camera angles (wide, 2-meter close-up, boss silhouette), and inspect the actual images.\n4. **Lock real-world sizes in meters.** The Nautilus is 70m long. The Giant Squid body is 38m. The Magma Dragon is ~60m. Cthulhu is 61m tall with a ~100m wingspan. No eyeballing scale in scene scripts.\n\nForty-eight hours later, Friday's build looked like a completely different studio had made it.\n\n![Image](https://pbs.twimg.com/media/HatCTeSaYAE6Urm.jpg)\n\n**Copy-paste this to your agent (Start-of-pr**\n\n```\n## Phase 0 Rules — Greybox First, Zero Paid API Calls\n1. Do NOT call any paid image or 3D generation API until Chapter 1 is playable end-to-end with grey boxes (movement, combat, HUD, audio, and win/fail states all working).\n2. Create `assets.json` first. Every hero prop, character, and boss must define:\n   - `id`, `real_world_height_m`, `camera_distance` (`closeup` | `mid` | `far`), and `target_tris`.\n3. Enforce real-world meter scale strictly across all scenes. Never eyeball or randomly scale models inside scene scripts.\n4. No approved concept image = no 3D generation. Wait for human approval on the reference sheet before generating any hero asset.\n5. Never judge visual work from terminal logs alone. After any visual change, launch a headless browser, capture 3 fixed angles (wide, 2m close-up, boss silhouette), and inspect the actual PNGs before reporting done.\n```\n\n# 2. Stop gambling on text-to-3D — make clean reference sheets first\n\nText-to-3D is a slot machine. You ask for a Victorian copper diving helmet—one run gives you a modern scuba mask, and the next melts the glass ports straight into the collar.\n\nEven image-to-3D breaks if you feed in a moody illustration with dramatic shadows. The 3D generator permanently bakes dark floor shadows onto boots and hulls, and invents messy geometry for the hidden back side.\n\nThe fix is surprisingly simple: before generating any 3D model, I used **Nano Banana 3** and **GPT Image 2.6** to turn each 1871 engraving into a **plain light-grey, shadow-free, evenly lit studio reference sheet**.\n\nThree small phrases in the prompt do almost all the work:\n\n- **no ground shadows** keeps dark smudges from baking onto boots and hulls.\n- **arms slightly away from the body** stops automatic riggers from welding sleeves to the waist.\n- **plain light grey background** gives cleaner silhouette edges than pure white, with zero white-halo bleed.\n\nYou can see all four stages on the copper diving helmet below—from 1871 engraving to playable game asset:\n\n![Image](https://pbs.twimg.com/media/HatCiC4bMAESSnx.jpg)\n\n**Copy-paste these two reference-sheet prompts**\n\nSwap the bracketed [...] description for your own character or prop:\n\n```\n# Template A — Character A-Pose Reference (For Rigging)\n[Character grounded in reference: e.g., Professor Pierre Aronnax, French naturalist aged forty, dark wool frock coat with visible cloth folds and brass buttons, waistcoat, light trousers, short dark hair, side whiskers, 1868].\nFull body, A-pose, arms slightly away from the body, neutral face, front view, plain light grey background, soft even studio lighting, no ground shadows, no props in hands, photorealistic PBR materials, 1860s French workmanship.\n```\n\n```\n# Template B — Close-Up Mechanical Prop / Instrument Reference\n[Object grounded in reference: e.g., Round copper diving helmet, three glass ports with brass protective bars, bolted collar, hose fittings, subtle dents, verdigris tarnish and solder seams].\nSingle isolated object, full object in frame, three-quarter view, plain light grey background, soft even studio light, no people, no text, no watermark, photorealistic PBR materials, 1860s French workmanship.\n```\n\n# 3. 83 hero models for ~$50 in Tripo credits (without wasting a single run)\n\nUploading 80+ images by hand in a web UI, waiting on progress bars, and renaming files one by one will break your brain.\n\nInstead, I had my agent write a small batch script that read assets.json and stepped through four stages automatically: **reference sheet → multiview → 3D model → rig**.\n\nOne tiny trick saved me from burning credits during late-night retries: **before every API call, the script hashed the asset ID, prompt, input image, and tier into a unique fingerprint stored in a local log.** If my Wi-Fi dropped or I restarted the script at 3 a.m., finished models were skipped automatically—zero double charges.\n\nOn the night of December 8–9, that runner completed **171 tasks** in under two hours of net generation time, producing **83 hero 3D models**. It used **4,985 out of 5,000 credits**—roughly **$50 worth of Tripo credits at list price**, with 15 credits left over.\n\n## **How I split 5,000 credits across 3 tiers**\n\nDon't waste your top tier on background barrels, and don't cheap out on faces players inspect from two meters away:\n\n- **Standard props, creatures & hull pieces — H3.1 (detailed, 40 credits/run):** Clean silhouette and solid materials for mid-distance objects.\n- **Close-up precision props — H3.1 (extreme, 70 credits/run):** Used on the helmet, barometer, pipe organ, and Nautilus pieces so rivets, bolted collars, and dial ticks stay sharp up close.\n- **Riggable main characters — Smart Mesh P2.0 quad (155 credits/run, incl. rig):** Used on Nemo, Aronnax, Ned Land, and Conseil for clean quad layout so elbows, shoulders, and knees bend cleanly.\n\n## **Two honest habits that saved me a ton of rework**\n\nFirst, **never overwrite your raw 1.5M+ triangle downloads.**\n\nThe raw Tripo diving helmet came back at **1,928,568 triangles**—way too heavy for a browser, yet every rivet and solder seam was razor sharp. In Blender, we stamped those fine surface details onto a **45,000-triangle** game mesh: **43× lighter**, while every dial tick stayed crisp up close.\n\nThe **70-meter Nautilus** worked the same way: built inside and out from **20 separate Tripo pieces** so players can walk through all 7 rooms and explode the entire sub into floating parts in the workshop. Keeping raw masters in a read-only folder meant I could re-run cleanup scripts anytime without paying a single extra credit.\n\n![Image](https://pbs.twimg.com/media/HatCyUfboAACJFt.jpg)\n\nSecond, **give every tool the assets it actually excels at—don't force pure code to sculpt organic creatures, and don't waste 3D credits on giant repeatable environments.**\n\nAfter shipping all 6 chapters, this three-way asset split became my golden rule:\n\n- **Organic forms, intricate small props/instruments, hero characters, NPCs, creatures & bosses → Tripo API:** Natural silhouettes, organic anatomy, rivets, and fine surface craft fall apart when you try to brute-force them in raw code. All 83 hero assets went here (20-part Nautilus, four heroes, diving helmet, organ, Giant Squid, Albino Sperm Whale, Magma Dragon, Glacial Orca, Avenging Warship hull, Cthulhu bust base).\n- **Repeatable architecture, large environments/terrain, lighting & particle VFX → Claude Opus 5.6 / GPT 6.3 Astra (code):** Sunken Atlantis ruins, kelp caverns, storm waves, lava, lightning splashes, plus precision multi-joint assemblies (15m steam mech, compass, sextant) are far cleaner to scale and iterate in code.\n- **Background filler (rocks, coral, schooling fish, scanned crab base) → Free CC0 open assets:** Save your paid 3D credits for the hero models players inspect up close.\n\n▶ **Click play (4s):** Watch the 70-meter Nautilus explode live into 20 separate Tripo meshes inside the workshop.\n\n**Copy-paste this to your agent (Tripo batch runner, asset split & archive rules)**\n\n```\n## Tripo Batch Pipeline, Asset Split & Master Archive Rules\n1. Split assets cleanly by tool strength:\n   - Tripo API: organic forms, intricate small props/instruments, hero characters, NPCs, creatures, and bosses.\n   - Claude Opus 5.6 / GPT 6.3 (procedural code): repeatable architecture, large environments/terrain, lighting, water/lava/storm VFX, and precision multi-joint assemblies.\n   - Free CC0 open assets: background filler (rocks, coral, schooling fish).\n2. Read `assets.json` and run stages serially: `concept -> multiview -> model -> rig`.\n3. Before every paid API call, compute a deterministic `jobId = sha256(asset_id + prompt + input_image_hash + tier)` and store completed jobs in a local manifest. Always skip already-completed `jobId`s on retry so zero credits are double-billed.\n4. Credit tiering:\n   - Standard props/creatures: Tripo `H3.1` (`detailed`, 40 credits)\n   - Close-up hero instruments (helmets, gauges, organ, sub parts): Tripo `H3.1` (`extreme`, 70 credits)\n   - Riggable humanoid protagonists: Tripo `Smart Mesh P2.0` (quad topology, `face_limit: 20000`, 155 credits incl. rig)\n5. Save every raw high-poly download (1M–2M tris) into a read-only `raw/` directory. Never overwrite masters. Run Blender Python scripts to decimate to target game tris (e.g., 1.93M -> 45k) and bake 2K Normal, Roughness, and AO maps into a separate `build/` folder.\n```\n\n# 4. How to make close-up characters and props look crisp instead of plastic\n\nPlenty of AI 3D clips look great from ten meters away—right up until you zoom in on a face and see waxy skin and dead, painted-on eyes.\n\nThe reason is simple: **most generated models cram an entire character from head to boots onto one single texture sheet.** The face only gets a tiny scrap of pixels. Even if you double the polygon count, a blurry face still looks like a wax statue.\n\nAfter exporting our four protagonists (Nemo, Aronnax, Ned Land, and Conseil) in clean quad meshes—about **1.6 MB** each once compressed—two close-up problems popped up immediately:\n\n- Cutting eye openings from the 2D painted texture looked cross-eyed whenever the texture drifted a few millimeters off the sculpted skull.\n- Worse, when a character looked down, the eyes followed the head bone at a different weight than the cheeks and literally slid out of the sockets.\n\nWe fixed all four heroes with Blender Python scripts in three clean steps:\n\n1. **Give the head its own dedicated high-res texture**: split the head off the body sheet onto its own 2K texture so the face stops fighting the coat for pixels.\n2. **Mount real eyeballs instead of trusting painted ones**: place separate spherical eyeballs strictly inside the sculpted 3D eye sockets—and give Conseil real transparent reflective lenses for his glasses.\n3. **Lock facial weights and add natural blinking**: bind the face cleanly to the head bone so nothing slips when looking around, then wire a tiny script that blinks naturally every 2 to 6 seconds.\n\nThose three changes took the crew from \"uncanny wax figures\" to characters you can actually talk to from two meters away.\n\n![Image](https://pbs.twimg.com/media/HatDUBCbMAAcBlI.jpg)\n\n**Copy-paste this to your agent (Blender face & close-up cleanup)**\n\n```\n## Close-Up Character Face & Plastic-Look Fix (Blender Python + Three.js)\nFor every humanoid protagonist seen within 2 meters:\n1. Split the head mesh onto its own dedicated 2K UV texture map so facial resolution does not share space with clothing.\n2. Do NOT align eyeballs to the 2D painted texture. Place separate spherical eyeball meshes strictly inside the sculpted 3D eye socket geometry, and lock facial + eye vertices to 100% head-bone weight.\n3. For characters with glasses, build separate low-roughness transparent reflective lenses.\n4. Wire a runtime blink controller (`blink.js`) that triggers natural eyelid blinks randomly every 2–6 seconds.\n```\n\n# 5. Natural rigging and smooth animations: 44 character clips, a 267-bone squid, and a 17-part mech\n\nMost AI 3D tutorials stop once a static model spins nicely on a turntable. In an actual game, **things only get interesting the second your characters have to walk, swim, and fight.**\n\nHere are the three real animation headaches we ran into—and how we got everything moving smoothly:\n\n## **1. Fixing the \"ripped sleeves\" bug across 176 hero animations**\n\nRight after giving our four heroes their crisp high-res heads, I hooked up **44 free open-source animations** ([Quaternius UAL](https://quaternius.com/)) per character (walking, sprinting, swimming, slashing, sitting on the salon sofa, aiming weapons). The very first time someone raised an arm, their wrists tore into giant jagged spikes across the screen.\n\nTurns out the skeleton wasn't even broken. Splitting the head off changed the bounding box of the compressed body mesh, so our runtime loader accidentally snapped wrist vertices onto torso bones.\n\nThe fix was one rule: **force the head and body to share one unified compression bounding box before export.** We re-ran all 44 animations across all four characters, and every tear disappeared on the first pass.\n\n## **2. Making a 15-meter, 17-part steam mech explode cleanly in 3D**\n\nIn the finale, players combine five relics into a **15-meter steam mech** (30 bones, 16 combat animations). Inside the workshop, I wanted players to press one button and watch the mech burst into **17 floating components** they could inspect from every angle.\n\nOn the first try, the arms and legs flew off into outer space. Why? The animated skeleton was already moving the limbs, and our explosion script added a second outward push on top of it. Freezing animation transforms in inspect mode and pushing each piece outward strictly from its **rest-pose center** fixed it immediately.\n\n![Image](https://pbs.twimg.com/media/HatDicEbIAA2YGF.jpg)\n\n## **3. Giant tentacles and 6 interactive mermaids**\n\n- **Chapter 5 Giant Squid (38m body, 60.7m with tentacles)**: Started as a **1.49M-triangle** Tripo mesh. Auto-rigging left the tentacles stiff like wooden sticks, so we re-sculpted separated tentacles in Blender, brought it down to **192,750 triangles** (205k in the final scene), and rigged **267 bones** so it could physically wrap across the Nautilus deck, jam the propeller, and lunge at the camera.\n- **Chapter 1's 6 Interactive Mermaids**: **GPT 6.3 Astra** sculpted and rigged all six from scratch across 13 Blender Python scripts and 15 Three.js interaction modules—complete with smooth swimming physics, first-person close-up interactions (handing you a conch, swimming beside you, lending a scale), and a six-part choral harmony. *(Way too fun and detailed to cram into one paragraph—I'm planning a standalone walkthrough for those scripts next.)*\n\n▶ **Click play (7s):** Watch combat dodges & slashes, the 15m steam mech clashing with Cthulhu, the 267-bone Giant Squid, and all 6 mermaids in motion.\n\n**Copy-paste this to your agent (Rigging, animations & explode-view rules)**\n\n```\n## Rigging, Animation & Explode-View Fixes\n1. Retarget CC0 `UAL1 / UAL2` animation clips onto quad-topology protagonists (~60k tris, ~1.6 MB compressed).\n2. Prevent wrist/sleeve stretching after splitting a 2K head mesh: enforce ONE shared unified quantization bounding box across both head and body meshes before glTF export so runtime skinning (`fixSkin`) never mis-binds wrist vertices to torso bones.\n3. For explodeable `SkinnedMesh` assemblies (e.g., 17-part mech): in inspect/explode mode, isolate bone animation transforms and compute each part's radial offset strictly from its rest-pose world centroid.\n4. For multi-tentacle creatures (e.g., Giant Squid), resculpt separated tentacles in Blender, decimate to ~190k–210k tris, and rig full multi-bone chains (267 bones) before importing into Three.js.\n```\n\n# 6. Cinematic scenes and boss effects—plus having AI play the game 400+ times to catch bugs\n\nHere is a secret about finishing 6 chapters, 7 walkable Nautilus rooms, and 10 bosses (9 of them three-phase fights) solo in 17 days: **I did not playtest every level by hand.** If I had to manually play through every combat tweak myself, my fingers would have fallen off.\n\nInstead, I gave **Claude Opus 5.6** and **GPT 6.3 Astra** both **eyes and hands**.\n\nIf you let an AI agent edit 3D lighting just by reading JavaScript, it will hand you a washed-out grey plastic room and proudly tell you *\"Lighting upgraded!\"*\n\nSo I wired in debug shortcuts and let my agents write automated playtest scripts—by launch day, our qa/ folder held **412 automated playtest and visual inspection scripts**.\n\nEach script opened the game in a headless [Playwright](https://playwright.dev/) browser, turned on god-mode, pressed real controls (WASD, Shift, Space, weapon keys 1–4, melee combos, boss triggers), locked the camera onto the boss, snapped dozens of live screenshots, and logged FPS plus WebGL errors. Then the agent looked at its own screenshots, saw what was ugly or clipping, fixed it, and ran the test again.\n\nThat single loop caught two huge bugs no code review would ever have spotted:\n\n1. **Giant bosses breaching the ocean with zero water splashes**\nWhen the 38-meter squid or 61-meter Cthulhu burst through the storm surface, there wasn't a single visible droplet. Looking at the live frames immediately exposed why: our splash particles were only rendering from one side, so from the player's camera angle they turned invisible—and wet tentacles were blowing out into glowing cyan blobs under lightning. Switching splash particles to double-sided, toning down wet glare, and layering crown splashes, plumes, and surface foam brought the storm fights to life.\n2. **Eliminating a brutal 2.7-second boss-fight freeze**\nThe exact moment the submarine smashed through Antarctic ice, the screen froze for **2,738 ms**. Getting swallowed by the 36.6-meter albino sperm whale froze the frame for **717 ms**. The culprit was sneaky: browsers compile new visual shaders on the fly the very first frame a new material or light shows up—and hiding a light (visible = false) forces a full recompile across the entire scene. \n**Five lines of logic killed it completely**: pre-warm shaders during the loading screen, and **always dim unused lights to 0 brightness instead of hiding them**. Result: the ice-breakout freeze dropped from **2,738 ms → 28 ms (-99%)**, and the whale swallow dropped from **717 ms → 21 ms (-97%)**.\n\nBelow is a live 12-frame Playwright gait-inspection sheet side by side with the storm boss VFX polished through this exact loop—followed by the 96k+ view submarine close-up walkthrough:\n\n![Image](https://pbs.twimg.com/media/HatEKn0bYAA1QAT.jpg)\n\nhttps://x.com/i/web/status/2135405140777607540\n\n*(This AI-playtesting setup works for any web app or indie game—not just 3D. I'm planning a standalone deep dive on how to wire it up.)*\n\n**Copy-paste this to your agent (AI playtesting, visual checks & zero-freeze rules)**\n\n```\n## Visual Verification, AI Playtesting & Zero-Freeze Shader Rules\n1. Never declare a visual, lighting, or combat edit complete from code review alone.\n2. Write a headless Playwright script to actually play the level: enable god-mode, simulate real player inputs (`WASD`, `Shift`, `Space`, weapon swaps `1-4`, attacks, boss triggers), sweep the camera across 3 fixed angles (wide, 2m close-up, boss silhouette), save screenshots, and dump JSON telemetry (FPS, draw calls, console/WebGL errors).\n3. Inspect your own screenshots before reporting done. Fix ONLY what breaks realism (replace flat fills with directional rim light, water/fog depth attenuation, and wet PBR roughness gradients).\n4. Eliminate multi-second first-frame shader stalls: call `renderer.compile(scene, camera)` during loading, and dim unused lights (`light.intensity = 0`) instead of toggling `light.visible = false`.\n5. Force `THREE.DoubleSide` on all water-splash and particle geometry so droplets never vanish from backface culling.\n6. Only report done when re-captured frames look clean, FPS >= 55, and console/WebGL errors == 0.\n```\n\n# 7. Zero AI music tools, zero Premiere: how code scored 14 orchestral tracks and cut the 123k-view trailer\n\nTwo things quietly drain indie game budgets fast: **soundtracks** and **launch trailers**. I solved both entirely in code, without touching an AI music generator or dragging a single clip in Premiere.\n\n## **1. 14 original orchestral tracks for $0 (and zero copyright grey zones)**\n\nCommercial licensing around AI music generators is still murky, and I didn't want a soundtrack takedown hanging over the project.\n\nInstead, **Claude Opus 5.6 wrote full multi-part orchestral scores in code**, and we rendered **14 original tracks** using the free, CC0 [**VSCO 2**](https://vis.versilstudios.com/vsco-community.html) orchestral sample library—real recordings of strings, brass, timpani, and pipe organ. Alongside that, we generated **185 bilingual (English & Chinese) character voice lines** with deep-sea and cavern acoustic reverb.\n\n## **2. The 123k-view 88-second gameplay trailer was edited completely in Python**\n\nNobody guessed this watching the clips, so here is the fun twist: for the 88-second launch video, the 34-second eye-breaking-glass trailer, and the 32-second detail reel, **I never opened Premiere or CapCut once.**\n\nTwo small scripts handled the whole thing:\n\n- **Browser scripts as camera operators**: hide the HUD and subtitles, fly the camera along exact scripted paths, and capture clean 1080p60 gameplay takes.\n- **A Python editor locked to the music beat**: every cut is timed to 0.01 seconds so the giant eye snaps open on the first drum hit, with scripted camera shake, flashes, color grading, and multi-track sound effects. Whenever slow-motion clips stuttered, OpenCV optical flow synthesized smooth in-between frames—and one shell script exported clean masters, X versions, and auto-checked every output.\n\n*(Both audio and scripted trailer editing deserve their own full walkthroughs—keeping the core ideas and agent prompts here so this guide stays focused.)*\n\n![Image](https://pbs.twimg.com/media/HatE5sDaYAIVw9c.jpg)\n\n**Copy-paste this to your agent (Copyright-clean audio & scripted trailer workflow)**\n\ncut.py` + beat-synced shot list): align cuts to exact music hit timestamps, add camera shake/flash/color grade/multi-track SFX, apply OpenCV optical flow (`DISOpticalFlow`) to smooth any slow-motion segments, and batch-export platform-ready MP4s with automated QC checks.\n\n```\n## Copyright-Clean Audio & Scripted Trailer Workflow\n1. Game Soundtrack (Zero AI Music Generators): Have Claude Opus 5.6 compose multi-track MIDI/score files in code, then render through a CC0 real-instrument orchestral sample library (e.g., VSCO 2 strings, brass, timpani, pipe organ) for 100% copyright-clean commercial audio.\n2. Scripted Trailer Pipeline (Zero Manual NLE):\n   - Record clean 1080p60 HUD-free gameplay clips via Playwright camera scripts.\n   - Drive assembly in Python (`cut.py` + beat-synced shot list): align cuts to exact music hit timestamps, add camera shake/flash/color grade/multi-track SFX, apply OpenCV optical flow (`DISOpticalFlow`) to smooth any slow-motion segments, and batch-export platform-ready MP4s with automated QC checks.\n```\n\n# 8. Shipping 395 heavy assets for $0 in bandwidth at a 0.86 MB load (works for any indie site)\n\nEven if you never build a 3D game in your life, steal this section for your next portfolio, SaaS landing page, or heavy web app.\n\nMy first public deploy was ugly: **3.85 MB** on initial load because 29 high-res submarine interior textures blocked the opening screen—and if a player switched browser tabs for 20 minutes and came back, the game was stuck on a permanent black screen.\n\n**GPT 6.3 Astra** ran **43 cold-start benchmarks** across regions and hosting platforms. Here is the plain-English verdict:\n\n- **Cloudflare Pages** ***(What I shipped on)*****:** **Unlimited free bandwidth**, global edge CDN, and custom _headers. Watch out for the 25 MB max file limit and the fact that it **does NOT auto-compress .glb binaries** (pre-compress at build time). **Best $0 default**—a viral post won't blow up your bill.\n- **Cloudflare Workers + R2:** 10 GB R2 storage free, $0 egress, removes the 25 MB single-file cap. Easiest upgrade if individual models or videos pass 25 MB.\n- **Vercel (Hobby):** 100 GB/month cap, non-commercial Hobby tier. Great for Next.js SSR, but heavy media viral traffic burns through free limits fast.\n- **GitHub Pages:** ~100 GB/month soft limit, no custom _headers, slower cold loads in Asia. Fine for docs; weaker for global media-heavy launches.\n\nFour concrete fixes locked in fast, reliable shipping on Cloudflare Pages:\n\n1. **Defer everything off the first screen**: moving those 29 submarine interior textures to load quietly *after* the first frame dropped initial boot from **3.85 MB to 0.86 MB (-77.7%)**, holding **58.6 FPS**.\n2. **Pre-compress binaries + pin long-term cache headers**: pre-compressed every 3D file and image at build time and locked immutable caching so returning visitors load almost instantly.\n3. **Self-host the engine and fonts on the same domain**: zero third-party CDN stalls, smooth loading across both North America and Asia.\n4. **Auto-recover after tab-switching + 181 regression tests**: wired an automatic recovery handler when browsers reclaim GPU memory (tested after **22 minutes** in a background tab—full recovery in **0.44 to 0.99 seconds**), guarded by 181 automated tests before every deploy.\n\n![Image](https://pbs.twimg.com/media/HatFJi2aMAA-aVw.jpg)\n\n**Copy-paste this to your agent (Cloudflare Pages shipping & speed checklist)**\n\n$0-Bandwidth Production Shipping Checklist (Cloudflare Pages)\n1. Keep initial boot payload under 1.0 MB: defer all non-first-screen heavy textures/models (lazy-load after first frame renders).\n2. Cloudflare Pages does NOT auto-gzip `.glb` binaries: pre-compress all `.glb` files with `EXT_meshopt` and convert textures to WebP at build time.\n3. Add a `_headers` file pinning `Cache-Control: public, max-age=31536000, immutable` on hashed static assets.\n4. Self-host engine runtimes (e.g., Three.js) and fonts on the same origin—zero external CDN dependencies.\n5. Wire a `webglcontextlost` / `webglcontextrestored` recovery handler so backgrounded browser tabs rebuild GPU buffers cleanly instead of freezing on a black screen.\n6. Gate every deploy with automated regression tests covering boot payload size, asset availability, and core user flows.\n\n```\n## $0-Bandwidth Production Shipping Checklist (Cloudflare Pages)\n1. Keep initial boot payload under 1.0 MB: defer all non-first-screen heavy textures/models (lazy-load after first frame renders).\n2. Cloudflare Pages does NOT auto-gzip `.glb` binaries: pre-compress all `.glb` files with `EXT_meshopt` and convert textures to WebP at build time.\n3. Add a `_headers` file pinning `Cache-Control: public, max-age=31536000, immutable` on hashed static assets.\n4. Self-host engine runtimes (e.g., Three.js) and fonts on the same origin—zero external CDN dependencies.\n5. Wire a `webglcontextlost` / `webglcontextrestored` recovery handler so backgrounded browser tabs rebuild GPU buffers cleanly instead of freezing on a black screen.\n6. Gate every deploy with automated regression tests covering boot payload size, asset availability, and core user flows.\n```\n\n# 9. Copy the whole playbook at once (3D_GAME_PIPELINE.md)\n\nIf you don't want to copy each block one by one, here is the entire set of rules bundled into one file. Save it as 3D_GAME_PIPELINE.md in your project root and hand it to Claude Code, Codex, or Antigravity before you start:\n\n```\n# 3D_GAME_PIPELINE.md — Solo AI 3D Browser Build Rules\n\n## 1. Hard Gates (Never Skip)\n- Spend $0 in paid 3D/image APIs until Chapter 1 runs cleanly in grey boxes with locked real-world meter scales.\n- Never run Text-to-3D for hero assets. Mandatory flow: Reference -> Flat-lit, shadow-free light-grey studio reference sheet (A-pose for characters, 3/4 view for props) -> 3D API -> Blender cleanup/rig -> WebGL.\n- Every batch API script MUST hash `(asset_id + prompt + image_hash + tier)` into a deterministic `jobId` manifest to prevent duplicate billing on retries.\n- Archive every raw high-poly master (1M+ tris) in a read-only `raw/` directory. Never overwrite masters in place.\n\n## 2. 3D Asset Split, Tiering, Faces & Rigging\n- Split by strength: hand organic forms, detailed small props, main characters, NPCs, creatures, and bosses to Tripo API; let Claude Opus 5.6 / GPT 6.3 generate repeatable architecture, large environments, lighting, and VFX in code; use free CC0 assets for background filler.\n- Standard props: Tripo `H3.1` detailed (40 credits). Close-up hero props: Tripo `H3.1` extreme (70 credits) -> bake 2K Normal/Roughness/AO down to ~30k–50k tris.\n- Riggable protagonists: quad topology (`Smart Mesh P2.0`, ~20k–60k tris). Split head onto a dedicated 2K UV, align spherical eyeballs strictly to sculpted sockets, enforce ONE shared unified compression bounding box between head and body before export (prevents wrist/sleeve stretching), and add 2–6s randomized blinking.\n- Explodeable `SkinnedMesh` assemblies: isolate bone transforms in inspect mode and compute radial offsets from rest-pose world centroids.\n\n## 3. AI Playtesting & Visual Verification Loop\n- Never declare a visual/combat/lighting edit done from code review alone.\n- Run headless Playwright scripts that actually play the scene (simulated inputs, boss triggers, 3 fixed camera angles: wide, 2m close-up, boss silhouette) + dump FPS/error JSON, and inspect the actual screenshots.\n- Eliminate shader freezes: call `renderer.compile(scene, camera)` at boot; dim unused lights (`intensity = 0`) instead of toggling `visible = false`.\n- Force `THREE.DoubleSide` on splash/particle geometry so droplets never vanish via backface culling.\n\n## 4. Audio, Trailers & $0 Web Shipping\n- Avoid AI music licensing risk: compose multi-track scores in code (Claude Opus 5.6) + render via CC0 real-instrument samples (VSCO 2).\n- Keep initial boot < 1.0 MB by lazy-loading off-screen textures after first frame; pre-compress `.glb` with `EXT_meshopt` and textures to WebP; self-host engine & fonts; pin `_headers` immutable cache; wire `webglcontextlost` recovery and automated regression tests.\n```\n\nhttps://x.com/i/web/status/2132688382526702027\n\nSeventeen days ago, this was a folder of 1871 book scans and a blank browser tab. Today, the hardest part of building a 3D game isn't modeling or coding—it's visual taste, checking the pixels, and knowing when to redo a bad pass.\n\n---\n\n**Play** ***20,000 Leagues Under the Seas*** **free in your browser:** [https://20000leagues.rionwu.com](https://20000leagues.rionwu.com/)\n\n**Made with @tripoai** — [https://developers.tripo3d.ai/?invite=UFBE5DXRF6](https://developers.tripo3d.ai/?invite=UFBE5DXRF6) (code UFBE5DXRF6 for 10% off your first top-up)",
+      "previewText": "Everything I used to build a 6-chapter 3D browser game solo in 17 days—with about $50 worth of AI 3D credits—is below, with copy-paste prompts and agent rules at the end of every step.\nOver the past",
+      "coverImageUrl": "https://pbs.twimg.com/media/HatGJaObwAAGLgd.jpg",
+      "isFull": true
+    },
+    "conversationId": "2137894444087271694",
+    "lang": "en",
+    "metrics": {
+      "likes": 101,
+      "retweets": 8,
+      "replies": 69,
+      "quotes": 11,
+      "bookmarks": 82,
+      "views": 24913
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/iD4AUfV2Rf",
+        "expandedUrl": "https://x.com/i/article/2137869689871273985",
+        "displayUrl": "x.com/i/article/2137…"
+      }
+    ],
+    "media": [],
+    "fetchedAt": 1798581700638
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2137906974310518862",
+      "url": "https://x.com/rionaifantasy/status/2137906974310518862",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:41:57.000Z",
+      "text": "https://x.com/rionaifantasy/status/2137906857213599862?wN=iNYsVmXW379QzAlE4Go&s=20",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "quotedPostId": "2137906857213599862",
+      "quotedPost": {
+        "id": "2137906857213599862",
+        "url": "https://x.com/rionaifantasy/status/2137906857213599862",
+        "authorId": "1451831560991170569",
+        "authorHandle": "rionaifantasy",
+        "authorName": "Rion Wu",
+        "authorFollowersCount": 19737,
+        "authorVerified": true,
+        "createdAt": "2026-12-29T13:41:29.000Z",
+        "text": "这篇长文以我做的《海底两万里》游戏为例子，手把手教大家怎么一个人短时间用 AI 做出完整可玩、可直接上线的 6 关 3A 级 3D 游戏，保姆级完整教程 + 全套 Agent 提示词全开源：\n\n1. 第 1 关用方块跑通之前，一分钱积分都别花\n2. 别拿文字直接抽盲盒生成 3D，先出干净的参考图\n3. 怎么用 @tripoai 约 $50 积分做出 83 个核心 3D 模型，还不浪费一次\n4. 怎么把近景人物和道具做精致，彻底告别塑料感\n5. 怎么把绑骨和动作做自然：人物连招、巨型乌贼和蒸汽机甲\n6. 大场面和 Boss 特效怎么打磨，以及让 AI 自己玩游戏 400 多次找 Bug\n7. 没用 AI 音乐软件、也没开剪映：0 成本做 14 首交响配乐，用代码剪出 12 万曝光预告片\n8. 怎么 0 成本把游戏或个人网站直接上线，点开秒进不卡顿\n9. 文末打包好一整套完整规则，直接复制给 AI 就能跑\n\n正文是英文，配了不少对比图和实机小视频，大家如果看不完，可以直接复制文章链接，交给你的agent来学习🫡",
+        "conversationId": "2137906857213599862",
+        "quotedPostId": "2137894444087271694",
+        "lang": "zh",
+        "metrics": {
+          "likes": 8,
+          "retweets": 0,
+          "replies": 4,
+          "quotes": 1,
+          "bookmarks": 4,
+          "views": 1055
+        },
+        "urls": [],
+        "media": [],
+        "fetchedAt": 1798581700638
+      },
+      "lang": "zxx",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 346
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/hspT5KlkpP",
+          "expandedUrl": "https://x.com/rionaifantasy/status/2137906857213599862?wN=iNYsVmXW379QzAlE4Go&s=20",
+          "displayUrl": "x.com/rionaifantasy/…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137907307887595925",
+      "url": "https://x.com/rionaifantasy/status/2137907307887595925",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:43:17.000Z",
+      "text": "https://x.com/leaf_sanren/status/2137906481840476282?s=20",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "quotedPostId": "2137906481840476282",
+      "quotedPost": {
+        "id": "2137906481840476282",
+        "url": "https://x.com/leaf_sanren/status/2137906481840476282",
+        "authorId": "1988444203224076288",
+        "authorHandle": "leaf_sanren",
+        "authorName": "Leaf Yeah!",
+        "authorFollowersCount": 24477,
+        "authorVerified": true,
+        "createdAt": "2026-12-29T13:40:00.000Z",
+        "text": "😮别再问 AI 能不能做真正能玩的大项目了！！\n大佬一个人花 17 天、50 刀 3D 额度，纯手搓出 6 章节 10 Boss 的 3D 网页游戏，打开浏览器 0.86 MB 直接开玩！！\n\n不用装 Unity 和 Unreal，最炸的 4 个技术细节我直接看呆了！！\n1️⃣ 不让一个模型硬扛全流程，按长板拆工：\nGemini 4 Neon 读 113 张 1871 年铜版画定世界观 → Nano Banana 3 洗无阴影参考图 → Tripo 两小时批跑 83 个核心 3D 模型（4,985 积分约 50 刀）→ Claude Opus 5.6 搭 7 间潜艇舱室和 14 首零版权管弦配乐 → GPT 6.3 Astra 写 6 条交互美人鱼并把首屏从 3.85 MB 压到 0.86 MB。\n\n2️⃣ 让 AI 自己通宵玩游戏 400+ 次找 Bug：\n写了 412 个 Playwright 自动试玩脚本，开无敌按 WASD 打 Boss 并截图自检，直接干掉了破冰卡死 2.7 秒（2,738 ms 压到 28 ms）的隐蔽卡顿。\n\n3️⃣ 12 万浏览的 88 秒预告片，全程没开过剪辑软件：\n浏览器脚本录 1080p60 镜头，Python 按音乐鼓点精确到 0.01 秒卡点剪辑，慢动作还用 OpenCV 光流补帧。\n\n4️⃣ 坦白最惨翻车，凌晨 2 点立下 4 条死规矩：\n前 6 版丑到像 2012 年页游广告，螃蟹 Boss 像颗红腰豆、抬手袖子撕裂成尖刺。后来定死「没审过参考图不生 3D、绝不让 AI 看终端日志评画面、必须截图看图验收」，48 小时彻底脱胎换骨。\n\n最良心的是文末把全套规则打包成了可直接复制给 Claude Code、Codex、Antigravity 的 3D_GAME_PIPELINE.md，就算不做游戏，里面那套 AI 自动试玩和 Cloudflare 零带宽优化也够抄半年作业了。\n\n先码后看，原作者牛逼 @rionaifantasy 🙏\nhttps://x.com/rionaifantasy/status/2133578382357168607/video/1",
+        "conversationId": "2137906481840476282",
+        "quotedPostId": "2137894444087271694",
+        "lang": "zh",
+        "metrics": {
+          "likes": 24,
+          "retweets": 4,
+          "replies": 12,
+          "quotes": 3,
+          "bookmarks": 13,
+          "views": 2030
+        },
+        "urls": [
+          {
+            "shortUrl": "https://t.co/qWWPpmiDCK",
+            "expandedUrl": "https://x.com/rionaifantasy/status/2133578382357168607/video/1",
+            "displayUrl": "x.com/rionaifantasy/…"
+          }
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133561687924207616/vid/avc1/1920x1080/5bnN2vn1qHinKHj-.mp4?tag=29",
+            "width": 1920,
+            "height": 1080
+          }
+        ],
+        "fetchedAt": 1798581700638
+      },
+      "lang": "zxx",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 223
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/N5lWxQ82yx",
+          "expandedUrl": "https://x.com/leaf_sanren/status/2137906481840476282?s=20",
+          "displayUrl": "x.com/leaf_sanren/st…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137919081017737605",
+      "url": "https://x.com/rionaifantasy/status/2137919081017737605",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:30:04.000Z",
+      "text": "@tripoai https://x.com/servasyy_ai/status/2137910372770386244",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "quotedPostId": "2137910372770386244",
+      "quotedPost": {
+        "id": "2137910372770386244",
+        "url": "https://x.com/servasyy_ai/status/2137910372770386244",
+        "authorId": "1998968758422179840",
+        "authorHandle": "servasyy_ai",
+        "authorName": "huangserva",
+        "authorFollowersCount": 46472,
+        "authorVerified": true,
+        "createdAt": "2026-12-29T13:55:27.000Z",
+        "text": "一个人做 3D 游戏的门槛越来越低了！\n\n没请 3D 美术，也没开 Unity，17 天花约 50 美元的 3D 额度，一个人做出 6 关 10 个 Boss 的网页 3D 游戏，浏览器点开就能玩。\n\n每一步的 Agent 提示词都放出来了，想用 AI 做游戏的值得收藏看看。",
+        "conversationId": "2137910372770386244",
+        "quotedPostId": "2137894444087271694",
+        "lang": "zh",
+        "metrics": {
+          "likes": 4,
+          "retweets": 0,
+          "replies": 9,
+          "quotes": 1,
+          "bookmarks": 7,
+          "views": 1252
+        },
+        "urls": [],
+        "media": [],
+        "fetchedAt": 1798581700638
+      },
+      "lang": "qme",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 145
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/W5D7KLUD19",
+          "expandedUrl": "https://x.com/servasyy_ai/status/2137910372770386244",
+          "displayUrl": "x.com/servasyy_ai/st…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137958024744460401",
+      "url": "https://x.com/rionaifantasy/status/2137958024744460401",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:04:49.000Z",
+      "text": "@tripoai https://x.com/lxfater/status/2137917605801279612",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "quotedPostId": "2137917605801279612",
+      "quotedPost": {
+        "id": "2137917605801279612",
+        "url": "https://x.com/lxfater/status/2137917605801279612",
+        "authorId": "452072245",
+        "authorHandle": "lxfater",
+        "authorName": "铁锤人",
+        "authorFollowersCount": 110637,
+        "authorVerified": true,
+        "createdAt": "2026-12-29T14:24:12.000Z",
+        "text": "我们这种老年人还在老老实实学建模，人家年轻人行动力就是快\n\nRion 一个人花 17 天、50 美元，不用 Unity 就在浏览器里做出了 6 章 3D 游戏，实机视频在 X 上跑了 23 万多浏览。刚刷完他的复盘，这才是 AI 时代做游戏的新玩法：\n\n1. 资产全靠流水线：先用老版画锁死统一画风，批量生出 3D 模型，再让 AI 写 Blender 脚本自动修细节，直接干掉塑料感\n\n2. 测试交给 AI 自己玩：给 Agent 接上浏览器，让它模拟玩家操作、自己看截图找毛病，改到画面顺眼、不卡顿才算过\n\n3. 配乐和宣传片全写成代码：代码写乐谱套免费采样库避开版权坑，预告片靠脚本运镜、卡鼓点自动剪，压根没开过剪辑软件\n\n4. 上线直接走免费托管：非首屏资源全延后加载，首屏压得很轻，视频跑爆了也不用愁带宽账单\n\n文章最后 Rion 直接把整套规则打包成了 3D_GAME_PIPELINE.md，丢给 Claude Code 或 Codex 就能照着跑\n\n我们还在慢慢啃建模教程，人家年轻人已经把做游戏整条流水线全自动化了，真服了！！",
+        "conversationId": "2137917605801279612",
+        "quotedPostId": "2137894444087271694",
+        "lang": "zh",
+        "metrics": {
+          "likes": 33,
+          "retweets": 5,
+          "replies": 10,
+          "quotes": 1,
+          "bookmarks": 42,
+          "views": 3739
+        },
+        "urls": [],
+        "media": [],
+        "fetchedAt": 1798581700638
+      },
+      "lang": "qme",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 96
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/KgqGY2T2eI",
+          "expandedUrl": "https://x.com/lxfater/status/2137917605801279612",
+          "displayUrl": "x.com/lxfater/status…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798581700638
+    }
+  ],
+  "replies": [
+    {
+      "id": "2137957275012886671",
+      "url": "https://x.com/FiniYang/status/2137957275012886671",
+      "authorId": "4004131634",
+      "authorHandle": "FiniYang",
+      "authorName": "Fini.Yang",
+      "authorFollowersCount": 21477,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:01:50.000Z",
+      "text": "@rionaifantasy @Leviwoyun @tripoai 相当的6🤙",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "lang": "ja",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137957715808788840",
+      "url": "https://x.com/rionaifantasy/status/2137957715808788840",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:03:35.000Z",
+      "text": "@FiniYang @Leviwoyun @tripoai 谢谢fini老师🫡",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137957275012886671",
+      "inReplyToHandle": "FiniYang",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 26
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137899800540631378",
+      "url": "https://x.com/kloping_io/status/2137899800540631378",
+      "authorId": "1644612803599417347",
+      "authorHandle": "kloping_io",
+      "authorName": "Kloping",
+      "authorFollowersCount": 28,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:13:27.000Z",
+      "text": "@rionaifantasy @tripoai How did you make a decent human avatar's face? I recently struggles with GPT-6.3's ability to make a human face. I mean, it really sucks at human face modeling😅😅😅",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 34
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137900793982570540",
+      "url": "https://x.com/rionaifantasy/status/2137900793982570540",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:17:24.000Z",
+      "text": "@kloping_io @tripoai I will post an tutorial article about that",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137899800540631378",
+      "inReplyToHandle": "kloping_io",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 40
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137898458178822223",
+      "url": "https://x.com/ddny09/status/2137898458178822223",
+      "authorId": "839124457188798464",
+      "authorHandle": "ddny09",
+      "authorName": "Evan | 巴适哥",
+      "authorFollowersCount": 29952,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:08:07.000Z",
+      "text": "@rionaifantasy @tripoai 太强了，17天做出六章3D游戏，成本还控制得这么低",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 97
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137898786861220328",
+      "url": "https://x.com/rionaifantasy/status/2137898786861220328",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:09:25.000Z",
+      "text": "@ddny09 @tripoai 可以复制文章链接，交给你的agent来复刻哈哈",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137898458178822223",
+      "inReplyToHandle": "ddny09",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 75
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137926213121564880",
+      "url": "https://x.com/MartinaBuilds/status/2137926213121564880",
+      "authorId": "1974455887411732480",
+      "authorHandle": "MartinaBuilds",
+      "authorName": "Martina在进化🧬",
+      "authorFollowersCount": 3146,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:58:24.000Z",
+      "text": "@rionaifantasy @tripoai 这也太快了吧，17天6章？AI真把门槛打下来了",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 42
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137941687318254029",
+      "url": "https://x.com/rionaifantasy/status/2137941687318254029",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T15:59:53.000Z",
+      "text": "@MartinaBuilds @tripoai hh全靠AI助力",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137926213121564880",
+      "inReplyToHandle": "MartinaBuilds",
+      "lang": "ja",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137897631120863493",
+      "url": "https://x.com/QuinnBuild/status/2137897631120863493",
+      "authorId": "1710774946203303936",
+      "authorHandle": "QuinnBuild",
+      "authorName": "Quinn",
+      "authorFollowersCount": 2006,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:04:50.000Z",
+      "text": "@rionaifantasy @tripoai tripo确实好用的",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 55
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137899533459767541",
+      "url": "https://x.com/rionaifantasy/status/2137899533459767541",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:12:23.000Z",
+      "text": "@QuinnBuild @tripoai 确实，非常强大",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137897631120863493",
+      "inReplyToHandle": "QuinnBuild",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137917493520068978",
+      "url": "https://x.com/kayshen_xu/status/2137917493520068978",
+      "authorId": "1490880887206006790",
+      "authorHandle": "kayshen_xu",
+      "authorName": "xkayshen（K 神）",
+      "authorFollowersCount": 3632,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:23:45.000Z",
+      "text": "@rionaifantasy @tripoai 这也干了，我都快看不懂了",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137894444087271694",
+      "inReplyToHandle": "rionaifantasy",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 33
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    },
+    {
+      "id": "2137919006589718795",
+      "url": "https://x.com/rionaifantasy/status/2137919006589718795",
+      "authorId": "1451831560991170569",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorFollowersCount": 19737,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:29:46.000Z",
+      "text": "@kayshen_xu @tripoai 直接复制文章链接给你的agent学习hh",
+      "conversationId": "2137894444087271694",
+      "inReplyToId": "2137917493520068978",
+      "inReplyToHandle": "kayshen_xu",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 33
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581700638
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137894444087271694",
+      "role": "op",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T12:52:10.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137894444087271694",
+      "text": "No 3D artist. No Unity. 17 days solo. ~$50 in 3D credits.\n\n230k+ views on the clips—full guide:\n- 83 hero models via @tripoai\n- Natural rigging & animations\n- Boss VFX & 400+ AI playtests\n- $0 orchestral score & $0 hosting\n\nCopy-paste prompts 👇 https://x.com/i/article/2137869689871273985",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/iD4AUfV2Rf",
+          "expandedUrl": "https://x.com/i/article/2137869689871273985",
+          "displayUrl": "x.com/i/article/2137…"
+        }
+      ],
+      "media": [],
+      "article": {
+        "id": "2137869689871273985",
+        "title": "How I Built a 6-Chapter 3D Browser Game Solo in 17 Days with ~$50 in AI 3D Credits (No 3D Artist)",
+        "text": "**Everything I used to build a 6-chapter 3D browser game solo in 17 days—with about $50 worth of AI 3D credits—is below, with copy-paste prompts and agent rules at the end of every step.**\n\nOver the past two weeks, my gameplay clips of *20,000 Leagues Under the Seas* crossed **230,000+ views on X** (**123k+** on the 88-second main clip, **96k+** on the submarine close-up). No Unity. No Unreal. No download—just open a browser tab and play.\n\n> A lot of you have been waiting for the full step-by-step guide on how one person built something this polished in such a short window on a tight budget.\n\n> **Honestly, my first six versions were awful.**\n\nHalf the sea monsters looked like wet clay. Whenever my four main characters raised an arm, their sleeves ripped into giant spikes across the screen. And walking into a boss fight froze Chrome for almost **3 seconds**.\n\nIt took 17 days of breaking things and fixing them before all 6 chapters and 10 bosses loaded in **0.86 MB** and held **58.6 FPS** in a normal desktop browser tab.\n\nIf you haven't tried it yet, [walk around inside the submarine for two minutes in your browser](https://20000leagues.rionwu.com/) (desktop Chrome or Edge works best).\n\nhttps://x.com/i/web/status/2133578382357168607\n\n**How to read this guide:**\n\nI kept the main text completely readable in plain English. Even if you have never touched Blender or written a line of 3D code, you will be able to follow every decision, every mistake, and every fix.\n\nAll the technical parameters, Blender settings, and commands live inside the **copy-paste blocks at the end of each step**. You don't need to memorize the jargon—just hand those blocks straight to Claude Code, Codex, or Antigravity.\n\n## **What's inside (9 steps)**\n\n1. Don't spend a single credit until Chapter 1 works with grey boxes\n2. Stop gambling on text-to-3D — make clean reference sheets first\n3. 83 hero models for ~$50 in Tripo credits (without wasting a single run)\n4. How to make close-up characters and props look crisp instead of plastic\n5. Natural rigging and smooth animations: 44 character clips, a 267-bone squid, and a 17-part mech\n6. Cinematic scenes and boss effects—plus having AI play the game 400+ times to catch bugs\n7. Zero AI music tools, zero Premiere: how code scored 14 orchestral tracks and cut the 123k-view trailer\n8. Shipping 395 heavy assets for $0 in bandwidth at a 0.86 MB load (works for any indie site)\n9. Copy the whole playbook at once (3D_GAME_PIPELINE.md)\n\n## **First, the team split and real receipt**\n\nEarly on, I got lazy and tried letting one model do everything—story, art direction, 3D generation, rigging, shaders, and web deployment. It fell apart every single time.\n\nEach frontier model has its own personality. One is great at big-picture structure, another has strong visual taste and scene building, and another is relentless at batch scripts, testing, and shipping. Once I split the job by what each tool is naturally good at, the whole project clicked:\n\n- **World plan & asset list — Gemini 4 Neon:** Read 113 original 1871 French book engravings and mapped out 6 chapters + 75 assets.\n- **Clean color reference sheets — Nano Banana 3 & GPT Image 2.6:** Turned monochrome engravings into shadow-free studio reference sheets built for 3D.\n- **Hero 3D models — Tripo API:** Ran **171 tasks → 83 hero models** in under 2 hours (**4,985 credits**, ~$50 list value).\n- **Cleanup, faces & rigging — Blender (via AI scripts):** Shrank 1.5M–1.9M-triangle masters, wired 44 clips per hero & 267 bones for the giant squid.\n- **Scenes, lighting & score — Claude Opus 5.6:** Built 7 Nautilus rooms, 6 chapters, 10 bosses, ocean/lava effects, and 14 orchestral scores.\n- **Mermaids, testing & deploy — GPT 6.3 Astra:** Scripted 6 interactive mermaids from scratch, ran 181 tests, and cut first load from 3.85 MB to 0.86 MB.\n- **Engine & free hosting —** [**Three.js**](https://threejs.org/) **+** [**Cloudflare Pages**](https://pages.cloudflare.com/)**:** 395 assets hosted at $0 bandwidth, running at **58.6 FPS**.\n\n![Image](https://pbs.twimg.com/media/HatCEaMbkAA0ndd.jpg)\n\nLet's walk through it step by step.\n\n---\n\n# 1. Don't spend a single credit until Chapter 1 works with grey boxes\n\nThe fastest way to waste 3D credits and lose a week is opening your coding agent on Day 1, typing *\"build me a 3D underwater game,\"* and firing off model generation calls right away.\n\nBefore touching a single credit, I forced myself to finish two boring things first:\n\nFirst, **lock a real visual anchor**. I pulled 113 public-domain wood engravings from the 1871 illustrated French edition of *Twenty Thousand Leagues Under the Seas* (Bibliothèque nationale de France). Grounding everything in 1860s brass, riveted iron, crimson velvet, and cast copper stopped the AI from drifting into generic glowing sci-fi.\n\nSecond, **write one master asset list**. Every character, submarine part, prop, and boss got a row before a single API call ran: its ID, its real-world height in meters, and how close the player gets to it. Spend detail on things two meters from the camera; save credits on background filler.\n\nSimple rules. And then midway through Week 2, I got impatient and broke my own rule—which gave me the worst setback of the entire 17 days.\n\nTrying to finish faster, I spun up parallel agent sessions to build Chapters 2 through 6 *without* making reference images for the bosses first.\n\nBy Wednesday night, the game was a horror show. The Chapter 2 Crab King looked like a red kidney bean with glowing eyes. My 61-meter Cthulhu was a jagged silhouette stuck onto a few black spheres. The whole thing looked like a cheap browser ad from 2012.\n\nAt 2:00 a.m., I stopped every running window and wrote **four hard rules** before anyone touched another line of code:\n\n1. **No approved reference image, no 3D generation.**\n2. **Finish Chapter 1 completely before expanding to Chapters 2–6.** Movement, combat, UI, sound, and visuals all had to pass end-to-end in one chapter first.\n3. **Never let AI grade visuals from terminal logs.** Every visual change had to launch a headless browser, snap 3 fixed camera angles (wide, 2-meter close-up, boss silhouette), and inspect the actual images.\n4. **Lock real-world sizes in meters.** The Nautilus is 70m long. The Giant Squid body is 38m. The Magma Dragon is ~60m. Cthulhu is 61m tall with a ~100m wingspan. No eyeballing scale in scene scripts.\n\nForty-eight hours later, Friday's build looked like a completely different studio had made it.\n\n![Image](https://pbs.twimg.com/media/HatCTeSaYAE6Urm.jpg)\n\n**Copy-paste this to your agent (Start-of-pr**\n\n```\n## Phase 0 Rules — Greybox First, Zero Paid API Calls\n1. Do NOT call any paid image or 3D generation API until Chapter 1 is playable end-to-end with grey boxes (movement, combat, HUD, audio, and win/fail states all working).\n2. Create `assets.json` first. Every hero prop, character, and boss must define:\n   - `id`, `real_world_height_m`, `camera_distance` (`closeup` | `mid` | `far`), and `target_tris`.\n3. Enforce real-world meter scale strictly across all scenes. Never eyeball or randomly scale models inside scene scripts.\n4. No approved concept image = no 3D generation. Wait for human approval on the reference sheet before generating any hero asset.\n5. Never judge visual work from terminal logs alone. After any visual change, launch a headless browser, capture 3 fixed angles (wide, 2m close-up, boss silhouette), and inspect the actual PNGs before reporting done.\n```\n\n# 2. Stop gambling on text-to-3D — make clean reference sheets first\n\nText-to-3D is a slot machine. You ask for a Victorian copper diving helmet—one run gives you a modern scuba mask, and the next melts the glass ports straight into the collar.\n\nEven image-to-3D breaks if you feed in a moody illustration with dramatic shadows. The 3D generator permanently bakes dark floor shadows onto boots and hulls, and invents messy geometry for the hidden back side.\n\nThe fix is surprisingly simple: before generating any 3D model, I used **Nano Banana 3** and **GPT Image 2.6** to turn each 1871 engraving into a **plain light-grey, shadow-free, evenly lit studio reference sheet**.\n\nThree small phrases in the prompt do almost all the work:\n\n- **no ground shadows** keeps dark smudges from baking onto boots and hulls.\n- **arms slightly away from the body** stops automatic riggers from welding sleeves to the waist.\n- **plain light grey background** gives cleaner silhouette edges than pure white, with zero white-halo bleed.\n\nYou can see all four stages on the copper diving helmet below—from 1871 engraving to playable game asset:\n\n![Image](https://pbs.twimg.com/media/HatCiC4bMAESSnx.jpg)\n\n**Copy-paste these two reference-sheet prompts**\n\nSwap the bracketed [...] description for your own character or prop:\n\n```\n# Template A — Character A-Pose Reference (For Rigging)\n[Character grounded in reference: e.g., Professor Pierre Aronnax, French naturalist aged forty, dark wool frock coat with visible cloth folds and brass buttons, waistcoat, light trousers, short dark hair, side whiskers, 1868].\nFull body, A-pose, arms slightly away from the body, neutral face, front view, plain light grey background, soft even studio lighting, no ground shadows, no props in hands, photorealistic PBR materials, 1860s French workmanship.\n```\n\n```\n# Template B — Close-Up Mechanical Prop / Instrument Reference\n[Object grounded in reference: e.g., Round copper diving helmet, three glass ports with brass protective bars, bolted collar, hose fittings, subtle dents, verdigris tarnish and solder seams].\nSingle isolated object, full object in frame, three-quarter view, plain light grey background, soft even studio light, no people, no text, no watermark, photorealistic PBR materials, 1860s French workmanship.\n```\n\n# 3. 83 hero models for ~$50 in Tripo credits (without wasting a single run)\n\nUploading 80+ images by hand in a web UI, waiting on progress bars, and renaming files one by one will break your brain.\n\nInstead, I had my agent write a small batch script that read assets.json and stepped through four stages automatically: **reference sheet → multiview → 3D model → rig**.\n\nOne tiny trick saved me from burning credits during late-night retries: **before every API call, the script hashed the asset ID, prompt, input image, and tier into a unique fingerprint stored in a local log.** If my Wi-Fi dropped or I restarted the script at 3 a.m., finished models were skipped automatically—zero double charges.\n\nOn the night of December 8–9, that runner completed **171 tasks** in under two hours of net generation time, producing **83 hero 3D models**. It used **4,985 out of 5,000 credits**—roughly **$50 worth of Tripo credits at list price**, with 15 credits left over.\n\n## **How I split 5,000 credits across 3 tiers**\n\nDon't waste your top tier on background barrels, and don't cheap out on faces players inspect from two meters away:\n\n- **Standard props, creatures & hull pieces — H3.1 (detailed, 40 credits/run):** Clean silhouette and solid materials for mid-distance objects.\n- **Close-up precision props — H3.1 (extreme, 70 credits/run):** Used on the helmet, barometer, pipe organ, and Nautilus pieces so rivets, bolted collars, and dial ticks stay sharp up close.\n- **Riggable main characters — Smart Mesh P2.0 quad (155 credits/run, incl. rig):** Used on Nemo, Aronnax, Ned Land, and Conseil for clean quad layout so elbows, shoulders, and knees bend cleanly.\n\n## **Two honest habits that saved me a ton of rework**\n\nFirst, **never overwrite your raw 1.5M+ triangle downloads.**\n\nThe raw Tripo diving helmet came back at **1,928,568 triangles**—way too heavy for a browser, yet every rivet and solder seam was razor sharp. In Blender, we stamped those fine surface details onto a **45,000-triangle** game mesh: **43× lighter**, while every dial tick stayed crisp up close.\n\nThe **70-meter Nautilus** worked the same way: built inside and out from **20 separate Tripo pieces** so players can walk through all 7 rooms and explode the entire sub into floating parts in the workshop. Keeping raw masters in a read-only folder meant I could re-run cleanup scripts anytime without paying a single extra credit.\n\n![Image](https://pbs.twimg.com/media/HatCyUfboAACJFt.jpg)\n\nSecond, **give every tool the assets it actually excels at—don't force pure code to sculpt organic creatures, and don't waste 3D credits on giant repeatable environments.**\n\nAfter shipping all 6 chapters, this three-way asset split became my golden rule:\n\n- **Organic forms, intricate small props/instruments, hero characters, NPCs, creatures & bosses → Tripo API:** Natural silhouettes, organic anatomy, rivets, and fine surface craft fall apart when you try to brute-force them in raw code. All 83 hero assets went here (20-part Nautilus, four heroes, diving helmet, organ, Giant Squid, Albino Sperm Whale, Magma Dragon, Glacial Orca, Avenging Warship hull, Cthulhu bust base).\n- **Repeatable architecture, large environments/terrain, lighting & particle VFX → Claude Opus 5.6 / GPT 6.3 Astra (code):** Sunken Atlantis ruins, kelp caverns, storm waves, lava, lightning splashes, plus precision multi-joint assemblies (15m steam mech, compass, sextant) are far cleaner to scale and iterate in code.\n- **Background filler (rocks, coral, schooling fish, scanned crab base) → Free CC0 open assets:** Save your paid 3D credits for the hero models players inspect up close.\n\n▶ **Click play (4s):** Watch the 70-meter Nautilus explode live into 20 separate Tripo meshes inside the workshop.\n\n**Copy-paste this to your agent (Tripo batch runner, asset split & archive rules)**\n\n```\n## Tripo Batch Pipeline, Asset Split & Master Archive Rules\n1. Split assets cleanly by tool strength:\n   - Tripo API: organic forms, intricate small props/instruments, hero characters, NPCs, creatures, and bosses.\n   - Claude Opus 5.6 / GPT 6.3 (procedural code): repeatable architecture, large environments/terrain, lighting, water/lava/storm VFX, and precision multi-joint assemblies.\n   - Free CC0 open assets: background filler (rocks, coral, schooling fish).\n2. Read `assets.json` and run stages serially: `concept -> multiview -> model -> rig`.\n3. Before every paid API call, compute a deterministic `jobId = sha256(asset_id + prompt + input_image_hash + tier)` and store completed jobs in a local manifest. Always skip already-completed `jobId`s on retry so zero credits are double-billed.\n4. Credit tiering:\n   - Standard props/creatures: Tripo `H3.1` (`detailed`, 40 credits)\n   - Close-up hero instruments (helmets, gauges, organ, sub parts): Tripo `H3.1` (`extreme`, 70 credits)\n   - Riggable humanoid protagonists: Tripo `Smart Mesh P2.0` (quad topology, `face_limit: 20000`, 155 credits incl. rig)\n5. Save every raw high-poly download (1M–2M tris) into a read-only `raw/` directory. Never overwrite masters. Run Blender Python scripts to decimate to target game tris (e.g., 1.93M -> 45k) and bake 2K Normal, Roughness, and AO maps into a separate `build/` folder.\n```\n\n# 4. How to make close-up characters and props look crisp instead of plastic\n\nPlenty of AI 3D clips look great from ten meters away—right up until you zoom in on a face and see waxy skin and dead, painted-on eyes.\n\nThe reason is simple: **most generated models cram an entire character from head to boots onto one single texture sheet.** The face only gets a tiny scrap of pixels. Even if you double the polygon count, a blurry face still looks like a wax statue.\n\nAfter exporting our four protagonists (Nemo, Aronnax, Ned Land, and Conseil) in clean quad meshes—about **1.6 MB** each once compressed—two close-up problems popped up immediately:\n\n- Cutting eye openings from the 2D painted texture looked cross-eyed whenever the texture drifted a few millimeters off the sculpted skull.\n- Worse, when a character looked down, the eyes followed the head bone at a different weight than the cheeks and literally slid out of the sockets.\n\nWe fixed all four heroes with Blender Python scripts in three clean steps:\n\n1. **Give the head its own dedicated high-res texture**: split the head off the body sheet onto its own 2K texture so the face stops fighting the coat for pixels.\n2. **Mount real eyeballs instead of trusting painted ones**: place separate spherical eyeballs strictly inside the sculpted 3D eye sockets—and give Conseil real transparent reflective lenses for his glasses.\n3. **Lock facial weights and add natural blinking**: bind the face cleanly to the head bone so nothing slips when looking around, then wire a tiny script that blinks naturally every 2 to 6 seconds.\n\nThose three changes took the crew from \"uncanny wax figures\" to characters you can actually talk to from two meters away.\n\n![Image](https://pbs.twimg.com/media/HatDUBCbMAAcBlI.jpg)\n\n**Copy-paste this to your agent (Blender face & close-up cleanup)**\n\n```\n## Close-Up Character Face & Plastic-Look Fix (Blender Python + Three.js)\nFor every humanoid protagonist seen within 2 meters:\n1. Split the head mesh onto its own dedicated 2K UV texture map so facial resolution does not share space with clothing.\n2. Do NOT align eyeballs to the 2D painted texture. Place separate spherical eyeball meshes strictly inside the sculpted 3D eye socket geometry, and lock facial + eye vertices to 100% head-bone weight.\n3. For characters with glasses, build separate low-roughness transparent reflective lenses.\n4. Wire a runtime blink controller (`blink.js`) that triggers natural eyelid blinks randomly every 2–6 seconds.\n```\n\n# 5. Natural rigging and smooth animations: 44 character clips, a 267-bone squid, and a 17-part mech\n\nMost AI 3D tutorials stop once a static model spins nicely on a turntable. In an actual game, **things only get interesting the second your characters have to walk, swim, and fight.**\n\nHere are the three real animation headaches we ran into—and how we got everything moving smoothly:\n\n## **1. Fixing the \"ripped sleeves\" bug across 176 hero animations**\n\nRight after giving our four heroes their crisp high-res heads, I hooked up **44 free open-source animations** ([Quaternius UAL](https://quaternius.com/)) per character (walking, sprinting, swimming, slashing, sitting on the salon sofa, aiming weapons). The very first time someone raised an arm, their wrists tore into giant jagged spikes across the screen.\n\nTurns out the skeleton wasn't even broken. Splitting the head off changed the bounding box of the compressed body mesh, so our runtime loader accidentally snapped wrist vertices onto torso bones.\n\nThe fix was one rule: **force the head and body to share one unified compression bounding box before export.** We re-ran all 44 animations across all four characters, and every tear disappeared on the first pass.\n\n## **2. Making a 15-meter, 17-part steam mech explode cleanly in 3D**\n\nIn the finale, players combine five relics into a **15-meter steam mech** (30 bones, 16 combat animations). Inside the workshop, I wanted players to press one button and watch the mech burst into **17 floating components** they could inspect from every angle.\n\nOn the first try, the arms and legs flew off into outer space. Why? The animated skeleton was already moving the limbs, and our explosion script added a second outward push on top of it. Freezing animation transforms in inspect mode and pushing each piece outward strictly from its **rest-pose center** fixed it immediately.\n\n![Image](https://pbs.twimg.com/media/HatDicEbIAA2YGF.jpg)\n\n## **3. Giant tentacles and 6 interactive mermaids**\n\n- **Chapter 5 Giant Squid (38m body, 60.7m with tentacles)**: Started as a **1.49M-triangle** Tripo mesh. Auto-rigging left the tentacles stiff like wooden sticks, so we re-sculpted separated tentacles in Blender, brought it down to **192,750 triangles** (205k in the final scene), and rigged **267 bones** so it could physically wrap across the Nautilus deck, jam the propeller, and lunge at the camera.\n- **Chapter 1's 6 Interactive Mermaids**: **GPT 6.3 Astra** sculpted and rigged all six from scratch across 13 Blender Python scripts and 15 Three.js interaction modules—complete with smooth swimming physics, first-person close-up interactions (handing you a conch, swimming beside you, lending a scale), and a six-part choral harmony. *(Way too fun and detailed to cram into one paragraph—I'm planning a standalone walkthrough for those scripts next.)*\n\n▶ **Click play (7s):** Watch combat dodges & slashes, the 15m steam mech clashing with Cthulhu, the 267-bone Giant Squid, and all 6 mermaids in motion.\n\n**Copy-paste this to your agent (Rigging, animations & explode-view rules)**\n\n```\n## Rigging, Animation & Explode-View Fixes\n1. Retarget CC0 `UAL1 / UAL2` animation clips onto quad-topology protagonists (~60k tris, ~1.6 MB compressed).\n2. Prevent wrist/sleeve stretching after splitting a 2K head mesh: enforce ONE shared unified quantization bounding box across both head and body meshes before glTF export so runtime skinning (`fixSkin`) never mis-binds wrist vertices to torso bones.\n3. For explodeable `SkinnedMesh` assemblies (e.g., 17-part mech): in inspect/explode mode, isolate bone animation transforms and compute each part's radial offset strictly from its rest-pose world centroid.\n4. For multi-tentacle creatures (e.g., Giant Squid), resculpt separated tentacles in Blender, decimate to ~190k–210k tris, and rig full multi-bone chains (267 bones) before importing into Three.js.\n```\n\n# 6. Cinematic scenes and boss effects—plus having AI play the game 400+ times to catch bugs\n\nHere is a secret about finishing 6 chapters, 7 walkable Nautilus rooms, and 10 bosses (9 of them three-phase fights) solo in 17 days: **I did not playtest every level by hand.** If I had to manually play through every combat tweak myself, my fingers would have fallen off.\n\nInstead, I gave **Claude Opus 5.6** and **GPT 6.3 Astra** both **eyes and hands**.\n\nIf you let an AI agent edit 3D lighting just by reading JavaScript, it will hand you a washed-out grey plastic room and proudly tell you *\"Lighting upgraded!\"*\n\nSo I wired in debug shortcuts and let my agents write automated playtest scripts—by launch day, our qa/ folder held **412 automated playtest and visual inspection scripts**.\n\nEach script opened the game in a headless [Playwright](https://playwright.dev/) browser, turned on god-mode, pressed real controls (WASD, Shift, Space, weapon keys 1–4, melee combos, boss triggers), locked the camera onto the boss, snapped dozens of live screenshots, and logged FPS plus WebGL errors. Then the agent looked at its own screenshots, saw what was ugly or clipping, fixed it, and ran the test again.\n\nThat single loop caught two huge bugs no code review would ever have spotted:\n\n1. **Giant bosses breaching the ocean with zero water splashes**\nWhen the 38-meter squid or 61-meter Cthulhu burst through the storm surface, there wasn't a single visible droplet. Looking at the live frames immediately exposed why: our splash particles were only rendering from one side, so from the player's camera angle they turned invisible—and wet tentacles were blowing out into glowing cyan blobs under lightning. Switching splash particles to double-sided, toning down wet glare, and layering crown splashes, plumes, and surface foam brought the storm fights to life.\n2. **Eliminating a brutal 2.7-second boss-fight freeze**\nThe exact moment the submarine smashed through Antarctic ice, the screen froze for **2,738 ms**. Getting swallowed by the 36.6-meter albino sperm whale froze the frame for **717 ms**. The culprit was sneaky: browsers compile new visual shaders on the fly the very first frame a new material or light shows up—and hiding a light (visible = false) forces a full recompile across the entire scene. \n**Five lines of logic killed it completely**: pre-warm shaders during the loading screen, and **always dim unused lights to 0 brightness instead of hiding them**. Result: the ice-breakout freeze dropped from **2,738 ms → 28 ms (-99%)**, and the whale swallow dropped from **717 ms → 21 ms (-97%)**.\n\nBelow is a live 12-frame Playwright gait-inspection sheet side by side with the storm boss VFX polished through this exact loop—followed by the 96k+ view submarine close-up walkthrough:\n\n![Image](https://pbs.twimg.com/media/HatEKn0bYAA1QAT.jpg)\n\nhttps://x.com/i/web/status/2135405140777607540\n\n*(This AI-playtesting setup works for any web app or indie game—not just 3D. I'm planning a standalone deep dive on how to wire it up.)*\n\n**Copy-paste this to your agent (AI playtesting, visual checks & zero-freeze rules)**\n\n```\n## Visual Verification, AI Playtesting & Zero-Freeze Shader Rules\n1. Never declare a visual, lighting, or combat edit complete from code review alone.\n2. Write a headless Playwright script to actually play the level: enable god-mode, simulate real player inputs (`WASD`, `Shift`, `Space`, weapon swaps `1-4`, attacks, boss triggers), sweep the camera across 3 fixed angles (wide, 2m close-up, boss silhouette), save screenshots, and dump JSON telemetry (FPS, draw calls, console/WebGL errors).\n3. Inspect your own screenshots before reporting done. Fix ONLY what breaks realism (replace flat fills with directional rim light, water/fog depth attenuation, and wet PBR roughness gradients).\n4. Eliminate multi-second first-frame shader stalls: call `renderer.compile(scene, camera)` during loading, and dim unused lights (`light.intensity = 0`) instead of toggling `light.visible = false`.\n5. Force `THREE.DoubleSide` on all water-splash and particle geometry so droplets never vanish from backface culling.\n6. Only report done when re-captured frames look clean, FPS >= 55, and console/WebGL errors == 0.\n```\n\n# 7. Zero AI music tools, zero Premiere: how code scored 14 orchestral tracks and cut the 123k-view trailer\n\nTwo things quietly drain indie game budgets fast: **soundtracks** and **launch trailers**. I solved both entirely in code, without touching an AI music generator or dragging a single clip in Premiere.\n\n## **1. 14 original orchestral tracks for $0 (and zero copyright grey zones)**\n\nCommercial licensing around AI music generators is still murky, and I didn't want a soundtrack takedown hanging over the project.\n\nInstead, **Claude Opus 5.6 wrote full multi-part orchestral scores in code**, and we rendered **14 original tracks** using the free, CC0 [**VSCO 2**](https://vis.versilstudios.com/vsco-community.html) orchestral sample library—real recordings of strings, brass, timpani, and pipe organ. Alongside that, we generated **185 bilingual (English & Chinese) character voice lines** with deep-sea and cavern acoustic reverb.\n\n## **2. The 123k-view 88-second gameplay trailer was edited completely in Python**\n\nNobody guessed this watching the clips, so here is the fun twist: for the 88-second launch video, the 34-second eye-breaking-glass trailer, and the 32-second detail reel, **I never opened Premiere or CapCut once.**\n\nTwo small scripts handled the whole thing:\n\n- **Browser scripts as camera operators**: hide the HUD and subtitles, fly the camera along exact scripted paths, and capture clean 1080p60 gameplay takes.\n- **A Python editor locked to the music beat**: every cut is timed to 0.01 seconds so the giant eye snaps open on the first drum hit, with scripted camera shake, flashes, color grading, and multi-track sound effects. Whenever slow-motion clips stuttered, OpenCV optical flow synthesized smooth in-between frames—and one shell script exported clean masters, X versions, and auto-checked every output.\n\n*(Both audio and scripted trailer editing deserve their own full walkthroughs—keeping the core ideas and agent prompts here so this guide stays focused.)*\n\n![Image](https://pbs.twimg.com/media/HatE5sDaYAIVw9c.jpg)\n\n**Copy-paste this to your agent (Copyright-clean audio & scripted trailer workflow)**\n\ncut.py` + beat-synced shot list): align cuts to exact music hit timestamps, add camera shake/flash/color grade/multi-track SFX, apply OpenCV optical flow (`DISOpticalFlow`) to smooth any slow-motion segments, and batch-export platform-ready MP4s with automated QC checks.\n\n```\n## Copyright-Clean Audio & Scripted Trailer Workflow\n1. Game Soundtrack (Zero AI Music Generators): Have Claude Opus 5.6 compose multi-track MIDI/score files in code, then render through a CC0 real-instrument orchestral sample library (e.g., VSCO 2 strings, brass, timpani, pipe organ) for 100% copyright-clean commercial audio.\n2. Scripted Trailer Pipeline (Zero Manual NLE):\n   - Record clean 1080p60 HUD-free gameplay clips via Playwright camera scripts.\n   - Drive assembly in Python (`cut.py` + beat-synced shot list): align cuts to exact music hit timestamps, add camera shake/flash/color grade/multi-track SFX, apply OpenCV optical flow (`DISOpticalFlow`) to smooth any slow-motion segments, and batch-export platform-ready MP4s with automated QC checks.\n```\n\n# 8. Shipping 395 heavy assets for $0 in bandwidth at a 0.86 MB load (works for any indie site)\n\nEven if you never build a 3D game in your life, steal this section for your next portfolio, SaaS landing page, or heavy web app.\n\nMy first public deploy was ugly: **3.85 MB** on initial load because 29 high-res submarine interior textures blocked the opening screen—and if a player switched browser tabs for 20 minutes and came back, the game was stuck on a permanent black screen.\n\n**GPT 6.3 Astra** ran **43 cold-start benchmarks** across regions and hosting platforms. Here is the plain-English verdict:\n\n- **Cloudflare Pages** ***(What I shipped on)*****:** **Unlimited free bandwidth**, global edge CDN, and custom _headers. Watch out for the 25 MB max file limit and the fact that it **does NOT auto-compress .glb binaries** (pre-compress at build time). **Best $0 default**—a viral post won't blow up your bill.\n- **Cloudflare Workers + R2:** 10 GB R2 storage free, $0 egress, removes the 25 MB single-file cap. Easiest upgrade if individual models or videos pass 25 MB.\n- **Vercel (Hobby):** 100 GB/month cap, non-commercial Hobby tier. Great for Next.js SSR, but heavy media viral traffic burns through free limits fast.\n- **GitHub Pages:** ~100 GB/month soft limit, no custom _headers, slower cold loads in Asia. Fine for docs; weaker for global media-heavy launches.\n\nFour concrete fixes locked in fast, reliable shipping on Cloudflare Pages:\n\n1. **Defer everything off the first screen**: moving those 29 submarine interior textures to load quietly *after* the first frame dropped initial boot from **3.85 MB to 0.86 MB (-77.7%)**, holding **58.6 FPS**.\n2. **Pre-compress binaries + pin long-term cache headers**: pre-compressed every 3D file and image at build time and locked immutable caching so returning visitors load almost instantly.\n3. **Self-host the engine and fonts on the same domain**: zero third-party CDN stalls, smooth loading across both North America and Asia.\n4. **Auto-recover after tab-switching + 181 regression tests**: wired an automatic recovery handler when browsers reclaim GPU memory (tested after **22 minutes** in a background tab—full recovery in **0.44 to 0.99 seconds**), guarded by 181 automated tests before every deploy.\n\n![Image](https://pbs.twimg.com/media/HatFJi2aMAA-aVw.jpg)\n\n**Copy-paste this to your agent (Cloudflare Pages shipping & speed checklist)**\n\n$0-Bandwidth Production Shipping Checklist (Cloudflare Pages)\n1. Keep initial boot payload under 1.0 MB: defer all non-first-screen heavy textures/models (lazy-load after first frame renders).\n2. Cloudflare Pages does NOT auto-gzip `.glb` binaries: pre-compress all `.glb` files with `EXT_meshopt` and convert textures to WebP at build time.\n3. Add a `_headers` file pinning `Cache-Control: public, max-age=31536000, immutable` on hashed static assets.\n4. Self-host engine runtimes (e.g., Three.js) and fonts on the same origin—zero external CDN dependencies.\n5. Wire a `webglcontextlost` / `webglcontextrestored` recovery handler so backgrounded browser tabs rebuild GPU buffers cleanly instead of freezing on a black screen.\n6. Gate every deploy with automated regression tests covering boot payload size, asset availability, and core user flows.\n\n```\n## $0-Bandwidth Production Shipping Checklist (Cloudflare Pages)\n1. Keep initial boot payload under 1.0 MB: defer all non-first-screen heavy textures/models (lazy-load after first frame renders).\n2. Cloudflare Pages does NOT auto-gzip `.glb` binaries: pre-compress all `.glb` files with `EXT_meshopt` and convert textures to WebP at build time.\n3. Add a `_headers` file pinning `Cache-Control: public, max-age=31536000, immutable` on hashed static assets.\n4. Self-host engine runtimes (e.g., Three.js) and fonts on the same origin—zero external CDN dependencies.\n5. Wire a `webglcontextlost` / `webglcontextrestored` recovery handler so backgrounded browser tabs rebuild GPU buffers cleanly instead of freezing on a black screen.\n6. Gate every deploy with automated regression tests covering boot payload size, asset availability, and core user flows.\n```\n\n# 9. Copy the whole playbook at once (3D_GAME_PIPELINE.md)\n\nIf you don't want to copy each block one by one, here is the entire set of rules bundled into one file. Save it as 3D_GAME_PIPELINE.md in your project root and hand it to Claude Code, Codex, or Antigravity before you start:\n\n```\n# 3D_GAME_PIPELINE.md — Solo AI 3D Browser Build Rules\n\n## 1. Hard Gates (Never Skip)\n- Spend $0 in paid 3D/image APIs until Chapter 1 runs cleanly in grey boxes with locked real-world meter scales.\n- Never run Text-to-3D for hero assets. Mandatory flow: Reference -> Flat-lit, shadow-free light-grey studio reference sheet (A-pose for characters, 3/4 view for props) -> 3D API -> Blender cleanup/rig -> WebGL.\n- Every batch API script MUST hash `(asset_id + prompt + image_hash + tier)` into a deterministic `jobId` manifest to prevent duplicate billing on retries.\n- Archive every raw high-poly master (1M+ tris) in a read-only `raw/` directory. Never overwrite masters in place.\n\n## 2. 3D Asset Split, Tiering, Faces & Rigging\n- Split by strength: hand organic forms, detailed small props, main characters, NPCs, creatures, and bosses to Tripo API; let Claude Opus 5.6 / GPT 6.3 generate repeatable architecture, large environments, lighting, and VFX in code; use free CC0 assets for background filler.\n- Standard props: Tripo `H3.1` detailed (40 credits). Close-up hero props: Tripo `H3.1` extreme (70 credits) -> bake 2K Normal/Roughness/AO down to ~30k–50k tris.\n- Riggable protagonists: quad topology (`Smart Mesh P2.0`, ~20k–60k tris). Split head onto a dedicated 2K UV, align spherical eyeballs strictly to sculpted sockets, enforce ONE shared unified compression bounding box between head and body before export (prevents wrist/sleeve stretching), and add 2–6s randomized blinking.\n- Explodeable `SkinnedMesh` assemblies: isolate bone transforms in inspect mode and compute radial offsets from rest-pose world centroids.\n\n## 3. AI Playtesting & Visual Verification Loop\n- Never declare a visual/combat/lighting edit done from code review alone.\n- Run headless Playwright scripts that actually play the scene (simulated inputs, boss triggers, 3 fixed camera angles: wide, 2m close-up, boss silhouette) + dump FPS/error JSON, and inspect the actual screenshots.\n- Eliminate shader freezes: call `renderer.compile(scene, camera)` at boot; dim unused lights (`intensity = 0`) instead of toggling `visible = false`.\n- Force `THREE.DoubleSide` on splash/particle geometry so droplets never vanish via backface culling.\n\n## 4. Audio, Trailers & $0 Web Shipping\n- Avoid AI music licensing risk: compose multi-track scores in code (Claude Opus 5.6) + render via CC0 real-instrument samples (VSCO 2).\n- Keep initial boot < 1.0 MB by lazy-loading off-screen textures after first frame; pre-compress `.glb` with `EXT_meshopt` and textures to WebP; self-host engine & fonts; pin `_headers` immutable cache; wire `webglcontextlost` recovery and automated regression tests.\n```\n\nhttps://x.com/i/web/status/2132688382526702027\n\nSeventeen days ago, this was a folder of 1871 book scans and a blank browser tab. Today, the hardest part of building a 3D game isn't modeling or coding—it's visual taste, checking the pixels, and knowing when to redo a bad pass.\n\n---\n\n**Play** ***20,000 Leagues Under the Seas*** **free in your browser:** [https://20000leagues.rionwu.com](https://20000leagues.rionwu.com/)\n\n**Made with @tripoai** — [https://developers.tripo3d.ai/?invite=UFBE5DXRF6](https://developers.tripo3d.ai/?invite=UFBE5DXRF6) (code UFBE5DXRF6 for 10% off your first top-up)",
+        "previewText": "Everything I used to build a 6-chapter 3D browser game solo in 17 days—with about $50 worth of AI 3D credits—is below, with copy-paste prompts and agent rules at the end of every step.\nOver the past",
+        "coverImageUrl": "https://pbs.twimg.com/media/HatGJaObwAAGLgd.jpg",
+        "isFull": true
+      },
+      "metrics": {
+        "likes": 101,
+        "retweets": 8,
+        "replies": 69,
+        "quotes": 11,
+        "bookmarks": 82,
+        "views": 24913
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137906974310518862",
+      "role": "self_thread",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:41:57.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137906974310518862",
+      "text": "https://x.com/rionaifantasy/status/2137906857213599862?wN=iNYsVmXW379QzAlE4Go&s=20",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/hspT5KlkpP",
+          "expandedUrl": "https://x.com/rionaifantasy/status/2137906857213599862?wN=iNYsVmXW379QzAlE4Go&s=20",
+          "displayUrl": "x.com/rionaifantasy/…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2137906857213599862",
+        "url": "https://x.com/rionaifantasy/status/2137906857213599862",
+        "authorHandle": "rionaifantasy",
+        "authorName": "Rion Wu",
+        "createdAt": "2026-12-29T13:41:29.000Z",
+        "text": "这篇长文以我做的《海底两万里》游戏为例子，手把手教大家怎么一个人短时间用 AI 做出完整可玩、可直接上线的 6 关 3A 级 3D 游戏，保姆级完整教程 + 全套 Agent 提示词全开源：\n\n1. 第 1 关用方块跑通之前，一分钱积分都别花\n2. 别拿文字直接抽盲盒生成 3D，先出干净的参考图\n3. 怎么用 @tripoai 约 $50 积分做出 83 个核心 3D 模型，还不浪费一次\n4. 怎么把近景人物和道具做精致，彻底告别塑料感\n5. 怎么把绑骨和动作做自然：人物连招、巨型乌贼和蒸汽机甲\n6. 大场面和 Boss 特效怎么打磨，以及让 AI 自己玩游戏 400 多次找 Bug\n7. 没用 AI 音乐软件、也没开剪映：0 成本做 14 首交响配乐，用代码剪出 12 万曝光预告片\n8. 怎么 0 成本把游戏或个人网站直接上线，点开秒进不卡顿\n9. 文末打包好一整套完整规则，直接复制给 AI 就能跑\n\n正文是英文，配了不少对比图和实机小视频，大家如果看不完，可以直接复制文章链接，交给你的agent来学习🫡",
+        "media": []
+      },
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 346
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137907307887595925",
+      "role": "self_thread",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:43:17.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137907307887595925",
+      "text": "https://x.com/leaf_sanren/status/2137906481840476282?s=20",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/N5lWxQ82yx",
+          "expandedUrl": "https://x.com/leaf_sanren/status/2137906481840476282?s=20",
+          "displayUrl": "x.com/leaf_sanren/st…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2137906481840476282",
+        "url": "https://x.com/leaf_sanren/status/2137906481840476282",
+        "authorHandle": "leaf_sanren",
+        "authorName": "Leaf Yeah!",
+        "createdAt": "2026-12-29T13:40:00.000Z",
+        "text": "😮别再问 AI 能不能做真正能玩的大项目了！！\n大佬一个人花 17 天、50 刀 3D 额度，纯手搓出 6 章节 10 Boss 的 3D 网页游戏，打开浏览器 0.86 MB 直接开玩！！\n\n不用装 Unity 和 Unreal，最炸的 4 个技术细节我直接看呆了！！\n1️⃣ 不让一个模型硬扛全流程，按长板拆工：\nGemini 4 Neon 读 113 张 1871 年铜版画定世界观 → Nano Banana 3 洗无阴影参考图 → Tripo 两小时批跑 83 个核心 3D 模型（4,985 积分约 50 刀）→ Claude Opus 5.6 搭 7 间潜艇舱室和 14 首零版权管弦配乐 → GPT 6.3 Astra 写 6 条交互美人鱼并把首屏从 3.85 MB 压到 0.86 MB。\n\n2️⃣ 让 AI 自己通宵玩游戏 400+ 次找 Bug：\n写了 412 个 Playwright 自动试玩脚本，开无敌按 WASD 打 Boss 并截图自检，直接干掉了破冰卡死 2.7 秒（2,738 ms 压到 28 ms）的隐蔽卡顿。\n\n3️⃣ 12 万浏览的 88 秒预告片，全程没开过剪辑软件：\n浏览器脚本录 1080p60 镜头，Python 按音乐鼓点精确到 0.01 秒卡点剪辑，慢动作还用 OpenCV 光流补帧。\n\n4️⃣ 坦白最惨翻车，凌晨 2 点立下 4 条死规矩：\n前 6 版丑到像 2012 年页游广告，螃蟹 Boss 像颗红腰豆、抬手袖子撕裂成尖刺。后来定死「没审过参考图不生 3D、绝不让 AI 看终端日志评画面、必须截图看图验收」，48 小时彻底脱胎换骨。\n\n最良心的是文末把全套规则打包成了可直接复制给 Claude Code、Codex、Antigravity 的 3D_GAME_PIPELINE.md，就算不做游戏，里面那套 AI 自动试玩和 Cloudflare 零带宽优化也够抄半年作业了。\n\n先码后看，原作者牛逼 @rionaifantasy 🙏\nhttps://x.com/rionaifantasy/status/2133578382357168607/video/1",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133561687924207616/vid/avc1/1920x1080/5bnN2vn1qHinKHj-.mp4?tag=29",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 223
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137919081017737605",
+      "role": "self_thread",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:30:04.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137919081017737605",
+      "text": "@tripoai https://x.com/servasyy_ai/status/2137910372770386244",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/W5D7KLUD19",
+          "expandedUrl": "https://x.com/servasyy_ai/status/2137910372770386244",
+          "displayUrl": "x.com/servasyy_ai/st…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2137910372770386244",
+        "url": "https://x.com/servasyy_ai/status/2137910372770386244",
+        "authorHandle": "servasyy_ai",
+        "authorName": "huangserva",
+        "createdAt": "2026-12-29T13:55:27.000Z",
+        "text": "一个人做 3D 游戏的门槛越来越低了！\n\n没请 3D 美术，也没开 Unity，17 天花约 50 美元的 3D 额度，一个人做出 6 关 10 个 Boss 的网页 3D 游戏，浏览器点开就能玩。\n\n每一步的 Agent 提示词都放出来了，想用 AI 做游戏的值得收藏看看。",
+        "media": []
+      },
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 145
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137958024744460401",
+      "role": "self_thread",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:04:49.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137958024744460401",
+      "text": "@tripoai https://x.com/lxfater/status/2137917605801279612",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/KgqGY2T2eI",
+          "expandedUrl": "https://x.com/lxfater/status/2137917605801279612",
+          "displayUrl": "x.com/lxfater/status…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2137917605801279612",
+        "url": "https://x.com/lxfater/status/2137917605801279612",
+        "authorHandle": "lxfater",
+        "authorName": "铁锤人",
+        "createdAt": "2026-12-29T14:24:12.000Z",
+        "text": "我们这种老年人还在老老实实学建模，人家年轻人行动力就是快\n\nRion 一个人花 17 天、50 美元，不用 Unity 就在浏览器里做出了 6 章 3D 游戏，实机视频在 X 上跑了 23 万多浏览。刚刷完他的复盘，这才是 AI 时代做游戏的新玩法：\n\n1. 资产全靠流水线：先用老版画锁死统一画风，批量生出 3D 模型，再让 AI 写 Blender 脚本自动修细节，直接干掉塑料感\n\n2. 测试交给 AI 自己玩：给 Agent 接上浏览器，让它模拟玩家操作、自己看截图找毛病，改到画面顺眼、不卡顿才算过\n\n3. 配乐和宣传片全写成代码：代码写乐谱套免费采样库避开版权坑，预告片靠脚本运镜、卡鼓点自动剪，压根没开过剪辑软件\n\n4. 上线直接走免费托管：非首屏资源全延后加载，首屏压得很轻，视频跑爆了也不用愁带宽账单\n\n文章最后 Rion 直接把整套规则打包成了 3D_GAME_PIPELINE.md，丢给 Claude Code 或 Codex 就能照着跑\n\n我们还在慢慢啃建模教程，人家年轻人已经把做游戏整条流水线全自动化了，真服了！！",
+        "media": []
+      },
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 96
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137957275012886671",
+      "role": "reply",
+      "author": "@FiniYang",
+      "authorHandle": "FiniYang",
+      "authorName": "Fini.Yang",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:01:50.000Z",
+      "url": "https://x.com/FiniYang/status/2137957275012886671",
+      "text": "@rionaifantasy @Leviwoyun @tripoai 相当的6🤙",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137957715808788840",
+      "role": "reply",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:03:35.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137957715808788840",
+      "text": "@FiniYang @Leviwoyun @tripoai 谢谢fini老师🫡",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 26
+      },
+      "inReplyToId": "2137957275012886671",
+      "indentation": 1
+    },
+    {
+      "index": 7,
+      "id": "2137899800540631378",
+      "role": "reply",
+      "author": "@kloping_io",
+      "authorHandle": "kloping_io",
+      "authorName": "Kloping",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:13:27.000Z",
+      "url": "https://x.com/kloping_io/status/2137899800540631378",
+      "text": "@rionaifantasy @tripoai How did you make a decent human avatar's face? I recently struggles with GPT-6.3's ability to make a human face. I mean, it really sucks at human face modeling😅😅😅",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 34
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2137900793982570540",
+      "role": "reply",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:17:24.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137900793982570540",
+      "text": "@kloping_io @tripoai I will post an tutorial article about that",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 40
+      },
+      "inReplyToId": "2137899800540631378",
+      "indentation": 1
+    },
+    {
+      "index": 9,
+      "id": "2137898458178822223",
+      "role": "reply",
+      "author": "@ddny09",
+      "authorHandle": "ddny09",
+      "authorName": "Evan | 巴适哥",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:08:07.000Z",
+      "url": "https://x.com/ddny09/status/2137898458178822223",
+      "text": "@rionaifantasy @tripoai 太强了，17天做出六章3D游戏，成本还控制得这么低",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 97
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2137898786861220328",
+      "role": "reply",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:09:25.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137898786861220328",
+      "text": "@ddny09 @tripoai 可以复制文章链接，交给你的agent来复刻哈哈",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 75
+      },
+      "inReplyToId": "2137898458178822223",
+      "indentation": 1
+    },
+    {
+      "index": 11,
+      "id": "2137926213121564880",
+      "role": "reply",
+      "author": "@MartinaBuilds",
+      "authorHandle": "MartinaBuilds",
+      "authorName": "Martina在进化🧬",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:58:24.000Z",
+      "url": "https://x.com/MartinaBuilds/status/2137926213121564880",
+      "text": "@rionaifantasy @tripoai 这也太快了吧，17天6章？AI真把门槛打下来了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 42
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2137941687318254029",
+      "role": "reply",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T15:59:53.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137941687318254029",
+      "text": "@MartinaBuilds @tripoai hh全靠AI助力",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "inReplyToId": "2137926213121564880",
+      "indentation": 1
+    },
+    {
+      "index": 13,
+      "id": "2137897631120863493",
+      "role": "reply",
+      "author": "@QuinnBuild",
+      "authorHandle": "QuinnBuild",
+      "authorName": "Quinn",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:04:50.000Z",
+      "url": "https://x.com/QuinnBuild/status/2137897631120863493",
+      "text": "@rionaifantasy @tripoai tripo确实好用的",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 55
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 14,
+      "id": "2137899533459767541",
+      "role": "reply",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:12:23.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137899533459767541",
+      "text": "@QuinnBuild @tripoai 确实，非常强大",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "inReplyToId": "2137897631120863493",
+      "indentation": 1
+    },
+    {
+      "index": 15,
+      "id": "2137917493520068978",
+      "role": "reply",
+      "author": "@kayshen_xu",
+      "authorHandle": "kayshen_xu",
+      "authorName": "xkayshen（K 神）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:23:45.000Z",
+      "url": "https://x.com/kayshen_xu/status/2137917493520068978",
+      "text": "@rionaifantasy @tripoai 这也干了，我都快看不懂了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 33
+      },
+      "inReplyToId": "2137894444087271694",
+      "indentation": 0
+    },
+    {
+      "index": 16,
+      "id": "2137919006589718795",
+      "role": "reply",
+      "author": "@rionaifantasy",
+      "authorHandle": "rionaifantasy",
+      "authorName": "Rion Wu",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:29:46.000Z",
+      "url": "https://x.com/rionaifantasy/status/2137919006589718795",
+      "text": "@kayshen_xu @tripoai 直接复制文章链接给你的agent学习hh",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 33
+      },
+      "inReplyToId": "2137917493520068978",
+      "indentation": 1
+    }
+  ]
+}

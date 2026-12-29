@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T22:00:36.755Z",
+  "item": {
+    "id": "2137911190080614456",
+    "rank": 1,
+    "score": 86,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "基于 Rust 执行引擎与七角色风控的 AI 量化交易智能体架构",
+    "summary": "拆解四类市场错价与夜间策略回测循环，强制想法生成与审批分离，要求 t>3 且样本外验证，并配合 Rust 订单流风控闸门、四分之一 Kelly 仓位与自动停机开关。",
+    "reason": "architecture writeup",
+    "authorHandle": "poxxwavve",
+    "authorName": "poxxwavve",
+    "authorVerified": true,
+    "authorFollowersCount": 1120,
+    "createdAt": "2026-12-29T13:58:42.000Z",
+    "xUrl": "https://x.com/poxxwavve/status/2137911190080614456",
+    "pic": "https://pbs.twimg.com/media/Hatin_sWYAEp4WV.jpg",
+    "hasArticle": false,
+    "hasQuotedPost": true,
+    "metrics": {
+      "likes": 133,
+      "retweets": 22,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 178,
+      "views": 20499
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/29/threads/2137911190080614456.json",
+    "firstSeenRun": "17:00",
+    "lastUpdatedRun": "17:00"
+  },
+  "focalPost": {
+    "id": "2137911190080614456",
+    "url": "https://x.com/poxxwavve/status/2137911190080614456",
+    "authorId": "1868941418451898368",
+    "authorHandle": "poxxwavve",
+    "authorName": "poxxwavve",
+    "authorFollowersCount": 1120,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T13:58:42.000Z",
+    "text": "GPT-6.3 Astra 打造最强大的交易智能体。\n\n我觉得，我们可能刚刚抵达了交易领域的 AGI。\n\n我写了一份 10 页研究报告，详细拆解如何用 Astra 全天候寻找盈利策略，并附上完整的 Rust 代码库。\n\n具体怎么搭：\n\n1. 每个量化团队都在寻找的四类市场错价：被迫交易、反应迟缓、订单簿压力与波动率，以及各自对应的具体公式。\n\n2. 严格分工的七角色交易团队：提出交易想法的 AI，永远不能批准自己的交易。\n\n3. 夜间研究循环：Astra 阅读新闻、资金费率与财报电话会音频，编写新策略，并在计入全部成本后完成回测。\n\n4. 每条策略必须通过的明确门槛：t 统计量高于 3、至少 100 笔交易，以及在从未见过的数据上完成最终检验。\n\n5. 防止 AI 用漂亮结果骗过你的试验日志：测试 1,000 个毫无价值的想法，其中最好的一个，仅凭运气也能达到 t = 3.24。\n\n6. Rust 执行引擎：订单流不平衡信号与风险闸门，核心计算响应时间不到 4 纳秒。\n\n7. 仓位管理与风控墙：波动率目标、四分之一 Kelly，以及四个自动停机开关。\n\n把这条推文和全部 10 页图一起发给 Codex，让 GPT-6.3 Astra 按步骤搭建。先模拟交易，再决定是否上线。",
+    "conversationId": "2137911190080614456",
+    "quotedPostId": "2135088698010022143",
+    "quotedPost": {
+      "id": "2135088698010022143",
+      "url": "https://x.com/poxxwavve/status/2135088698010022143",
+      "authorId": "1868941418451898368",
+      "authorHandle": "poxxwavve",
+      "authorName": "poxxwavve",
+      "authorFollowersCount": 1120,
+      "authorVerified": true,
+      "createdAt": "2026-12-21T19:03:08.000Z",
+      "text": "https://x.com/i/article/2135086783037943808",
+      "article": {
+        "id": "2135086783037943808",
+        "title": "搭建交易机器人之前，先把这 6 个量化公式交给 GPT-6.3 Astra",
+        "text": "把交易决策背后的数学交给 GPT-6.3 Astra，再让它围绕这些计算搭建代码。\n\n订单流。概率更新。公允价值。执行。仓位管理。\n\n每一部分都有自己的任务。把它们串起来，你就有了一套可以逐步实现、回测和检查的框架。\n\n整个流程是这样的：\n\n**市场数据 → 信号 → 概率更新 → 成本后的优势 → 执行 → 仓位大小**\n\n![Image](https://pbs.twimg.com/media/HaFaq5fXEAEuP9g.jpg)\n\n下面的数字都是计算示例，用来解释公式，不是交易账户的实际收益。\n\n## 1. 把输入数据转化为信号\n\n先从机器人能测量的东西开始：订单簿变化、价格变动，或带有时间戳的新闻事件。\n\n分析订单簿时，一个有用的特征是订单流不平衡，也就是 OFI。当最优买价和最优卖价都不变时：\n\n**OFI = ΔQbid − ΔQask**\n\n假设买一档挂单量增加了 14 份，卖一档挂单量减少了 6 份：\n\n**OFI = 14 − (−6) = +20**\n\n这描述了本次更新中的买方压力。它能不能预测下一次价格变化，需要另外用数据检验。\n\n如果报价发生变化，就要使用完整的逐事件 OFI 定义。拿不同价格档位的队列数量套用这个简化公式，会得到错误的信号。\n\n让 Astra 实现这个特征，并保留事件时间戳。每次决策只能使用模拟订单发出之前已经获得的信息。\n\n![Image](https://pbs.twimg.com/media/HaFaxC0W4AAVmLs.jpg)\n\n## 2. 用贝叶斯公式更新概率\n\n当你能估计一个信号会如何改变结果的概率时，它才开始有用。\n\n以「上涨或下跌」合约为例，用 S 表示这个信号：\n\n**P(Up | S) = P(S | Up)P(Up) / [P(S | Up)P(Up) + P(S | Down)P(Down)]**\n\n假设上涨的先验概率为 45%。示例校准参数设定为：在最终上涨的情况下，信号出现的概率为 70%；在最终下跌的情况下，信号出现的概率为 30%。\n\n**P(Up | S) = (0.70 × 0.45) / (0.70 × 0.45 + 0.30 × 0.55) = 65.625%**\n\n这次更新把模型的上涨概率从先验的 45% 调整到了后验的 65.625%。\n\n```\nprior_up = 0.45\nup_weight = 0.70 * prior_up\ndown_weight = 0.30 * (1 - prior_up)\nposterior_up = up_weight / (up_weight + down_weight)\n```\n\n这些似然参数必须用开发阶段已经可用的数据估计。如果先验概率本身已经使用了这个信号，就要正确处理条件关系，不能把同一份证据重复计算两次。\n\n然后，用留出的预测结果检查概率是否经过校准。如果模型经常给出 65% 的概率，那么在允许抽样误差的前提下，实际结果的频率也应当与这个估计相符。\n\n![Image](https://pbs.twimg.com/media/HaFa7d-XMAAb8A9.jpg)\n\n## 3. 比较公允价值与计入成本后的价格\n\n对于获胜时支付 1、失败时支付 0 的合约，如果忽略短期持有期间的折现，模型估计的公允价值就是它给出的获胜概率。\n\n使用真正能够成交的价格，并计入相关成本：\n\n**每份合约的期望值 EV = P(Win) − 价格 − 成本**\n\n接着上面的例子。卖一价为 0.54，每份另外预留 0.02 的手续费和滑点：\n\n**EV = 0.65625 − 0.54 − 0.02 = +0.09625 / 份**\n\n按模型估计，每份合约的优势为 9.625 美分。\n\neffective_cost = 0.54 + 0.02\nnet_edge = posterior_up - effective_cost\n\n价格必须对应计划下单数量真正能够获得的成交价。每项成本只计入一次。如果某些费用只在特定结果下收取，就要分别计算不同结果下的支付。\n\n以低于总支付额的成本同时买入两边，是另一种情况。对于结算时合计支付 1 的互补合约，要检查两边含手续费的实际可成交总成本是否低于 1。同时，两笔订单都必须成交。\n\n![Image](https://pbs.twimg.com/media/HaFbfMkXQAAPeLA.jpg)\n\n## 4. 检查相关市场之间的关系\n\n机器人可以同时观察多个相关合约，测量它们的价格如何共同变化。\n\n一个起点是对价差做标准化：\n\n**Zₜ = (Spreadₜ − μspread) / σspread**\n\n假设当前价差为 0.14，估计的历史均值为 0.05，标准差为 0.03：\n\n**Z = (0.14 − 0.05) / 0.03 = 3.0**\n\n```\nspread_now, mean_spread, std_spread = 0.14, 0.05, 0.03\nz_score = (spread_now - mean_spread) / std_spread\n```\n\n这个结果标记了一种值得检查的异常关系，并不能证明价差一定会收敛。\n\n不同时间窗口的 BTC 合约，可能使用不同的参考价格和结算时间。它们的支付不能直接互换。看起来异常的价差，也可能正是这些差异造成的。\n\n用过去的数据估计这种关系，明确要交易的每一条腿，再检验扣除成本后的结果。让 Astra 同时报告关系失效的交易，以及关系成立的交易。\n\n![Image](https://pbs.twimg.com/media/HaFbpuKXUAAUvfz.jpg)\n\n## 5. 执行过程也要管理库存\n\n从识别机会到真正成交之间，订单簿随时可能发生变化。\n\n被动限价单可能一直没有成交。主动成交需要跨过买卖价差。双腿交易也可能只成交一边，让你暴露在单边风险中。\n\n对于连续价格市场的做市，Avellaneda–Stoikov 模型给出了保留价格的关系式：\n\n**r = s − qγσ²(T − t)**\n\n其中，s 是中间价，q 是库存，γ 是风险厌恶系数，σ² 是单位时间内的价格方差，T − t 是剩余时间。\n\n使用一组单位一致的示例参数：s = 100，q = 2，γ = 0.01，σ² = 4，T − t = 0.5：\n\n**r = 100 − 2 × 0.01 × 4 × 0.5 = 99.96**\n\n正库存会下调保留价格，负库存则会把它上调。这个公式给出的是库存调整；完整的报价策略还需要价差设定和执行规则。\n\n原始模型使用连续价格过程。二元合约还需要考虑价格边界、结算规则，以及适合它们的执行模型。\n\n在把报价上的优势当成已经赚到的钱之前，先测试订单时序、部分成交、可用深度和撤单。\n\n![Image](https://pbs.twimg.com/media/HaFbsXdW8AAzifa.jpg)\n\n## 6. 让仓位管理约束这笔交易\n\n最后一步，是确定系统会投入多少资金。\n\n对于上面简化的二元支付结构，用 p 表示估计的获胜概率，用 c 表示每份合约的全部成本。四分之一凯利准则给出理论资金比例：\n\n**f = max(0, (p − c) / [4 × (1 − c)])**\n\n代入 p = 0.65625、c = 0.56：\n\n**f = (0.65625 − 0.56) / (4 × 0.44) = 5.46875%**\n\n假设账户资金为 1,024 个单位，对应的理论预算就是 56 个单位。每份含全部成本为 0.56，可以买入 100 份合约。\n\n```\nfraction = max(0, (posterior_up - effective_cost)\n                  / (4 * (1 - effective_cost)))\nshares = int(round(1024 * fraction / effective_cost, 10))\n```\n\n如果合约获胜，100 份合约支付 100，净变化为 +44。如果合约失败，支付为 0，净变化为 −56。\n\n**预期净变化 = 0.65625 × 44 − 0.34375 × 56 = +9.625**\n\n这与 100 份合约乘以每份估计优势得到的结果一致。\n\n四分之一凯利依赖于概率和支付结构的假设。还要分别限制单笔投入、相关仓位、未成交订单和可用流动性。使用更小的凯利比例，仍然存在亏损和回撤风险。\n\n![Image](https://pbs.twimg.com/media/HaFbujYXgAANscV.jpg)\n\n## 把这六个计算环节真正串起来\n\n让 Astra 为一个市场搭建仅用于模拟交易的实现。保存每一个信号、概率更新、成本估计、拟下订单和仓位决策。\n\n先用较早的数据开发规则，冻结规则后，再用完全没有参与规则选择的后续数据评估。实验记录里也要保留失败的版本。\n\n最终，你应该能把一笔决策从原始市场事件一路追踪到最终支付，连同系统可能跳过它的每一个理由。\n\n**量化交易系统值不值得用，要靠一个个经过核查的计算来证明。**",
+        "previewText": "把交易决策背后的数学交给 GPT-6.3 Astra，再让它围绕这些计算搭建代码。\n订单流。概率更新。公允价值。执行。仓位管理。\n每一部分都有自己的任务。把它们串起来，你就有了一套可以逐步实现、回测和检查的框架。",
+        "coverImageUrl": "https://pbs.twimg.com/media/HaFaR3FXMAE1amc.jpg",
+        "isFull": true
+      },
+      "conversationId": "2135088698010022143",
+      "lang": "zxx",
+      "metrics": {
+        "likes": 358,
+        "retweets": 62,
+        "replies": 9,
+        "quotes": 4,
+        "bookmarks": 785,
+        "views": 455991
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/m3QORECEGr",
+          "expandedUrl": "https://x.com/i/article/2135086783037943808",
+          "displayUrl": "x.com/i/article/2135…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798582031359
+    },
+    "lang": "zh",
+    "metrics": {
+      "likes": 133,
+      "retweets": 22,
+      "replies": 0,
+      "quotes": 0,
+      "bookmarks": 178,
+      "views": 20499
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_sWYAEp4WV.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin--WEAETsys.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin-9WgAAz59W.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_0XQAAUvsL.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_AWEAAWgEM.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_GXwAAzM0y.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_AXgAAxjX-.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_yWoAAZOzH.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_1WEAAp9GW.jpg",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Hatin_EXIAAOGxo.jpg",
+        "width": 1638,
+        "height": 2048
+      }
+    ],
+    "fetchedAt": 1798582031359
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137911190080614456",
+      "role": "op",
+      "author": "@poxxwavve",
+      "authorHandle": "poxxwavve",
+      "authorName": "poxxwavve",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:58:42.000Z",
+      "url": "https://x.com/poxxwavve/status/2137911190080614456",
+      "text": "GPT-6.3 Astra 打造最强大的交易智能体。\n\n我觉得，我们可能刚刚抵达了交易领域的 AGI。\n\n我写了一份 10 页研究报告，详细拆解如何用 Astra 全天候寻找盈利策略，并附上完整的 Rust 代码库。\n\n具体怎么搭：\n\n1. 每个量化团队都在寻找的四类市场错价：被迫交易、反应迟缓、订单簿压力与波动率，以及各自对应的具体公式。\n\n2. 严格分工的七角色交易团队：提出交易想法的 AI，永远不能批准自己的交易。\n\n3. 夜间研究循环：Astra 阅读新闻、资金费率与财报电话会音频，编写新策略，并在计入全部成本后完成回测。\n\n4. 每条策略必须通过的明确门槛：t 统计量高于 3、至少 100 笔交易，以及在从未见过的数据上完成最终检验。\n\n5. 防止 AI 用漂亮结果骗过你的试验日志：测试 1,000 个毫无价值的想法，其中最好的一个，仅凭运气也能达到 t = 3.24。\n\n6. Rust 执行引擎：订单流不平衡信号与风险闸门，核心计算响应时间不到 4 纳秒。\n\n7. 仓位管理与风控墙：波动率目标、四分之一 Kelly，以及四个自动停机开关。\n\n把这条推文和全部 10 页图一起发给 Codex，让 GPT-6.3 Astra 按步骤搭建。先模拟交易，再决定是否上线。",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_sWYAEp4WV.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin--WEAETsys.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin-9WgAAz59W.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_0XQAAUvsL.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_AWEAAWgEM.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_GXwAAzM0y.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_AXgAAxjX-.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_yWoAAZOzH.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_1WEAAp9GW.jpg",
+          "width": 1638,
+          "height": 2048
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hatin_EXIAAOGxo.jpg",
+          "width": 1638,
+          "height": 2048
+        }
+      ],
+      "quotedPost": {
+        "id": "2135088698010022143",
+        "url": "https://x.com/poxxwavve/status/2135088698010022143",
+        "authorHandle": "poxxwavve",
+        "authorName": "poxxwavve",
+        "createdAt": "2026-12-21T19:03:08.000Z",
+        "text": "https://x.com/i/article/2135086783037943808",
+        "media": []
+      },
+      "metrics": {
+        "likes": 133,
+        "retweets": 22,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 178,
+        "views": 20499
+      },
+      "indentation": 0
+    }
+  ]
+}

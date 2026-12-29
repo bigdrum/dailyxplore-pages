@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "generatedAt": "2026-12-29T22:00:36.755Z",
   "item": {
     "id": "2137673949639225809",
-    "rank": 5,
-    "score": 81,
+    "rank": 4,
+    "score": 82,
     "topicSlug": "agentic-game-making",
     "topicTitle": "Agentic Game Making",
-    "title": "OpenGame 开源 2,375 个免费商用 3D 游戏角色库并原生提供 MCP 接口",
-    "summary": "包含 2,375 个已绑定骨骼贴图的原创 3D 角色与 168 种动作动画，兼容 Unity、Unreal、Three.js，支持 Claude Code 和 Codex 通过 MCP 自动检索集成。",
-    "reason": "open-source asset MCP",
+    "title": "OpenGame 开源 3D 游戏角色库 GCD：提供 2375 个带骨骼动画角色及 MCP 接口",
+    "summary": "涵盖机甲、骑士、二次元等风格及 168 种动作预设，免费商用且无需 API Key。接入 Claude Code 或 Codex 后可由 Agent 自动检索、下载并集成至 Unity/Three.js 等引擎。",
+    "reason": "3D asset database with MCP",
     "authorHandle": "Jackmudr",
     "authorName": "Jack",
     "authorVerified": true,
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/29/threads/2137673949639225809.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:00",
+    "lastUpdatedRun": "17:00"
   },
   "focalPost": {
     "id": "2137673949639225809",

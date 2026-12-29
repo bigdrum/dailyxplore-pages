@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "generatedAt": "2026-12-29T22:00:36.755Z",
   "item": {
     "id": "2137790866765099217",
-    "rank": 3,
-    "score": 86,
+    "rank": 1,
+    "score": 92,
     "topicSlug": "agentic-game-making",
     "topicTitle": "Agentic Game Making",
-    "title": "ForestRules: MIT-licensed agent skill for procedural 3D forests",
-    "summary": "Open-source toolkit and Codex skill ($refine-forest) that inspects weak grid areas, generates photographic references, tweaks one procedural rule, and compares camera views.",
-    "reason": "open-source release",
+    "title": "ForestRules: MIT agent skill for procedural forest generation and refinement",
+    "summary": "Open-source toolkit and Codex skill ($refine-forest) that analyzes weak grid areas, generates photographic references, and iteratively tunes procedural forest rules with live comparison.",
+    "reason": "open-source tool & procedural workflow",
     "authorHandle": "SamGCoder",
     "authorName": "SamG",
     "authorVerified": true,
@@ -32,8 +32,8 @@
     "repliesCount": 2,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/29/threads/2137790866765099217.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:00",
+    "lastUpdatedRun": "17:00"
   },
   "focalPost": {
     "id": "2137790866765099217",

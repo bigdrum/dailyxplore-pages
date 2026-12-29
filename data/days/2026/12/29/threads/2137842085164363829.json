@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T22:00:36.755Z",
+  "item": {
+    "id": "2137842085164363829",
+    "rank": 1,
+    "score": 91,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "拆解 Lauren Tan 的 7 步自主软件工厂配置与开源仓库",
+    "summary": "基于 poteto/noodle、pstack 等开源项目，通过只派活不写代码的主管 Bot 协调专职代理，实现团队月合并 PR 从 809 增至 10,926 且回滚率仅约 1/200。",
+    "reason": "production workflow",
+    "authorHandle": "szw666888",
+    "authorName": "shane wei",
+    "authorVerified": true,
+    "authorFollowersCount": 3778,
+    "createdAt": "2026-12-29T09:24:06.000Z",
+    "xUrl": "https://x.com/szw666888/status/2137842085164363829",
+    "refUrl": "https://github.com/poteto/noodle",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 1142,
+      "retweets": 117,
+      "replies": 18,
+      "quotes": 3,
+      "bookmarks": 1928,
+      "views": 76024
+    },
+    "numPosts": 14,
+    "repliesCount": 12,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2026/12/29/threads/2137842085164363829.json",
+    "firstSeenRun": "17:00",
+    "lastUpdatedRun": "17:00"
+  },
+  "focalPost": {
+    "id": "2137842085164363829",
+    "url": "https://x.com/szw666888/status/2137842085164363829",
+    "authorId": "2110268113430159361",
+    "authorHandle": "szw666888",
+    "authorName": "shane wei",
+    "authorFollowersCount": 3778,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T09:24:06.000Z",
+    "text": "卧槽😱，土豆姐（@poteto）把她通宵跑软件工厂的 7 步配置全抖出来了，附带 7 个能直接抄作业的开源仓库！！\n\n6 月到 10 月，她们团队月合 PR 从 809 干到 10,926，她自己一个月就合了 3,127 个，回滚率才 1/200 左右。\n\n照着这 7 步搭下来，晚上睡觉 Agent 都能替你把活干完：\n\n1️⃣ 先搞清问题：慢的不是 Agent，全卡在你这儿\n\n🔹 今天讲完需求，明天还得再讲一遍。\n🔹 你刚审完一个 PR，后面五个已经在排队。\n🔹 Agent 嘴上说改好了，你手动一点按钮根本没反应。\n🔹 电脑一合上，所有进度全停。\n\n2️⃣ 画分工图：一个不写代码的主管 + 一岗一 Bot\n\n🔹 打开 Grok Bot 直接发这段话，先对齐目标再开工：\n“帮我为我的 GitHub 仓库规划一套软件工厂。先用你自己的话复述我的目标，再画一张分工图：1 个不写代码的主管 Bot，加上按岗位拆分的专职 Bot（听用户反馈、开发、验证、清理）。每个 Bot 写清楚哪些事能自己干、哪些必须我点头。在我批准这张图之前，先别创建任何东西。”\n\n🔹 土豆姐的主管 Bot 叫 Matcha，只派活不写代码，谁弄坏了一目了然。想在终端里跑同款，直接用 noodle → https://github.com/poteto/noodle\n\n3️⃣ 把她的工作流装进去（60 个免费 Skill）\n\n🔹 全套技能包 pstack 免费开源 →\nhttps://github.com/cursor/plugins/tree/main/pstack\n\n🔹 优先上手这三个：/setup-pstack（选模型定预算）、/poteto-mode（内置 22 套实操剧本）、/make-bot-ui（做个带按钮的页面随时唤醒 Bot）。\n\n🔹 改没人记得的老代码前，先让 how 讲明白再动手 → https://github.com/poteto/how\n\n4️⃣ 无证不合：把大头 Token 砸在验证上\n\n🔹 看板流转走五步：待规划 → 开发中 → 验证中 → 等你拍板 → 已合并。多数人直接跳过“验证中”，土豆姐大部分 Token 全花在这儿。\n🔹 先把用户能在应用里做的所有操作列出来 → https://github.com/poteto/verification-skill-example\n🔹 派一个 Agent 用 Playwright 全程点一遍并录屏 → https://github.com/microsoft/playwright\n🔹 再派另一个用 Bombadil 专门找茬搞破坏 → https://github.com/antithesishq/bombadil\n🔹 最后你不用一行行盯代码，看段短视频就能拍板。\n\n5️⃣ 同一个坑绝不踩第二次\n\n🔹 之前在 Cursor，一个定时器修法 5 周就被 Agent 复制进 183 个定时器——代码库里留着啥，Agent 就照抄啥。\n\n🔹 她的做法很干脆：修完 bug → 删掉所有旧错误示例 → 写死成规则不让复发。团队 Lint 规则从 7 条干到 167 条，代码注释从 65,824 条砍到 1,227 条。\n\n🔹 写不进静态规则的教训，全存进 brainmaxxing → https://github.com/poteto/brainmaxxing\n\n6️⃣ 开夜班：去睡觉也能自动合代码\n\n🔹 她 README 里的原版指令：\n\"/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\"\n🔹 发之前必须锁死三条线：登录和支付必须等你点头、一个 bug 只提一个 PR、没录屏绝不合并。\n🔹 千万别跳过第 4、5 步直接开夜班，不然一觉醒来满屏都是垃圾代码。\n\n7️⃣ 跑出来的实战战绩（Grok Bot 团队，6 月到 10 月）\n\n🔹 团队月合并 PR：809 → 10,926\n🔹 参与发代码人数：15 → 227\n🔹 土豆姐个人月合 PR：685 → 3,127，回滚率仅约 1/200\n\n直接把上面这套配置丢给你正在用的 Agent，让它照着帮你搭一套自己的软件工厂。\n\n先把验证和规则卡死，再放心让它通宵干活。 https://x.com/0xCodez/status/2137619388945604997/video/1",
+    "conversationId": "2137842085164363829",
+    "lang": "zh",
+    "metrics": {
+      "likes": 1142,
+      "retweets": 117,
+      "replies": 18,
+      "quotes": 3,
+      "bookmarks": 1928,
+      "views": 76024
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/8Em6r5NqaE",
+        "expandedUrl": "https://github.com/poteto/noodle",
+        "displayUrl": "github.com/poteto/noodle"
+      },
+      {
+        "shortUrl": "https://t.co/aASYVz0bCn",
+        "expandedUrl": "https://github.com/cursor/plugins/tree/main/pstack",
+        "displayUrl": "github.com/cursor/plugins…"
+      },
+      {
+        "shortUrl": "https://t.co/lEXYD9P8DA",
+        "expandedUrl": "https://github.com/poteto/how",
+        "displayUrl": "github.com/poteto/how"
+      },
+      {
+        "shortUrl": "https://t.co/LlKWYVD1Vo",
+        "expandedUrl": "https://github.com/poteto/verification-skill-example",
+        "displayUrl": "github.com/poteto/verific…"
+      },
+      {
+        "shortUrl": "https://t.co/xa7t7zkuco",
+        "expandedUrl": "https://github.com/microsoft/playwright",
+        "displayUrl": "github.com/microsoft/play…"
+      },
+      {
+        "shortUrl": "https://t.co/0xYJevLXDA",
+        "expandedUrl": "https://github.com/antithesishq/bombadil",
+        "displayUrl": "github.com/antithesishq/b…"
+      },
+      {
+        "shortUrl": "https://t.co/HZ4wi0ODz2",
+        "expandedUrl": "https://github.com/poteto/brainmaxxing",
+        "displayUrl": "github.com/poteto/brainma…"
+      },
+      {
+        "shortUrl": "https://t.co/oUqTyTG7Nu",
+        "expandedUrl": "https://x.com/0xCodez/status/2137619388945604997/video/1",
+        "displayUrl": "x.com/0xCodez/status…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137619256682348544/vid/avc1/1920x1200/_CiLmQF93AddZRnB.mp4?tag=29",
+        "width": 1920,
+        "height": 1200
+      }
+    ],
+    "fetchedAt": 1798581842159
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2137842981214519372",
+      "url": "https://x.com/szw666888/status/2137842981214519372",
+      "authorId": "2110268113430159361",
+      "authorHandle": "szw666888",
+      "authorName": "shane wei",
+      "authorFollowersCount": 3778,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T09:27:40.000Z",
+      "text": "@poteto 架构图拿走 ，兄弟们",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 7,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 9,
+        "views": 2895
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hask1MTboAAfyvX.jpg",
+          "width": 1344,
+          "height": 756
+        }
+      ],
+      "fetchedAt": 1798581842159
+    }
+  ],
+  "replies": [
+    {
+      "id": "2137941213366096347",
+      "url": "https://x.com/xiaofengdong/status/2137941213366096347",
+      "authorId": "424813640",
+      "authorHandle": "xiaofengdong",
+      "authorName": "Vanilla",
+      "authorFollowersCount": 197,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T15:58:00.000Z",
+      "text": "@szw666888 @poteto noodle 九个月没更新了，很多都不是最佳实践了",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 6,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 804
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137972799767744718",
+      "url": "https://x.com/ThanksuTrump/status/2137972799767744718",
+      "authorId": "1862825645824507904",
+      "authorHandle": "ThanksuTrump",
+      "authorName": "猫投鹰 (鹰哥)",
+      "authorFollowersCount": 55163,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T18:03:31.000Z",
+      "text": "@szw666888 @poteto 一天一百个PR，录屏根本看不过来，第4步实际上的门槛是验证Agent能自己判定失败，人只抽查被它拦下的那些。",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 306
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137977100716192204",
+      "url": "https://x.com/cheuk_baby/status/2137977100716192204",
+      "authorId": "1184096289283133440",
+      "authorHandle": "cheuk_baby",
+      "authorName": "Jason傑森 🇭🇰 | 🛠️",
+      "authorFollowersCount": 16344,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T18:20:37.000Z",
+      "text": "@szw666888 @poteto 太猛了吧",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "ja",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 197
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2138000222861357385",
+      "url": "https://x.com/ajoey91_/status/2138000222861357385",
+      "authorId": "1427522893039030276",
+      "authorHandle": "ajoey91_",
+      "authorName": "Joey.ai",
+      "authorFollowersCount": 3002,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T19:52:29.000Z",
+      "text": "@szw666888 @poteto 一个人一个月3127个PR…这哪是写代码，纯流水线了 🫡",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 97
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137842818987225508",
+      "url": "https://x.com/Jicv0208/status/2137842818987225508",
+      "authorId": "1577984838568640512",
+      "authorHandle": "Jicv0208",
+      "authorName": "真宏🌦️",
+      "authorFollowersCount": 7543,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T09:27:01.000Z",
+      "text": "@szw666888 @poteto 一万个PR真离谱",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1083
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137935900407398878",
+      "url": "https://x.com/ZenCartii/status/2137935900407398878",
+      "authorId": "1457795130170040320",
+      "authorHandle": "ZenCartii",
+      "authorName": "ZenCartii",
+      "authorFollowersCount": 175,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T15:36:54.000Z",
+      "text": "@szw666888 @poteto @bot verify the repo and pull it into the stack",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 548
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137924995255009600",
+      "url": "https://x.com/Ethan__Fang/status/2137924995255009600",
+      "authorId": "1726222913509134336",
+      "authorHandle": "Ethan__Fang",
+      "authorName": "EthanFang",
+      "authorFollowersCount": 4197,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:53:34.000Z",
+      "text": "@szw666888 @poteto 小仓库也行吗",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 865
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137947750021153250",
+      "url": "https://x.com/jker2010/status/2137947750021153250",
+      "authorId": "105040414",
+      "authorHandle": "jker2010",
+      "authorName": "周游天下",
+      "authorFollowersCount": 16859,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T16:23:59.000Z",
+      "text": "@szw666888 @poteto 比回滚率更想看有多少PR是给前一天合进去的代码修Bug的。",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 570
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2138003701822640426",
+      "url": "https://x.com/jeongingi16/status/2138003701822640426",
+      "authorId": "1577085887875231744",
+      "authorHandle": "jeongingi16",
+      "authorName": "정인기",
+      "authorFollowersCount": 318,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T20:06:19.000Z",
+      "text": "@szw666888 @poteto @bot review this",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137994408675152086",
+      "url": "https://x.com/kuailewenhao/status/2137994408675152086",
+      "authorId": "2020255388952850432",
+      "authorHandle": "kuailewenhao",
+      "authorName": "方严 Sloth 🇨🇳「流量卡」",
+      "authorFollowersCount": 11013,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T19:29:23.000Z",
+      "text": "@szw666888 @poteto 7 步配置加开源仓库可直接抄",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 79
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2137915838212796546",
+      "url": "https://x.com/Asielokkk/status/2137915838212796546",
+      "authorId": "1891119403884003328",
+      "authorHandle": "Asielokkk",
+      "authorName": "Asiel",
+      "authorFollowersCount": 5359,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:17:11.000Z",
+      "text": "@szw666888 @poteto 7步就能让Agent通宵干活，不试试？",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 603
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    },
+    {
+      "id": "2138018560027050228",
+      "url": "https://x.com/ferrdun/status/2138018560027050228",
+      "authorId": "417309002",
+      "authorHandle": "ferrdun",
+      "authorName": "ferdun",
+      "authorFollowersCount": 47,
+      "authorVerified": false,
+      "createdAt": "2026-12-29T21:05:21.000Z",
+      "text": "@szw666888 @poteto @grok what is this",
+      "conversationId": "2137842085164363829",
+      "inReplyToId": "2137842085164363829",
+      "inReplyToHandle": "szw666888",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 24
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798581842159
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137842085164363829",
+      "role": "op",
+      "author": "@szw666888",
+      "authorHandle": "szw666888",
+      "authorName": "shane wei",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T09:24:06.000Z",
+      "url": "https://x.com/szw666888/status/2137842085164363829",
+      "text": "卧槽😱，土豆姐（@poteto）把她通宵跑软件工厂的 7 步配置全抖出来了，附带 7 个能直接抄作业的开源仓库！！\n\n6 月到 10 月，她们团队月合 PR 从 809 干到 10,926，她自己一个月就合了 3,127 个，回滚率才 1/200 左右。\n\n照着这 7 步搭下来，晚上睡觉 Agent 都能替你把活干完：\n\n1️⃣ 先搞清问题：慢的不是 Agent，全卡在你这儿\n\n🔹 今天讲完需求，明天还得再讲一遍。\n🔹 你刚审完一个 PR，后面五个已经在排队。\n🔹 Agent 嘴上说改好了，你手动一点按钮根本没反应。\n🔹 电脑一合上，所有进度全停。\n\n2️⃣ 画分工图：一个不写代码的主管 + 一岗一 Bot\n\n🔹 打开 Grok Bot 直接发这段话，先对齐目标再开工：\n“帮我为我的 GitHub 仓库规划一套软件工厂。先用你自己的话复述我的目标，再画一张分工图：1 个不写代码的主管 Bot，加上按岗位拆分的专职 Bot（听用户反馈、开发、验证、清理）。每个 Bot 写清楚哪些事能自己干、哪些必须我点头。在我批准这张图之前，先别创建任何东西。”\n\n🔹 土豆姐的主管 Bot 叫 Matcha，只派活不写代码，谁弄坏了一目了然。想在终端里跑同款，直接用 noodle → https://github.com/poteto/noodle\n\n3️⃣ 把她的工作流装进去（60 个免费 Skill）\n\n🔹 全套技能包 pstack 免费开源 →\nhttps://github.com/cursor/plugins/tree/main/pstack\n\n🔹 优先上手这三个：/setup-pstack（选模型定预算）、/poteto-mode（内置 22 套实操剧本）、/make-bot-ui（做个带按钮的页面随时唤醒 Bot）。\n\n🔹 改没人记得的老代码前，先让 how 讲明白再动手 → https://github.com/poteto/how\n\n4️⃣ 无证不合：把大头 Token 砸在验证上\n\n🔹 看板流转走五步：待规划 → 开发中 → 验证中 → 等你拍板 → 已合并。多数人直接跳过“验证中”，土豆姐大部分 Token 全花在这儿。\n🔹 先把用户能在应用里做的所有操作列出来 → https://github.com/poteto/verification-skill-example\n🔹 派一个 Agent 用 Playwright 全程点一遍并录屏 → https://github.com/microsoft/playwright\n🔹 再派另一个用 Bombadil 专门找茬搞破坏 → https://github.com/antithesishq/bombadil\n🔹 最后你不用一行行盯代码，看段短视频就能拍板。\n\n5️⃣ 同一个坑绝不踩第二次\n\n🔹 之前在 Cursor，一个定时器修法 5 周就被 Agent 复制进 183 个定时器——代码库里留着啥，Agent 就照抄啥。\n\n🔹 她的做法很干脆：修完 bug → 删掉所有旧错误示例 → 写死成规则不让复发。团队 Lint 规则从 7 条干到 167 条，代码注释从 65,824 条砍到 1,227 条。\n\n🔹 写不进静态规则的教训，全存进 brainmaxxing → https://github.com/poteto/brainmaxxing\n\n6️⃣ 开夜班：去睡觉也能自动合代码\n\n🔹 她 README 里的原版指令：\n\"/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\"\n🔹 发之前必须锁死三条线：登录和支付必须等你点头、一个 bug 只提一个 PR、没录屏绝不合并。\n🔹 千万别跳过第 4、5 步直接开夜班，不然一觉醒来满屏都是垃圾代码。\n\n7️⃣ 跑出来的实战战绩（Grok Bot 团队，6 月到 10 月）\n\n🔹 团队月合并 PR：809 → 10,926\n🔹 参与发代码人数：15 → 227\n🔹 土豆姐个人月合 PR：685 → 3,127，回滚率仅约 1/200\n\n直接把上面这套配置丢给你正在用的 Agent，让它照着帮你搭一套自己的软件工厂。\n\n先把验证和规则卡死，再放心让它通宵干活。 https://x.com/0xCodez/status/2137619388945604997/video/1",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/8Em6r5NqaE",
+          "expandedUrl": "https://github.com/poteto/noodle",
+          "displayUrl": "github.com/poteto/noodle"
+        },
+        {
+          "shortUrl": "https://t.co/aASYVz0bCn",
+          "expandedUrl": "https://github.com/cursor/plugins/tree/main/pstack",
+          "displayUrl": "github.com/cursor/plugins…"
+        },
+        {
+          "shortUrl": "https://t.co/lEXYD9P8DA",
+          "expandedUrl": "https://github.com/poteto/how",
+          "displayUrl": "github.com/poteto/how"
+        },
+        {
+          "shortUrl": "https://t.co/LlKWYVD1Vo",
+          "expandedUrl": "https://github.com/poteto/verification-skill-example",
+          "displayUrl": "github.com/poteto/verific…"
+        },
+        {
+          "shortUrl": "https://t.co/xa7t7zkuco",
+          "expandedUrl": "https://github.com/microsoft/playwright",
+          "displayUrl": "github.com/microsoft/play…"
+        },
+        {
+          "shortUrl": "https://t.co/0xYJevLXDA",
+          "expandedUrl": "https://github.com/antithesishq/bombadil",
+          "displayUrl": "github.com/antithesishq/b…"
+        },
+        {
+          "shortUrl": "https://t.co/HZ4wi0ODz2",
+          "expandedUrl": "https://github.com/poteto/brainmaxxing",
+          "displayUrl": "github.com/poteto/brainma…"
+        },
+        {
+          "shortUrl": "https://t.co/oUqTyTG7Nu",
+          "expandedUrl": "https://x.com/0xCodez/status/2137619388945604997/video/1",
+          "displayUrl": "x.com/0xCodez/status…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137619256682348544/vid/avc1/1920x1200/_CiLmQF93AddZRnB.mp4?tag=29",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "metrics": {
+        "likes": 1142,
+        "retweets": 117,
+        "replies": 18,
+        "quotes": 3,
+        "bookmarks": 1928,
+        "views": 76024
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137842981214519372",
+      "role": "self_thread",
+      "author": "@szw666888",
+      "authorHandle": "szw666888",
+      "authorName": "shane wei",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T09:27:40.000Z",
+      "url": "https://x.com/szw666888/status/2137842981214519372",
+      "text": "@poteto 架构图拿走 ，兄弟们",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hask1MTboAAfyvX.jpg",
+          "width": 1344,
+          "height": 756
+        }
+      ],
+      "metrics": {
+        "likes": 7,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 9,
+        "views": 2895
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137941213366096347",
+      "role": "reply",
+      "author": "@xiaofengdong",
+      "authorHandle": "xiaofengdong",
+      "authorName": "Vanilla",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T15:58:00.000Z",
+      "url": "https://x.com/xiaofengdong/status/2137941213366096347",
+      "text": "@szw666888 @poteto noodle 九个月没更新了，很多都不是最佳实践了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 6,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 804
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137935900407398878",
+      "role": "reply",
+      "author": "@ZenCartii",
+      "authorHandle": "ZenCartii",
+      "authorName": "ZenCartii",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T15:36:54.000Z",
+      "url": "https://x.com/ZenCartii/status/2137935900407398878",
+      "text": "@szw666888 @poteto @bot verify the repo and pull it into the stack",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 548
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137972799767744718",
+      "role": "reply",
+      "author": "@ThanksuTrump",
+      "authorHandle": "ThanksuTrump",
+      "authorName": "猫投鹰 (鹰哥)",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T18:03:31.000Z",
+      "url": "https://x.com/ThanksuTrump/status/2137972799767744718",
+      "text": "@szw666888 @poteto 一天一百个PR，录屏根本看不过来，第4步实际上的门槛是验证Agent能自己判定失败，人只抽查被它拦下的那些。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 306
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137842818987225508",
+      "role": "reply",
+      "author": "@Jicv0208",
+      "authorHandle": "Jicv0208",
+      "authorName": "真宏🌦️",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T09:27:01.000Z",
+      "url": "https://x.com/Jicv0208/status/2137842818987225508",
+      "text": "@szw666888 @poteto 一万个PR真离谱",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1083
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137924995255009600",
+      "role": "reply",
+      "author": "@Ethan__Fang",
+      "authorHandle": "Ethan__Fang",
+      "authorName": "EthanFang",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:53:34.000Z",
+      "url": "https://x.com/Ethan__Fang/status/2137924995255009600",
+      "text": "@szw666888 @poteto 小仓库也行吗",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 865
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2137947750021153250",
+      "role": "reply",
+      "author": "@jker2010",
+      "authorHandle": "jker2010",
+      "authorName": "周游天下",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T16:23:59.000Z",
+      "url": "https://x.com/jker2010/status/2137947750021153250",
+      "text": "@szw666888 @poteto 比回滚率更想看有多少PR是给前一天合进去的代码修Bug的。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 570
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2138003701822640426",
+      "role": "reply",
+      "author": "@jeongingi16",
+      "authorHandle": "jeongingi16",
+      "authorName": "정인기",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T20:06:19.000Z",
+      "url": "https://x.com/jeongingi16/status/2138003701822640426",
+      "text": "@szw666888 @poteto @bot review this",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2137915838212796546",
+      "role": "reply",
+      "author": "@Asielokkk",
+      "authorHandle": "Asielokkk",
+      "authorName": "Asiel",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:17:11.000Z",
+      "url": "https://x.com/Asielokkk/status/2137915838212796546",
+      "text": "@szw666888 @poteto 7步就能让Agent通宵干活，不试试？",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 603
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2138018560027050228",
+      "role": "reply",
+      "author": "@ferrdun",
+      "authorHandle": "ferrdun",
+      "authorName": "ferdun",
+      "authorVerified": false,
+      "createdAt": "2026-12-29T21:05:21.000Z",
+      "url": "https://x.com/ferrdun/status/2138018560027050228",
+      "text": "@szw666888 @poteto @grok what is this",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 24
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2137977100716192204",
+      "role": "reply",
+      "author": "@cheuk_baby",
+      "authorHandle": "cheuk_baby",
+      "authorName": "Jason傑森 🇭🇰 | 🛠️",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T18:20:37.000Z",
+      "url": "https://x.com/cheuk_baby/status/2137977100716192204",
+      "text": "@szw666888 @poteto 太猛了吧",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 197
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2138000222861357385",
+      "role": "reply",
+      "author": "@ajoey91_",
+      "authorHandle": "ajoey91_",
+      "authorName": "Joey.ai",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T19:52:29.000Z",
+      "url": "https://x.com/ajoey91_/status/2138000222861357385",
+      "text": "@szw666888 @poteto 一个人一个月3127个PR…这哪是写代码，纯流水线了 🫡",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 97
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    },
+    {
+      "index": 13,
+      "id": "2137994408675152086",
+      "role": "reply",
+      "author": "@kuailewenhao",
+      "authorHandle": "kuailewenhao",
+      "authorName": "方严 Sloth 🇨🇳「流量卡」",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T19:29:23.000Z",
+      "url": "https://x.com/kuailewenhao/status/2137994408675152086",
+      "text": "@szw666888 @poteto 7 步配置加开源仓库可直接抄",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 79
+      },
+      "inReplyToId": "2137842085164363829",
+      "indentation": 0
+    }
+  ]
+}

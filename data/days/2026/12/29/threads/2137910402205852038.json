@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T22:00:36.755Z",
+  "item": {
+    "id": "2137910402205852038",
+    "rank": 2,
+    "score": 82,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "How Quant Funds Actually Use AI Agents vs. Retail Bot Hype",
+    "summary": "Institutional desks use agents to parse filings and write deterministic code verified by hard risk engines, keeping LLMs away from live order execution.",
+    "reason": "evaluation critique",
+    "authorHandle": "StoicTA",
+    "authorName": "Stoic Trader",
+    "authorVerified": true,
+    "authorFollowersCount": 51482,
+    "createdAt": "2026-12-29T13:55:34.000Z",
+    "xUrl": "https://x.com/StoicTA/status/2137910402205852038",
+    "pic": "https://pbs.twimg.com/media/HatiJeYWcAAxQef.jpg",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 32,
+      "retweets": 1,
+      "replies": 14,
+      "quotes": 1,
+      "bookmarks": 35,
+      "views": 3882
+    },
+    "numPosts": 7,
+    "repliesCount": 5,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2026/12/29/threads/2137910402205852038.json",
+    "firstSeenRun": "17:00",
+    "lastUpdatedRun": "17:00"
+  },
+  "focalPost": {
+    "id": "2137910402205852038",
+    "url": "https://x.com/StoicTA/status/2137910402205852038",
+    "authorId": "1527766215636156416",
+    "authorHandle": "StoicTA",
+    "authorName": "Stoic Trader",
+    "authorFollowersCount": 51482,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T13:55:34.000Z",
+    "text": "Retail got agentic trading completely backwards.\n\nLook at how real quant funds use AI agents right now.\n\nCitadel, Bridgewater, and Man AHL use agents to tear through filings, compress research prep from four days to an afternoon, and write deterministic code that humans and hard risk engines verify before a dollar moves.\n\nZero chatbots sit near the live order button.\n\nRetail flipped the whole stack upside down. People keep paying $150/month for bloated cloud charts and journals while trying to hand live brokerage API keys to a chatbot so it can gamble 3x perps at 3 AM.\n\nWe already saw what happens when you put frontier models live on real crypto perps in Alpha Arena.\n\nOver 16 days with $10K each, four of the six blew off 42% to 59% of their accounts (Claude -42.0%, Gemini -45.6%, Grok -57.9%, GPT-5 -58.7%). Only Qwen (+22.3%) and DeepSeek (+4.9%) finished green. Even the founder admitted LLMs struggle with numerical time series.\n\nReal agentic trading puts the human in charge of the rules and the trigger. Coding agents build your local scanners and trade journals once, then shut off so plain math runs forever with zero hallucinations.\n\nRead-only agents handle pre-market prep and audit your trade log after the close to catch where you broke your own rules.\n\nHanding a chatbot the buy button feels like the future until volatility shifts and it donates your account while you sleep.",
+    "conversationId": "2137910402205852038",
+    "lang": "en",
+    "metrics": {
+      "likes": 32,
+      "retweets": 1,
+      "replies": 14,
+      "quotes": 1,
+      "bookmarks": 35,
+      "views": 3882
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HatiJeYWcAAxQef.jpg",
+        "width": 2400,
+        "height": 3200
+      }
+    ],
+    "fetchedAt": 1798582050759
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2137917456899301484",
+      "url": "https://x.com/StoicTA/status/2137917456899301484",
+      "authorId": "1527766215636156416",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorFollowersCount": 51482,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:23:36.000Z",
+      "text": "every viral \"AI trading agent\" thread on this app follows the exact same script\n\n> prompt claude to trade 2018 to 2024 price data it already memorized during training\n> slap a fake $1,000 to $84,000 equity curve in slide one\n> wire it to a 3x perp exchange paying 40% rev-share on every fill\n> farm 200,000 bookmarks from people begging for a hands-off money printer\n> quietly delete the live wallet three weeks later when chop eats the margin\n\nexchanges love trading bots for one simple reason. bots click ten times more often than humans and never get tired of paying fees.",
+      "conversationId": "2137910402205852038",
+      "inReplyToId": "2137910402205852038",
+      "inReplyToHandle": "StoicTA",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 543
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798582050759
+    }
+  ],
+  "replies": [
+    {
+      "id": "2137913063676502510",
+      "url": "https://x.com/ceo_ish/status/2137913063676502510",
+      "authorId": "3021693129",
+      "authorHandle": "ceo_ish",
+      "authorName": "Trader_Ish",
+      "authorFollowersCount": 181,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:06:09.000Z",
+      "text": "@StoicTA Really interesting stuff dude keep it coming!",
+      "conversationId": "2137910402205852038",
+      "inReplyToId": "2137910402205852038",
+      "inReplyToHandle": "StoicTA",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 74
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798582050759
+    },
+    {
+      "id": "2137913778775957795",
+      "url": "https://x.com/StoicTA/status/2137913778775957795",
+      "authorId": "1527766215636156416",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorFollowersCount": 51482,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:09:00.000Z",
+      "text": "@ceo_ish the only way is up 🚀",
+      "conversationId": "2137910402205852038",
+      "inReplyToId": "2137913063676502510",
+      "inReplyToHandle": "ceo_ish",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 134
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798582050759
+    },
+    {
+      "id": "2138022144969728143",
+      "url": "https://x.com/kurtknapp/status/2138022144969728143",
+      "authorId": "1667703142148984836",
+      "authorHandle": "kurtknapp",
+      "authorName": "Kurt Knapp",
+      "authorFollowersCount": 1045,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T21:19:36.000Z",
+      "text": "@StoicTA about 20M in candle data, 35 years of financials for each symbol and up 125 years of government/economic data hooked up to my local LLM (muse glimmer 1.5)",
+      "conversationId": "2137910402205852038",
+      "inReplyToId": "2137910402205852038",
+      "inReplyToHandle": "StoicTA",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 18
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HavHf6VWYAIIcZ-.png",
+          "width": 2864,
+          "height": 1734
+        }
+      ],
+      "fetchedAt": 1798582050759
+    },
+    {
+      "id": "2138013511959887918",
+      "url": "https://x.com/CestrianInc/status/2138013511959887918",
+      "authorId": "1141822758847963136",
+      "authorHandle": "CestrianInc",
+      "authorName": "Cestrian Capital Research, Inc",
+      "authorFollowersCount": 9890,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T20:45:18.000Z",
+      "text": "@StoicTA 100pc.\n\nWe use AI extensively below the surface to automate research, analysis, and generally work harder and smarter than any human junior bench could.\n\nBut the decisions are taken by senior professionals.",
+      "conversationId": "2137910402205852038",
+      "inReplyToId": "2137910402205852038",
+      "inReplyToHandle": "StoicTA",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 26
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798582050759
+    },
+    {
+      "id": "2138002457154277787",
+      "url": "https://x.com/CurtMelonopoly/status/2138002457154277787",
+      "authorId": "2115979332547956736",
+      "authorHandle": "CurtMelonopoly",
+      "authorName": "Melonopoly",
+      "authorFollowersCount": 561,
+      "authorVerified": false,
+      "createdAt": "2026-12-29T20:01:22.000Z",
+      "text": "@StoicTA 36 years trading, and I'd add one thing: the button isn't what empties the account. Size is. We run an engine that can fire, but not at an empty desk, not past its limit, and someone who isn't me can shut it off. What's your rule for size?",
+      "conversationId": "2137910402205852038",
+      "inReplyToId": "2137910402205852038",
+      "inReplyToHandle": "StoicTA",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 43
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798582050759
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137910402205852038",
+      "role": "op",
+      "author": "@StoicTA",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T13:55:34.000Z",
+      "url": "https://x.com/StoicTA/status/2137910402205852038",
+      "text": "Retail got agentic trading completely backwards.\n\nLook at how real quant funds use AI agents right now.\n\nCitadel, Bridgewater, and Man AHL use agents to tear through filings, compress research prep from four days to an afternoon, and write deterministic code that humans and hard risk engines verify before a dollar moves.\n\nZero chatbots sit near the live order button.\n\nRetail flipped the whole stack upside down. People keep paying $150/month for bloated cloud charts and journals while trying to hand live brokerage API keys to a chatbot so it can gamble 3x perps at 3 AM.\n\nWe already saw what happens when you put frontier models live on real crypto perps in Alpha Arena.\n\nOver 16 days with $10K each, four of the six blew off 42% to 59% of their accounts (Claude -42.0%, Gemini -45.6%, Grok -57.9%, GPT-5 -58.7%). Only Qwen (+22.3%) and DeepSeek (+4.9%) finished green. Even the founder admitted LLMs struggle with numerical time series.\n\nReal agentic trading puts the human in charge of the rules and the trigger. Coding agents build your local scanners and trade journals once, then shut off so plain math runs forever with zero hallucinations.\n\nRead-only agents handle pre-market prep and audit your trade log after the close to catch where you broke your own rules.\n\nHanding a chatbot the buy button feels like the future until volatility shifts and it donates your account while you sleep.",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HatiJeYWcAAxQef.jpg",
+          "width": 2400,
+          "height": 3200
+        }
+      ],
+      "metrics": {
+        "likes": 32,
+        "retweets": 1,
+        "replies": 14,
+        "quotes": 1,
+        "bookmarks": 35,
+        "views": 3882
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137917456899301484",
+      "role": "self_thread",
+      "author": "@StoicTA",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:23:36.000Z",
+      "url": "https://x.com/StoicTA/status/2137917456899301484",
+      "text": "every viral \"AI trading agent\" thread on this app follows the exact same script\n\n> prompt claude to trade 2018 to 2024 price data it already memorized during training\n> slap a fake $1,000 to $84,000 equity curve in slide one\n> wire it to a 3x perp exchange paying 40% rev-share on every fill\n> farm 200,000 bookmarks from people begging for a hands-off money printer\n> quietly delete the live wallet three weeks later when chop eats the margin\n\nexchanges love trading bots for one simple reason. bots click ten times more often than humans and never get tired of paying fees.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 543
+      },
+      "inReplyToId": "2137910402205852038",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137913063676502510",
+      "role": "reply",
+      "author": "@ceo_ish",
+      "authorHandle": "ceo_ish",
+      "authorName": "Trader_Ish",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:06:09.000Z",
+      "url": "https://x.com/ceo_ish/status/2137913063676502510",
+      "text": "@StoicTA Really interesting stuff dude keep it coming!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 74
+      },
+      "inReplyToId": "2137910402205852038",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137913778775957795",
+      "role": "reply",
+      "author": "@StoicTA",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:09:00.000Z",
+      "url": "https://x.com/StoicTA/status/2137913778775957795",
+      "text": "@ceo_ish the only way is up 🚀",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 134
+      },
+      "inReplyToId": "2137913063676502510",
+      "indentation": 1
+    },
+    {
+      "index": 4,
+      "id": "2138022144969728143",
+      "role": "reply",
+      "author": "@kurtknapp",
+      "authorHandle": "kurtknapp",
+      "authorName": "Kurt Knapp",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T21:19:36.000Z",
+      "url": "https://x.com/kurtknapp/status/2138022144969728143",
+      "text": "@StoicTA about 20M in candle data, 35 years of financials for each symbol and up 125 years of government/economic data hooked up to my local LLM (muse glimmer 1.5)",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HavHf6VWYAIIcZ-.png",
+          "width": 2864,
+          "height": 1734
+        }
+      ],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 18
+      },
+      "inReplyToId": "2137910402205852038",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2138002457154277787",
+      "role": "reply",
+      "author": "@CurtMelonopoly",
+      "authorHandle": "CurtMelonopoly",
+      "authorName": "Melonopoly",
+      "authorVerified": false,
+      "createdAt": "2026-12-29T20:01:22.000Z",
+      "url": "https://x.com/CurtMelonopoly/status/2138002457154277787",
+      "text": "@StoicTA 36 years trading, and I'd add one thing: the button isn't what empties the account. Size is. We run an engine that can fire, but not at an empty desk, not past its limit, and someone who isn't me can shut it off. What's your rule for size?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 43
+      },
+      "inReplyToId": "2137910402205852038",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2138013511959887918",
+      "role": "reply",
+      "author": "@CestrianInc",
+      "authorHandle": "CestrianInc",
+      "authorName": "Cestrian Capital Research, Inc",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T20:45:18.000Z",
+      "url": "https://x.com/CestrianInc/status/2138013511959887918",
+      "text": "@StoicTA 100pc.\n\nWe use AI extensively below the surface to automate research, analysis, and generally work harder and smarter than any human junior bench could.\n\nBut the decisions are taken by senior professionals.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 26
+      },
+      "inReplyToId": "2137910402205852038",
+      "indentation": 0
+    }
+  ]
+}
