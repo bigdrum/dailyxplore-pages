@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137207420493464017",
+    "rank": 4,
+    "score": 80,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Single-HTML Quant Terminal Wrapping 11 Open-Source Institutional Repos",
+    "summary": "Combines 11 open-source institutional engineering repos—including FINOS Legend, Point72's csp-gateway, and Man Group's notebooker—into a single 11-panel HTML terminal.",
+    "reason": "open-source tooling",
+    "authorHandle": "0xCristal",
+    "authorName": "cristal💎",
+    "authorVerified": true,
+    "authorFollowersCount": 12435,
+    "createdAt": "2026-12-27T15:22:11.000Z",
+    "xUrl": "https://x.com/0xCristal/status/2137207420493464017",
+    "refUrl": "http://github.com/finos/legend",
+    "hasArticle": false,
+    "hasQuotedPost": true,
+    "metrics": {
+      "likes": 36,
+      "retweets": 3,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 41,
+      "views": 2706
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/27/threads/2137207420493464017.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137207420493464017",
+    "url": "https://x.com/0xCristal/status/2137207420493464017",
+    "authorId": "1484973586163159040",
+    "authorHandle": "0xCristal",
+    "authorName": "cristal💎",
+    "authorFollowersCount": 12435,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T15:22:11.000Z",
+    "text": "Goldman Sachs, Jane Street and Hudson River Trading keep serious engineering on GitHub for anyone to grab, and most traders have never opened these 11 repos\n\nI turned them into one live terminal: 11 panels, one per repo, in a single HTML file\n\nSend this post to your AI agent and ask it to build your own quant desk from them\n\n1 → Legend (Goldman Sachs, now FINOS)\nthe data platform Goldman built to model and query its data, later handed to open source\nhttp://github.com/finos/legend\n\n2 → csp-gateway (Point72)\na framework for building high-performance streaming apps on top of csp\nhttp://github.com/Point72/csp-gateway\n\n3 → Notebooker (Man Group)\nturns Jupyter notebooks into scheduled reports\nhttp://github.com/man-group/notebooker\n\n4 → ABIDES (JPMorgan)\na market simulator where trading agents fight over one order book (archived, but the code is still there)\nhttp://github.com/jpmorganchase/abides-jpmc-public\n\n5 → Hobbes (Morgan Stanley)\na small language with a built-in JIT compiler you can embed in C++ programs\nhttp://github.com/morganstanley/hobbes\n\n6 → Versioned HDF5 (D. E. Shaw)\nversion history for your HDF5 datasets, so old research data stays reproducible\nhttp://github.com/deshaw/versioned-hdf5\n\n7 → BlazingMQ (Bloomberg)\na high-performance message queue system\nhttp://github.com/bloomberg/blazingmq\n\n8 → PyStack (Bloomberg)\nshows what a stuck Python process is doing right now\nhttp://github.com/bloomberg/pystack\n\n9 → Armada (started at G-Research)\nqueues huge numbers of batch jobs across many Kubernetes clusters\nhttp://github.com/armadaproject/armada\n\n10 → Incremental (Jane Street)\nrecomputes only what changed, like a spreadsheet, but for your OCaml code\nhttp://github.com/janestreet/incremental\n\n11 → Corral (Hudson River Trading)\na lightweight C++20 coroutine library for structured concurrency\nhttp://github.com/hudson-trading/corral\n\nThe panels show the idea behind each repo, on live Bitcoin trades and 25 years of US interest rates\n\nSave this post, because you won't find all 11 in one place again\n\nI had AI write a strategy and backtested it on 20 US stocks. It made money on 20 out of 20. Buying and holding would have beaten it on 17 of them\n\nThe 3-layer filter I built to catch that is in the article below, with the full code ↓",
+    "conversationId": "2137207420493464017",
+    "quotedPostId": "2137182502275994096",
+    "quotedPost": {
+      "id": "2137182502275994096",
+      "url": "https://x.com/0xCristal/status/2137182502275994096",
+      "authorId": "1484973586163159040",
+      "authorHandle": "0xCristal",
+      "authorName": "cristal💎",
+      "authorFollowersCount": 12435,
+      "authorVerified": true,
+      "createdAt": "2026-12-27T13:43:10.000Z",
+      "text": "https://x.com/i/article/2137179025294438400",
+      "article": {
+        "id": "2137179025294438400",
+        "title": "How I Built a 3-Layer Filter That Exposes AI Trading Bot Lies",
+        "text": "20 for 20.\nThat was the score when I took one AI-written strategy and backtested it on 20 large US stocks, using daily prices from 1990 to 2022. Apple, Coca-Cola, Exxon, Pfizer. Green on every single",
+        "previewText": "20 for 20.\nThat was the score when I took one AI-written strategy and backtested it on 20 large US stocks, using daily prices from 1990 to 2022. Apple, Coca-Cola, Exxon, Pfizer. Green on every single",
+        "coverImageUrl": "https://pbs.twimg.com/media/HajLNMpWsAArwL0.jpg",
+        "isFull": false
+      },
+      "conversationId": "2137182502275994096",
+      "lang": "zxx",
+      "metrics": {
+        "likes": 23,
+        "retweets": 0,
+        "replies": 4,
+        "quotes": 1,
+        "bookmarks": 18,
+        "views": 3351
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/ZsJafbsoce",
+          "expandedUrl": "https://x.com/i/article/2137179025294438400",
+          "displayUrl": "x.com/i/article/2137…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798425590993
+    },
+    "lang": "en",
+    "metrics": {
+      "likes": 36,
+      "retweets": 3,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 41,
+      "views": 2706
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/9Z60bnB6HN",
+        "expandedUrl": "http://github.com/finos/legend",
+        "displayUrl": "github.com/finos/legend"
+      },
+      {
+        "shortUrl": "https://t.co/PTmxxESvM4",
+        "expandedUrl": "http://github.com/Point72/csp-gateway",
+        "displayUrl": "github.com/Point72/csp-ga…"
+      },
+      {
+        "shortUrl": "https://t.co/jaGFd7o7GL",
+        "expandedUrl": "http://github.com/man-group/notebooker",
+        "displayUrl": "github.com/man-group/note…"
+      },
+      {
+        "shortUrl": "https://t.co/0qsLGVXz8Y",
+        "expandedUrl": "http://github.com/jpmorganchase/abides-jpmc-public",
+        "displayUrl": "github.com/jpmorganchase/…"
+      },
+      {
+        "shortUrl": "https://t.co/jLfxumdRK1",
+        "expandedUrl": "http://github.com/morganstanley/hobbes",
+        "displayUrl": "github.com/morganstanley/…"
+      },
+      {
+        "shortUrl": "https://t.co/gPxSIww6ZZ",
+        "expandedUrl": "http://github.com/deshaw/versioned-hdf5",
+        "displayUrl": "github.com/deshaw/version…"
+      },
+      {
+        "shortUrl": "https://t.co/B3gRElujgR",
+        "expandedUrl": "http://github.com/bloomberg/blazingmq",
+        "displayUrl": "github.com/bloomberg/blaz…"
+      },
+      {
+        "shortUrl": "https://t.co/oX8VhQVnwI",
+        "expandedUrl": "http://github.com/bloomberg/pystack",
+        "displayUrl": "github.com/bloomberg/pyst…"
+      },
+      {
+        "shortUrl": "https://t.co/zM8n9UiC8N",
+        "expandedUrl": "http://github.com/armadaproject/armada",
+        "displayUrl": "github.com/armadaproject/…"
+      },
+      {
+        "shortUrl": "https://t.co/46mlEkuRrg",
+        "expandedUrl": "http://github.com/janestreet/incremental",
+        "displayUrl": "github.com/janestreet/inc…"
+      },
+      {
+        "shortUrl": "https://t.co/dAvF88qrXQ",
+        "expandedUrl": "http://github.com/hudson-trading/corral",
+        "displayUrl": "github.com/hudson-trading…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137194134385430528/vid/avc1/1512x1890/sEZgIep1aZfSTIf5.mp4?tag=29",
+        "width": 1512,
+        "height": 1890
+      }
+    ],
+    "fetchedAt": 1798425590993
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137207420493464017",
+      "role": "op",
+      "author": "@0xCristal",
+      "authorHandle": "0xCristal",
+      "authorName": "cristal💎",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T15:22:11.000Z",
+      "url": "https://x.com/0xCristal/status/2137207420493464017",
+      "text": "Goldman Sachs, Jane Street and Hudson River Trading keep serious engineering on GitHub for anyone to grab, and most traders have never opened these 11 repos\n\nI turned them into one live terminal: 11 panels, one per repo, in a single HTML file\n\nSend this post to your AI agent and ask it to build your own quant desk from them\n\n1 → Legend (Goldman Sachs, now FINOS)\nthe data platform Goldman built to model and query its data, later handed to open source\nhttp://github.com/finos/legend\n\n2 → csp-gateway (Point72)\na framework for building high-performance streaming apps on top of csp\nhttp://github.com/Point72/csp-gateway\n\n3 → Notebooker (Man Group)\nturns Jupyter notebooks into scheduled reports\nhttp://github.com/man-group/notebooker\n\n4 → ABIDES (JPMorgan)\na market simulator where trading agents fight over one order book (archived, but the code is still there)\nhttp://github.com/jpmorganchase/abides-jpmc-public\n\n5 → Hobbes (Morgan Stanley)\na small language with a built-in JIT compiler you can embed in C++ programs\nhttp://github.com/morganstanley/hobbes\n\n6 → Versioned HDF5 (D. E. Shaw)\nversion history for your HDF5 datasets, so old research data stays reproducible\nhttp://github.com/deshaw/versioned-hdf5\n\n7 → BlazingMQ (Bloomberg)\na high-performance message queue system\nhttp://github.com/bloomberg/blazingmq\n\n8 → PyStack (Bloomberg)\nshows what a stuck Python process is doing right now\nhttp://github.com/bloomberg/pystack\n\n9 → Armada (started at G-Research)\nqueues huge numbers of batch jobs across many Kubernetes clusters\nhttp://github.com/armadaproject/armada\n\n10 → Incremental (Jane Street)\nrecomputes only what changed, like a spreadsheet, but for your OCaml code\nhttp://github.com/janestreet/incremental\n\n11 → Corral (Hudson River Trading)\na lightweight C++20 coroutine library for structured concurrency\nhttp://github.com/hudson-trading/corral\n\nThe panels show the idea behind each repo, on live Bitcoin trades and 25 years of US interest rates\n\nSave this post, because you won't find all 11 in one place again\n\nI had AI write a strategy and backtested it on 20 US stocks. It made money on 20 out of 20. Buying and holding would have beaten it on 17 of them\n\nThe 3-layer filter I built to catch that is in the article below, with the full code ↓",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/9Z60bnB6HN",
+          "expandedUrl": "http://github.com/finos/legend",
+          "displayUrl": "github.com/finos/legend"
+        },
+        {
+          "shortUrl": "https://t.co/PTmxxESvM4",
+          "expandedUrl": "http://github.com/Point72/csp-gateway",
+          "displayUrl": "github.com/Point72/csp-ga…"
+        },
+        {
+          "shortUrl": "https://t.co/jaGFd7o7GL",
+          "expandedUrl": "http://github.com/man-group/notebooker",
+          "displayUrl": "github.com/man-group/note…"
+        },
+        {
+          "shortUrl": "https://t.co/0qsLGVXz8Y",
+          "expandedUrl": "http://github.com/jpmorganchase/abides-jpmc-public",
+          "displayUrl": "github.com/jpmorganchase/…"
+        },
+        {
+          "shortUrl": "https://t.co/jLfxumdRK1",
+          "expandedUrl": "http://github.com/morganstanley/hobbes",
+          "displayUrl": "github.com/morganstanley/…"
+        },
+        {
+          "shortUrl": "https://t.co/gPxSIww6ZZ",
+          "expandedUrl": "http://github.com/deshaw/versioned-hdf5",
+          "displayUrl": "github.com/deshaw/version…"
+        },
+        {
+          "shortUrl": "https://t.co/B3gRElujgR",
+          "expandedUrl": "http://github.com/bloomberg/blazingmq",
+          "displayUrl": "github.com/bloomberg/blaz…"
+        },
+        {
+          "shortUrl": "https://t.co/oX8VhQVnwI",
+          "expandedUrl": "http://github.com/bloomberg/pystack",
+          "displayUrl": "github.com/bloomberg/pyst…"
+        },
+        {
+          "shortUrl": "https://t.co/zM8n9UiC8N",
+          "expandedUrl": "http://github.com/armadaproject/armada",
+          "displayUrl": "github.com/armadaproject/…"
+        },
+        {
+          "shortUrl": "https://t.co/46mlEkuRrg",
+          "expandedUrl": "http://github.com/janestreet/incremental",
+          "displayUrl": "github.com/janestreet/inc…"
+        },
+        {
+          "shortUrl": "https://t.co/dAvF88qrXQ",
+          "expandedUrl": "http://github.com/hudson-trading/corral",
+          "displayUrl": "github.com/hudson-trading…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137194134385430528/vid/avc1/1512x1890/sEZgIep1aZfSTIf5.mp4?tag=29",
+          "width": 1512,
+          "height": 1890
+        }
+      ],
+      "quotedPost": {
+        "id": "2137182502275994096",
+        "url": "https://x.com/0xCristal/status/2137182502275994096",
+        "authorHandle": "0xCristal",
+        "authorName": "cristal💎",
+        "createdAt": "2026-12-27T13:43:10.000Z",
+        "text": "https://x.com/i/article/2137179025294438400",
+        "media": []
+      },
+      "metrics": {
+        "likes": 36,
+        "retweets": 3,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 41,
+        "views": 2706
+      },
+      "indentation": 0
+    }
+  ]
+}

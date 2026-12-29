@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137217626917016006",
+    "rank": 5,
+    "score": 78,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Backtesting Rule Changes and Trade Visuals via Deepvue MCP and Claude",
+    "summary": "Connects Deepvue's MCP server to Claude alongside uploaded trade files to backtest rule tweaks, inspect performance tradeoffs, and generate custom review indicators.",
+    "reason": "production workflow",
+    "authorHandle": "ThePath2Profit",
+    "authorName": "Bobby Campos",
+    "authorVerified": true,
+    "authorFollowersCount": 3236,
+    "createdAt": "2026-12-27T16:02:44.000Z",
+    "xUrl": "https://x.com/ThePath2Profit/status/2137217626917016006",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 48,
+      "retweets": 2,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 31,
+      "views": 9635
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/27/threads/2137217626917016006.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137217626917016006",
+    "url": "https://x.com/ThePath2Profit/status/2137217626917016006",
+    "authorId": "1171603689708150786",
+    "authorHandle": "ThePath2Profit",
+    "authorName": "Bobby Campos",
+    "authorFollowersCount": 3236,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T16:02:44.000Z",
+    "text": "I don’t think people are fully grasping the power of the @Deepvue  MCP support!\n\nI connected mine to Claude, and having the ability for Claude to utilize all the data from Deepvue along with data and files I upload is insane!\n\nI was able to backtest some changes in my rules, how it affected performance and pros and cons. I was even able to make an indicator to visualize the changes so I can manually review each trade and how it would’ve looked in real trading.\n\n I have been playing around with some custom ratings to help grade things like volatility along various timeframes.\n\nThere’s just so much power in this that it’s hard to really wrap my head around all the uses. Overall it has already given me the ability to speed up things that would’ve taken way longer manually!",
+    "conversationId": "2137217626917016006",
+    "lang": "en",
+    "metrics": {
+      "likes": 48,
+      "retweets": 2,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 31,
+      "views": 9635
+    },
+    "urls": [],
+    "media": [],
+    "fetchedAt": 1798425590993
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137217626917016006",
+      "role": "op",
+      "author": "@ThePath2Profit",
+      "authorHandle": "ThePath2Profit",
+      "authorName": "Bobby Campos",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T16:02:44.000Z",
+      "url": "https://x.com/ThePath2Profit/status/2137217626917016006",
+      "text": "I don’t think people are fully grasping the power of the @Deepvue  MCP support!\n\nI connected mine to Claude, and having the ability for Claude to utilize all the data from Deepvue along with data and files I upload is insane!\n\nI was able to backtest some changes in my rules, how it affected performance and pros and cons. I was even able to make an indicator to visualize the changes so I can manually review each trade and how it would’ve looked in real trading.\n\n I have been playing around with some custom ratings to help grade things like volatility along various timeframes.\n\nThere’s just so much power in this that it’s hard to really wrap my head around all the uses. Overall it has already given me the ability to speed up things that would’ve taken way longer manually!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 48,
+        "retweets": 2,
+        "replies": 7,
+        "quotes": 1,
+        "bookmarks": 31,
+        "views": 9635
+      },
+      "indentation": 0
+    }
+  ]
+}

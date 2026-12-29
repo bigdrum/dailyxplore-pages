@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137314097234317819",
+    "rank": 8,
+    "score": 73,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "9 open-source repos for building an FPS with AI agents in Godot and Blender",
+    "summary": "Pairs godot-mcp and mcp-for-blender with specialized modules for FPS weapons, LimboAI enemy behavior, Terrain3D, Sky3D, VFX, and jsfxr audio.",
+    "reason": "curated agentic FPS stack",
+    "authorHandle": "HoodieFade_",
+    "authorName": "Hoodie",
+    "authorVerified": true,
+    "authorFollowersCount": 6031,
+    "createdAt": "2026-12-27T22:26:04.000Z",
+    "xUrl": "https://x.com/HoodieFade_/status/2137314097234317819",
+    "refUrl": "https://github.com/tugcantopaloglu/godot-mcp",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 183,
+      "retweets": 18,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 268,
+      "views": 11173
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/27/threads/2137314097234317819.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137314097234317819",
+    "url": "https://x.com/HoodieFade_/status/2137314097234317819",
+    "authorId": "2014424671379136512",
+    "authorHandle": "HoodieFade_",
+    "authorName": "Hoodie",
+    "authorFollowersCount": 6031,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T22:26:04.000Z",
+    "text": "9 repos that turn your AI agent into a full FPS studio\n\n1. http://github.com/tugcantopaloglu/godot-mcp (Game dev)\n2. http://github.com/ahujasid/mcp-for-blender (3D models)\n3. http://github.com/Jeh3no/Godot-simple-FPS-weapon-system (Weapons)\n4. http://github.com/limbonaut/limboai (Enemy brains)\n5. http://github.com/TokisanGames/Terrain3D (Map)\n6. http://github.com/TokisanGames/Sky3D (Sky)\n7. http://github.com/francosae/maneki-vfx (Explosions)\n8. http://github.com/chr15m/jsfxr (Sound effects)\n9. http://github.com/bitwes/Gut (Tester)\n\nall of it is free, so if you die on level one, that's on you",
+    "conversationId": "2137314097234317819",
+    "lang": "en",
+    "metrics": {
+      "likes": 183,
+      "retweets": 18,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 268,
+      "views": 11173
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/Qt0l5I2Jfs",
+        "expandedUrl": "https://github.com/tugcantopaloglu/godot-mcp",
+        "displayUrl": "github.com/tugcantopalogl…"
+      },
+      {
+        "shortUrl": "https://t.co/28uf4Mnz10",
+        "expandedUrl": "https://github.com/ahujasid/mcp-for-blender",
+        "displayUrl": "github.com/ahujasid/mcp-f…"
+      },
+      {
+        "shortUrl": "https://t.co/XOuPwihL96",
+        "expandedUrl": "https://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+        "displayUrl": "github.com/Jeh3no/Godot-s…"
+      },
+      {
+        "shortUrl": "https://t.co/iHaS6QstmQ",
+        "expandedUrl": "https://github.com/limbonaut/limboai",
+        "displayUrl": "github.com/limbonaut/limb…"
+      },
+      {
+        "shortUrl": "https://t.co/CsBBARYFUY",
+        "expandedUrl": "https://github.com/TokisanGames/Terrain3D",
+        "displayUrl": "github.com/TokisanGames/T…"
+      },
+      {
+        "shortUrl": "https://t.co/cPIb73XpcA",
+        "expandedUrl": "https://github.com/TokisanGames/Sky3D",
+        "displayUrl": "github.com/TokisanGames/S…"
+      },
+      {
+        "shortUrl": "https://t.co/gC34EPgYXQ",
+        "expandedUrl": "http://github.com/tugcantopaloglu/godot-mcp",
+        "displayUrl": "github.com/tugcantopalogl…"
+      },
+      {
+        "shortUrl": "https://t.co/sXsfLu1oMX",
+        "expandedUrl": "http://github.com/ahujasid/mcp-for-blender",
+        "displayUrl": "github.com/ahujasid/mcp-f…"
+      },
+      {
+        "shortUrl": "https://t.co/lafSBeuZdK",
+        "expandedUrl": "http://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+        "displayUrl": "github.com/Jeh3no/Godot-s…"
+      },
+      {
+        "shortUrl": "https://t.co/x0NcEW85bS",
+        "expandedUrl": "http://github.com/limbonaut/limboai",
+        "displayUrl": "github.com/limbonaut/limb…"
+      },
+      {
+        "shortUrl": "https://t.co/XNVyTOVho4",
+        "expandedUrl": "http://github.com/TokisanGames/Terrain3D",
+        "displayUrl": "github.com/TokisanGames/T…"
+      },
+      {
+        "shortUrl": "https://t.co/JfYRbOwThz",
+        "expandedUrl": "http://github.com/TokisanGames/Sky3D",
+        "displayUrl": "github.com/TokisanGames/S…"
+      },
+      {
+        "shortUrl": "https://t.co/QfreO5CwU1",
+        "expandedUrl": "http://github.com/francosae/maneki-vfx",
+        "displayUrl": "github.com/francosae/mane…"
+      },
+      {
+        "shortUrl": "https://t.co/Wlmm5nsf6W",
+        "expandedUrl": "http://github.com/chr15m/jsfxr",
+        "displayUrl": "github.com/chr15m/jsfxr"
+      },
+      {
+        "shortUrl": "https://t.co/78lcbzf4YE",
+        "expandedUrl": "http://github.com/bitwes/Gut",
+        "displayUrl": "github.com/bitwes/Gut"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137313534958608384/vid/avc1/1920x1080/lR1TyX-YU1N0D5ce.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798425451135
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137314097234317819",
+      "role": "op",
+      "author": "@HoodieFade_",
+      "authorHandle": "HoodieFade_",
+      "authorName": "Hoodie",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T22:26:04.000Z",
+      "url": "https://x.com/HoodieFade_/status/2137314097234317819",
+      "text": "9 repos that turn your AI agent into a full FPS studio\n\n1. http://github.com/tugcantopaloglu/godot-mcp (Game dev)\n2. http://github.com/ahujasid/mcp-for-blender (3D models)\n3. http://github.com/Jeh3no/Godot-simple-FPS-weapon-system (Weapons)\n4. http://github.com/limbonaut/limboai (Enemy brains)\n5. http://github.com/TokisanGames/Terrain3D (Map)\n6. http://github.com/TokisanGames/Sky3D (Sky)\n7. http://github.com/francosae/maneki-vfx (Explosions)\n8. http://github.com/chr15m/jsfxr (Sound effects)\n9. http://github.com/bitwes/Gut (Tester)\n\nall of it is free, so if you die on level one, that's on you",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Qt0l5I2Jfs",
+          "expandedUrl": "https://github.com/tugcantopaloglu/godot-mcp",
+          "displayUrl": "github.com/tugcantopalogl…"
+        },
+        {
+          "shortUrl": "https://t.co/28uf4Mnz10",
+          "expandedUrl": "https://github.com/ahujasid/mcp-for-blender",
+          "displayUrl": "github.com/ahujasid/mcp-f…"
+        },
+        {
+          "shortUrl": "https://t.co/XOuPwihL96",
+          "expandedUrl": "https://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+          "displayUrl": "github.com/Jeh3no/Godot-s…"
+        },
+        {
+          "shortUrl": "https://t.co/iHaS6QstmQ",
+          "expandedUrl": "https://github.com/limbonaut/limboai",
+          "displayUrl": "github.com/limbonaut/limb…"
+        },
+        {
+          "shortUrl": "https://t.co/CsBBARYFUY",
+          "expandedUrl": "https://github.com/TokisanGames/Terrain3D",
+          "displayUrl": "github.com/TokisanGames/T…"
+        },
+        {
+          "shortUrl": "https://t.co/cPIb73XpcA",
+          "expandedUrl": "https://github.com/TokisanGames/Sky3D",
+          "displayUrl": "github.com/TokisanGames/S…"
+        },
+        {
+          "shortUrl": "https://t.co/gC34EPgYXQ",
+          "expandedUrl": "http://github.com/tugcantopaloglu/godot-mcp",
+          "displayUrl": "github.com/tugcantopalogl…"
+        },
+        {
+          "shortUrl": "https://t.co/sXsfLu1oMX",
+          "expandedUrl": "http://github.com/ahujasid/mcp-for-blender",
+          "displayUrl": "github.com/ahujasid/mcp-f…"
+        },
+        {
+          "shortUrl": "https://t.co/lafSBeuZdK",
+          "expandedUrl": "http://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+          "displayUrl": "github.com/Jeh3no/Godot-s…"
+        },
+        {
+          "shortUrl": "https://t.co/x0NcEW85bS",
+          "expandedUrl": "http://github.com/limbonaut/limboai",
+          "displayUrl": "github.com/limbonaut/limb…"
+        },
+        {
+          "shortUrl": "https://t.co/XNVyTOVho4",
+          "expandedUrl": "http://github.com/TokisanGames/Terrain3D",
+          "displayUrl": "github.com/TokisanGames/T…"
+        },
+        {
+          "shortUrl": "https://t.co/JfYRbOwThz",
+          "expandedUrl": "http://github.com/TokisanGames/Sky3D",
+          "displayUrl": "github.com/TokisanGames/S…"
+        },
+        {
+          "shortUrl": "https://t.co/QfreO5CwU1",
+          "expandedUrl": "http://github.com/francosae/maneki-vfx",
+          "displayUrl": "github.com/francosae/mane…"
+        },
+        {
+          "shortUrl": "https://t.co/Wlmm5nsf6W",
+          "expandedUrl": "http://github.com/chr15m/jsfxr",
+          "displayUrl": "github.com/chr15m/jsfxr"
+        },
+        {
+          "shortUrl": "https://t.co/78lcbzf4YE",
+          "expandedUrl": "http://github.com/bitwes/Gut",
+          "displayUrl": "github.com/bitwes/Gut"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137313534958608384/vid/avc1/1920x1080/lR1TyX-YU1N0D5ce.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 183,
+        "retweets": 18,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 268,
+        "views": 11173
+      },
+      "indentation": 0
+    }
+  ]
+}

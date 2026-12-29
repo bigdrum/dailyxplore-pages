@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T02:35:41.322Z",
+  "item": {
+    "id": "2137253821923393683",
+    "rank": 9,
+    "score": 71,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Local Equity Research Stack Using Claude and 10 Open-Source GitHub Repos",
+    "summary": "Wires Claude to free data repos including finvizfinance, sec-13f-filings, and insider-sec-forms for local stock screening, 13F tracking, and backtesting.",
+    "reason": "open-source stack",
+    "authorHandle": "fluixoo",
+    "authorName": "Fluixo",
+    "authorVerified": true,
+    "authorFollowersCount": 5173,
+    "createdAt": "2026-12-27T18:26:34.000Z",
+    "xUrl": "https://x.com/fluixoo/status/2137253821923393683",
+    "refUrl": "https://github.com/lit26/finvizfinance",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 22,
+      "retweets": 2,
+      "replies": 7,
+      "quotes": 0,
+      "bookmarks": 16,
+      "views": 947
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/27/threads/2137253821923393683.json",
+    "firstSeenRun": "21:35",
+    "lastUpdatedRun": "21:35"
+  },
+  "focalPost": {
+    "id": "2137253821923393683",
+    "url": "https://x.com/fluixoo/status/2137253821923393683",
+    "authorId": "190174881",
+    "authorHandle": "fluixoo",
+    "authorName": "Fluixo",
+    "authorFollowersCount": 5173,
+    "authorVerified": true,
+    "createdAt": "2026-12-27T18:26:34.000Z",
+    "text": "Wall Street pays $32,000/yr for a Bloomberg Terminal.\n\nI replaced almost all of it for $0 with Claude and 10 free GitHub repos.\n\nStock screening, hedge fund 13F moves, CEO insider buys, macro data, and backtesting in one local setup.\n\nPaste this whole post into Claude and tell it to wire your terminal before you pay another dollar for market data:\n\n1. Finvizfinance\nScreen stocks, sector movers, news, and analyst upgrades in seconds\nhttps://github.com/lit26/finvizfinance\n\n2. SEC 13F Filings\nTrack what the biggest hedge funds quietly bought and dumped every quarter\nhttps://github.com/toddwschneider/sec-13f-filings\n\n3. Insider SEC Forms\nPull live Form 4 filings to see when CEOs and directors buy their own stock\nhttps://github.com/fnneves/insider-sec-forms\n\n4. SEC EDGAR\nDownload raw 10-K and 10-Q filings straight from the SEC for Claude to read\nhttps://github.com/sec-edgar/sec-edgar\n\n5. Yahooquery\nLive prices, balance sheets, earnings history, and full options chains\nhttps://github.com/dpguthrie/yahooquery\n\n6. FinanceToolkit\n150+ institutional valuation ratios and financial models out of the box\nhttps://github.com/JerBouma/FinanceToolkit\n\n7. FRED API\nDirect Federal Reserve macro data: interest rates, inflation, and GDP\nhttps://github.com/mortada/fredapi\n\n8. FinBERT\nOpen-source AI model trained to score bullish and bearish financial news sentiment\nhttps://github.com/ProsusAI/finBERT\n\n9. Perspective\nReal-time interactive market data engine originally built inside JPMorgan\nhttps://github.com/finos/perspective\n\n10. bt\nBacktest any portfolio or strategy idea before putting real money on the line\nhttps://github.com/pmorissette/bt\n\nStarter prompt to paste into Claude:\n\n\"Use yahooquery, FinanceToolkit, and FinBERT to pull a full breakdown on [TICKER]: 5-year revenue growth, valuation vs peers, recent insider Form 4 buys, and news sentiment. Output a 1-page Wall Street memo with bull case, bear case, and key risk.\"\n\nBookmark this now. Most people pay thousands a year for market tools that are sitting completely free on GitHub.",
+    "conversationId": "2137253821923393683",
+    "lang": "en",
+    "metrics": {
+      "likes": 22,
+      "retweets": 2,
+      "replies": 7,
+      "quotes": 0,
+      "bookmarks": 16,
+      "views": 947
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/BoBVjjDOSJ",
+        "expandedUrl": "https://github.com/lit26/finvizfinance",
+        "displayUrl": "github.com/lit26/finvizfi…"
+      },
+      {
+        "shortUrl": "https://t.co/DtrVBqpcxy",
+        "expandedUrl": "https://github.com/toddwschneider/sec-13f-filings",
+        "displayUrl": "github.com/toddwschneider…"
+      },
+      {
+        "shortUrl": "https://t.co/ZEJU2g1Q3v",
+        "expandedUrl": "https://github.com/fnneves/insider-sec-forms",
+        "displayUrl": "github.com/fnneves/inside…"
+      },
+      {
+        "shortUrl": "https://t.co/koRBTrcwdf",
+        "expandedUrl": "https://github.com/sec-edgar/sec-edgar",
+        "displayUrl": "github.com/sec-edgar/sec-…"
+      },
+      {
+        "shortUrl": "https://t.co/kBtwnQ7Yai",
+        "expandedUrl": "https://github.com/dpguthrie/yahooquery",
+        "displayUrl": "github.com/dpguthrie/yaho…"
+      },
+      {
+        "shortUrl": "https://t.co/rktEHf8r5F",
+        "expandedUrl": "https://github.com/JerBouma/FinanceToolkit",
+        "displayUrl": "github.com/JerBouma/Finan…"
+      },
+      {
+        "shortUrl": "https://t.co/wwwbm1N5cW",
+        "expandedUrl": "https://github.com/mortada/fredapi",
+        "displayUrl": "github.com/mortada/fredapi"
+      },
+      {
+        "shortUrl": "https://t.co/9znjARsRkQ",
+        "expandedUrl": "https://github.com/ProsusAI/finBERT",
+        "displayUrl": "github.com/ProsusAI/finBE…"
+      },
+      {
+        "shortUrl": "https://t.co/JvPdJ4cpua",
+        "expandedUrl": "https://github.com/finos/perspective",
+        "displayUrl": "github.com/finos/perspect…"
+      },
+      {
+        "shortUrl": "https://t.co/blbQzGB35h",
+        "expandedUrl": "https://github.com/pmorissette/bt",
+        "displayUrl": "github.com/pmorissette/bt"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137238570570022914/vid/avc1/1080x1350/0_B-xhZ6b9M4lFjw.mp4?tag=29",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "fetchedAt": 1798425590993
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137253821923393683",
+      "role": "op",
+      "author": "@fluixoo",
+      "authorHandle": "fluixoo",
+      "authorName": "Fluixo",
+      "authorVerified": true,
+      "createdAt": "2026-12-27T18:26:34.000Z",
+      "url": "https://x.com/fluixoo/status/2137253821923393683",
+      "text": "Wall Street pays $32,000/yr for a Bloomberg Terminal.\n\nI replaced almost all of it for $0 with Claude and 10 free GitHub repos.\n\nStock screening, hedge fund 13F moves, CEO insider buys, macro data, and backtesting in one local setup.\n\nPaste this whole post into Claude and tell it to wire your terminal before you pay another dollar for market data:\n\n1. Finvizfinance\nScreen stocks, sector movers, news, and analyst upgrades in seconds\nhttps://github.com/lit26/finvizfinance\n\n2. SEC 13F Filings\nTrack what the biggest hedge funds quietly bought and dumped every quarter\nhttps://github.com/toddwschneider/sec-13f-filings\n\n3. Insider SEC Forms\nPull live Form 4 filings to see when CEOs and directors buy their own stock\nhttps://github.com/fnneves/insider-sec-forms\n\n4. SEC EDGAR\nDownload raw 10-K and 10-Q filings straight from the SEC for Claude to read\nhttps://github.com/sec-edgar/sec-edgar\n\n5. Yahooquery\nLive prices, balance sheets, earnings history, and full options chains\nhttps://github.com/dpguthrie/yahooquery\n\n6. FinanceToolkit\n150+ institutional valuation ratios and financial models out of the box\nhttps://github.com/JerBouma/FinanceToolkit\n\n7. FRED API\nDirect Federal Reserve macro data: interest rates, inflation, and GDP\nhttps://github.com/mortada/fredapi\n\n8. FinBERT\nOpen-source AI model trained to score bullish and bearish financial news sentiment\nhttps://github.com/ProsusAI/finBERT\n\n9. Perspective\nReal-time interactive market data engine originally built inside JPMorgan\nhttps://github.com/finos/perspective\n\n10. bt\nBacktest any portfolio or strategy idea before putting real money on the line\nhttps://github.com/pmorissette/bt\n\nStarter prompt to paste into Claude:\n\n\"Use yahooquery, FinanceToolkit, and FinBERT to pull a full breakdown on [TICKER]: 5-year revenue growth, valuation vs peers, recent insider Form 4 buys, and news sentiment. Output a 1-page Wall Street memo with bull case, bear case, and key risk.\"\n\nBookmark this now. Most people pay thousands a year for market tools that are sitting completely free on GitHub.",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/BoBVjjDOSJ",
+          "expandedUrl": "https://github.com/lit26/finvizfinance",
+          "displayUrl": "github.com/lit26/finvizfi…"
+        },
+        {
+          "shortUrl": "https://t.co/DtrVBqpcxy",
+          "expandedUrl": "https://github.com/toddwschneider/sec-13f-filings",
+          "displayUrl": "github.com/toddwschneider…"
+        },
+        {
+          "shortUrl": "https://t.co/ZEJU2g1Q3v",
+          "expandedUrl": "https://github.com/fnneves/insider-sec-forms",
+          "displayUrl": "github.com/fnneves/inside…"
+        },
+        {
+          "shortUrl": "https://t.co/koRBTrcwdf",
+          "expandedUrl": "https://github.com/sec-edgar/sec-edgar",
+          "displayUrl": "github.com/sec-edgar/sec-…"
+        },
+        {
+          "shortUrl": "https://t.co/kBtwnQ7Yai",
+          "expandedUrl": "https://github.com/dpguthrie/yahooquery",
+          "displayUrl": "github.com/dpguthrie/yaho…"
+        },
+        {
+          "shortUrl": "https://t.co/rktEHf8r5F",
+          "expandedUrl": "https://github.com/JerBouma/FinanceToolkit",
+          "displayUrl": "github.com/JerBouma/Finan…"
+        },
+        {
+          "shortUrl": "https://t.co/wwwbm1N5cW",
+          "expandedUrl": "https://github.com/mortada/fredapi",
+          "displayUrl": "github.com/mortada/fredapi"
+        },
+        {
+          "shortUrl": "https://t.co/9znjARsRkQ",
+          "expandedUrl": "https://github.com/ProsusAI/finBERT",
+          "displayUrl": "github.com/ProsusAI/finBE…"
+        },
+        {
+          "shortUrl": "https://t.co/JvPdJ4cpua",
+          "expandedUrl": "https://github.com/finos/perspective",
+          "displayUrl": "github.com/finos/perspect…"
+        },
+        {
+          "shortUrl": "https://t.co/blbQzGB35h",
+          "expandedUrl": "https://github.com/pmorissette/bt",
+          "displayUrl": "github.com/pmorissette/bt"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137238570570022914/vid/avc1/1080x1350/0_B-xhZ6b9M4lFjw.mp4?tag=29",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "metrics": {
+        "likes": 22,
+        "retweets": 2,
+        "replies": 7,
+        "quotes": 0,
+        "bookmarks": 16,
+        "views": 947
+      },
+      "indentation": 0
+    }
+  ]
+}
