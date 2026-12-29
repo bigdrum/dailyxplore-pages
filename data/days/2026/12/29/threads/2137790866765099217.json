@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "item": {
+    "id": "2137790866765099217",
+    "rank": 3,
+    "score": 86,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "ForestRules: MIT-licensed agent skill for procedural 3D forests",
+    "summary": "Open-source toolkit and Codex skill ($refine-forest) that inspects weak grid areas, generates photographic references, tweaks one procedural rule, and compares camera views.",
+    "reason": "open-source release",
+    "authorHandle": "SamGCoder",
+    "authorName": "SamG",
+    "authorVerified": true,
+    "authorFollowersCount": 3488,
+    "createdAt": "2026-12-29T06:00:35.000Z",
+    "xUrl": "https://x.com/SamGCoder/status/2137790866765099217",
+    "refUrl": "https://github.com/SamG-Coder/ForestRules",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 53,
+      "retweets": 3,
+      "replies": 5,
+      "quotes": 0,
+      "bookmarks": 53,
+      "views": 1826
+    },
+    "numPosts": 3,
+    "repliesCount": 2,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/29/threads/2137790866765099217.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137790866765099217",
+    "url": "https://x.com/SamGCoder/status/2137790866765099217",
+    "authorId": "2083702158952927232",
+    "authorHandle": "SamGCoder",
+    "authorName": "SamG",
+    "authorFollowersCount": 3488,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T06:00:35.000Z",
+    "text": "ForestRules is an MIT-licensed agent skill and analysis toolkit for procedural forests.\nhttps://github.com/SamG-Coder/ForestRules\n\nTo install the skill in your own project, clone ForestRules and run this from the clone with Node.js 22.12 or newer. Replace the path with your project directory.\n\nnpm run skill -- ../your-project\n\nOpen your project in a new Codex session and ask $refine-forest to find a weak area on the grid, generate a fresh photographic reference, change one rule and compare the same camera and its neighbours.\n\nDemoForest1 is the separate Three.js, TreeGen and WebGPU scene in this 8-minute walkthrough. Its heatmap measures texture repetition separately from repeated tree models. Strong texture matches fell from 39,303 to 50 across 40,000 cells.\n\nWalk through the demo\nhttps://samg-coder.github.io/DemoForest1/\n\nTo reproduce the survey, clone https://github.com/SamG-Coder/DemoForest1 and run these commands in that folder.\n\nnpm ci\nnpm run skill\nnpm run scout -- --metric=texture",
+    "conversationId": "2137790866765099217",
+    "lang": "en",
+    "metrics": {
+      "likes": 53,
+      "retweets": 3,
+      "replies": 5,
+      "quotes": 0,
+      "bookmarks": 53,
+      "views": 1826
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/pU2ofRmupv",
+        "expandedUrl": "https://github.com/SamG-Coder/ForestRules",
+        "displayUrl": "github.com/SamG-Coder/For…"
+      },
+      {
+        "shortUrl": "https://t.co/RvHEcjBxIw",
+        "expandedUrl": "https://github.com/SamG-Coder/ForestRules",
+        "displayUrl": "github.com/SamG-Coder/For…"
+      },
+      {
+        "shortUrl": "https://t.co/8xQK5DjZtj",
+        "expandedUrl": "https://samg-coder.github.io/DemoForest1/",
+        "displayUrl": "samg-coder.github.io/DemoForest1/"
+      },
+      {
+        "shortUrl": "https://t.co/yA4DW9hdaT",
+        "expandedUrl": "https://github.com/SamG-Coder/DemoForest1",
+        "displayUrl": "github.com/SamG-Coder/Dem…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137790372906672128/vid/avc1/1920x1080/adBm6urWemDUmVF1.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798545786629
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137796419264061554",
+      "url": "https://x.com/BenitodiLorenzo/status/2137796419264061554",
+      "authorId": "1571804942054170624",
+      "authorHandle": "BenitodiLorenzo",
+      "authorName": "Gaiascope",
+      "authorFollowersCount": 25,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T06:22:39.000Z",
+      "text": "@SamGCoder That is a great tool and a forest with lots of issues to show it 😄\nGreat tool!\n\nSometimes you can become blind to the most obvious fallacies, when walking there to often: then you not see the forest for the trees, so to say.",
+      "conversationId": "2137790866765099217",
+      "inReplyToId": "2137790866765099217",
+      "inReplyToHandle": "SamGCoder",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 52
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545786629
+    },
+    {
+      "id": "2137809067636826199",
+      "url": "https://x.com/tabibhasann/status/2137809067636826199",
+      "authorId": "972030273331200000",
+      "authorHandle": "tabibhasann",
+      "authorName": "Tabib hasan",
+      "authorFollowersCount": 325,
+      "authorVerified": false,
+      "createdAt": "2026-12-29T07:12:54.000Z",
+      "text": "@SamGCoder 39,303 down to 50 is wild. What happens if you keep the new rules and roll a forest seed the agent’s never seen? I’d love to see that third heatmap.",
+      "conversationId": "2137790866765099217",
+      "inReplyToId": "2137790866765099217",
+      "inReplyToHandle": "SamGCoder",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545786629
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137790866765099217",
+      "role": "op",
+      "author": "@SamGCoder",
+      "authorHandle": "SamGCoder",
+      "authorName": "SamG",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T06:00:35.000Z",
+      "url": "https://x.com/SamGCoder/status/2137790866765099217",
+      "text": "ForestRules is an MIT-licensed agent skill and analysis toolkit for procedural forests.\nhttps://github.com/SamG-Coder/ForestRules\n\nTo install the skill in your own project, clone ForestRules and run this from the clone with Node.js 22.12 or newer. Replace the path with your project directory.\n\nnpm run skill -- ../your-project\n\nOpen your project in a new Codex session and ask $refine-forest to find a weak area on the grid, generate a fresh photographic reference, change one rule and compare the same camera and its neighbours.\n\nDemoForest1 is the separate Three.js, TreeGen and WebGPU scene in this 8-minute walkthrough. Its heatmap measures texture repetition separately from repeated tree models. Strong texture matches fell from 39,303 to 50 across 40,000 cells.\n\nWalk through the demo\nhttps://samg-coder.github.io/DemoForest1/\n\nTo reproduce the survey, clone https://github.com/SamG-Coder/DemoForest1 and run these commands in that folder.\n\nnpm ci\nnpm run skill\nnpm run scout -- --metric=texture",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/pU2ofRmupv",
+          "expandedUrl": "https://github.com/SamG-Coder/ForestRules",
+          "displayUrl": "github.com/SamG-Coder/For…"
+        },
+        {
+          "shortUrl": "https://t.co/RvHEcjBxIw",
+          "expandedUrl": "https://github.com/SamG-Coder/ForestRules",
+          "displayUrl": "github.com/SamG-Coder/For…"
+        },
+        {
+          "shortUrl": "https://t.co/8xQK5DjZtj",
+          "expandedUrl": "https://samg-coder.github.io/DemoForest1/",
+          "displayUrl": "samg-coder.github.io/DemoForest1/"
+        },
+        {
+          "shortUrl": "https://t.co/yA4DW9hdaT",
+          "expandedUrl": "https://github.com/SamG-Coder/DemoForest1",
+          "displayUrl": "github.com/SamG-Coder/Dem…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137790372906672128/vid/avc1/1920x1080/adBm6urWemDUmVF1.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 53,
+        "retweets": 3,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 53,
+        "views": 1826
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137796419264061554",
+      "role": "reply",
+      "author": "@BenitodiLorenzo",
+      "authorHandle": "BenitodiLorenzo",
+      "authorName": "Gaiascope",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T06:22:39.000Z",
+      "url": "https://x.com/BenitodiLorenzo/status/2137796419264061554",
+      "text": "@SamGCoder That is a great tool and a forest with lots of issues to show it 😄\nGreat tool!\n\nSometimes you can become blind to the most obvious fallacies, when walking there to often: then you not see the forest for the trees, so to say.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 52
+      },
+      "inReplyToId": "2137790866765099217",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137809067636826199",
+      "role": "reply",
+      "author": "@tabibhasann",
+      "authorHandle": "tabibhasann",
+      "authorName": "Tabib hasan",
+      "authorVerified": false,
+      "createdAt": "2026-12-29T07:12:54.000Z",
+      "url": "https://x.com/tabibhasann/status/2137809067636826199",
+      "text": "@SamGCoder 39,303 down to 50 is wild. What happens if you keep the new rules and roll a forest seed the agent’s never seen? I’d love to see that third heatmap.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "inReplyToId": "2137790866765099217",
+      "indentation": 0
+    }
+  ]
+}

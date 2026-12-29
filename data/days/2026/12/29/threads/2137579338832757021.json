@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "item": {
+    "id": "2137579338832757021",
+    "rank": 4,
+    "score": 76,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Deconstructing Agent Harnesses, Loops, Memory, and Evals",
+    "summary": "Explains why agent harnesses, loop engineering, memory, and evals matter: they act as simple, composable building blocks that constrain and ground an LLM in your codebase.",
+    "reason": "architecture breakdown",
+    "authorHandle": "ShenSeanChen",
+    "authorName": "Shen Sean Chen",
+    "authorVerified": true,
+    "authorFollowersCount": 14042,
+    "createdAt": "2026-12-28T16:00:03.000Z",
+    "xUrl": "https://x.com/ShenSeanChen/status/2137579338832757021",
+    "refUrl": "http://waku.one",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 292,
+      "retweets": 31,
+      "replies": 16,
+      "quotes": 0,
+      "bookmarks": 259,
+      "views": 9042
+    },
+    "numPosts": 9,
+    "repliesCount": 7,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2026/12/29/threads/2137579338832757021.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137579338832757021",
+    "url": "https://x.com/ShenSeanChen/status/2137579338832757021",
+    "authorId": "4149787274",
+    "authorHandle": "ShenSeanChen",
+    "authorName": "Shen Sean Chen",
+    "authorFollowersCount": 14042,
+    "authorVerified": true,
+    "createdAt": "2026-12-28T16:00:03.000Z",
+    "text": "𝗔𝗴𝗲𝗻𝘁 𝗵𝗮𝗿𝗻𝗲𝘀𝘀, 𝗹𝗼𝗼𝗽 𝗲𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴, 𝗺𝗲𝗺𝗼𝗿𝘆 𝗮𝗻𝗱 𝗲𝘃𝗮𝗹𝘀 𝘄𝗲𝗻𝘁 𝘃𝗶𝗿𝗮𝗹 𝗻𝗼𝘁 𝗯𝗲𝗰𝗮𝘂𝘀𝗲 𝘁𝗵𝗲𝘆'𝗿𝗲 𝗰𝗼𝗺𝗽𝗹𝗶𝗰𝗮𝘁𝗲𝗱, 𝗯𝘂𝘁 𝗯𝗲𝗰𝗮𝘂𝘀𝗲 𝘁𝗵𝗲𝘆'𝗿𝗲 𝘀𝗶𝗺𝗽𝗹𝗲 𝗯𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗯𝗹𝗼𝗰𝗸𝘀.\n\nAn LLM is a powerful brain that knows everything about humanity and nothing about you or the software you're running.\n\nThe harness is the set of tools you put on that horse so it runs where you want.\n\nMemory gives it context: who you are, what happened before, how to act.\n\nThe loop lets it call tools again and again, with guardrails so it knows when to stop.\n\nEval and LLM Ops trace every run, score it, and feed the fixes back in so the system keeps improving itself.\n\nMaster these four and you can read almost any AI agent repo or paper and actually know what's going on.\n\nI'm building all four in the open as @waku_agent: http://waku.one\n\nFull 20-min video in the first reply 👇\n\nYou Can Build Anything. You Can Learn Anything. 💪",
+    "conversationId": "2137579338832757021",
+    "lang": "en",
+    "metrics": {
+      "likes": 292,
+      "retweets": 31,
+      "replies": 16,
+      "quotes": 0,
+      "bookmarks": 259,
+      "views": 9042
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/U2x120QOPa",
+        "expandedUrl": "http://waku.one",
+        "displayUrl": "waku.one"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2135144274094383104/vid/avc1/1670x1164/LDFLTI_XpKByEQis.mp4?tag=29",
+        "width": 1670,
+        "height": 1164
+      }
+    ],
+    "fetchedAt": 1798546011887
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2137606730133704761",
+      "url": "https://x.com/ShenSeanChen/status/2137606730133704761",
+      "authorId": "4149787274",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorFollowersCount": 14042,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T17:48:53.000Z",
+      "text": "🎓 Master AI agents with me, free to join: https://seanchen.io/x\n🎥 Full video on YouTube: https://youtu.be/GrNbuWWJYiI\n🌟 Github Repo (2.5k): https://github.com/ShenSeanChen/waku-agent\n💻 Portable agent team memory: https://waku.one/x\n\nYou Can Build Anything. You Can Learn Anything. 💪",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137579338832757021",
+      "inReplyToHandle": "ShenSeanChen",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 301
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/N5aNbhZFYb",
+          "expandedUrl": "https://seanchen.io/x",
+          "displayUrl": "seanchen.io/x"
+        },
+        {
+          "shortUrl": "https://t.co/eJTFmZewxo",
+          "expandedUrl": "https://youtu.be/GrNbuWWJYiI",
+          "displayUrl": "youtu.be/GrNbuWWJYiI"
+        },
+        {
+          "shortUrl": "https://t.co/w6nT9WNOP8",
+          "expandedUrl": "https://github.com/ShenSeanChen/waku-agent",
+          "displayUrl": "github.com/ShenSeanChen/w…"
+        },
+        {
+          "shortUrl": "https://t.co/XvaqAvrmXO",
+          "expandedUrl": "https://waku.one/x",
+          "displayUrl": "waku.one/x"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798546011887
+    }
+  ],
+  "replies": [
+    {
+      "id": "2137664944829046984",
+      "url": "https://x.com/alesanchezr/status/2137664944829046984",
+      "authorId": "54657403",
+      "authorHandle": "alesanchezr",
+      "authorName": "Ale",
+      "authorFollowersCount": 6801,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T21:40:13.000Z",
+      "text": "@ShenSeanChen I've sine 1b dollar companies trying to fix just one of these problems, good look my friend. Epic times ahead!",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137579338832757021",
+      "inReplyToHandle": "ShenSeanChen",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 62
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    },
+    {
+      "id": "2137672689913614491",
+      "url": "https://x.com/ShenSeanChen/status/2137672689913614491",
+      "authorId": "4149787274",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorFollowersCount": 14042,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T22:10:59.000Z",
+      "text": "@alesanchezr Wow super cool! They were struggling with which part of harness?",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137664944829046984",
+      "inReplyToHandle": "alesanchezr",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 60
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    },
+    {
+      "id": "2137702136490369078",
+      "url": "https://x.com/MagnusOptimo/status/2137702136490369078",
+      "authorId": "232477740",
+      "authorHandle": "MagnusOptimo",
+      "authorName": "MagnusOptimo",
+      "authorFollowersCount": 160,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T00:08:00.000Z",
+      "text": "@ShenSeanChen Every AI is 100% dumb and there is nothing you can do about it.",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137579338832757021",
+      "inReplyToHandle": "ShenSeanChen",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 35
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    },
+    {
+      "id": "2137711694818508897",
+      "url": "https://x.com/ShenSeanChen/status/2137711694818508897",
+      "authorId": "4149787274",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorFollowersCount": 14042,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T00:45:59.000Z",
+      "text": "@MagnusOptimo lol sure",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137702136490369078",
+      "inReplyToHandle": "MagnusOptimo",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 39
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    },
+    {
+      "id": "2137693735542558744",
+      "url": "https://x.com/AlephBit/status/2137693735542558744",
+      "authorId": "1720833639423053824",
+      "authorHandle": "AlephBit",
+      "authorName": "@AlephBit",
+      "authorFollowersCount": 39,
+      "authorVerified": false,
+      "createdAt": "2026-12-28T23:34:37.000Z",
+      "text": "@ShenSeanChen This is basically my architecture, everybody got their own flavor to it at this point. The hardest part is pruning the system. There's also something interesting no one does that I noticed...",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137579338832757021",
+      "inReplyToHandle": "ShenSeanChen",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 50
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    },
+    {
+      "id": "2137695005842235858",
+      "url": "https://x.com/ShenSeanChen/status/2137695005842235858",
+      "authorId": "4149787274",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorFollowersCount": 14042,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T23:39:40.000Z",
+      "text": "@AlephBit What is it that no one does",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137693735542558744",
+      "inReplyToHandle": "AlephBit",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 46
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    },
+    {
+      "id": "2137629532026773692",
+      "url": "https://x.com/beth2049_/status/2137629532026773692",
+      "authorId": "1278213605779886080",
+      "authorHandle": "beth2049_",
+      "authorName": "Beth",
+      "authorFollowersCount": 109521,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T19:19:30.000Z",
+      "text": "@ShenSeanChen Simple building blocks scale further than clever architectures most days",
+      "conversationId": "2137579338832757021",
+      "inReplyToId": "2137579338832757021",
+      "inReplyToHandle": "ShenSeanChen",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 62
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546011887
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137579338832757021",
+      "role": "op",
+      "author": "@ShenSeanChen",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T16:00:03.000Z",
+      "url": "https://x.com/ShenSeanChen/status/2137579338832757021",
+      "text": "𝗔𝗴𝗲𝗻𝘁 𝗵𝗮𝗿𝗻𝗲𝘀𝘀, 𝗹𝗼𝗼𝗽 𝗲𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴, 𝗺𝗲𝗺𝗼𝗿𝘆 𝗮𝗻𝗱 𝗲𝘃𝗮𝗹𝘀 𝘄𝗲𝗻𝘁 𝘃𝗶𝗿𝗮𝗹 𝗻𝗼𝘁 𝗯𝗲𝗰𝗮𝘂𝘀𝗲 𝘁𝗵𝗲𝘆'𝗿𝗲 𝗰𝗼𝗺𝗽𝗹𝗶𝗰𝗮𝘁𝗲𝗱, 𝗯𝘂𝘁 𝗯𝗲𝗰𝗮𝘂𝘀𝗲 𝘁𝗵𝗲𝘆'𝗿𝗲 𝘀𝗶𝗺𝗽𝗹𝗲 𝗯𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗯𝗹𝗼𝗰𝗸𝘀.\n\nAn LLM is a powerful brain that knows everything about humanity and nothing about you or the software you're running.\n\nThe harness is the set of tools you put on that horse so it runs where you want.\n\nMemory gives it context: who you are, what happened before, how to act.\n\nThe loop lets it call tools again and again, with guardrails so it knows when to stop.\n\nEval and LLM Ops trace every run, score it, and feed the fixes back in so the system keeps improving itself.\n\nMaster these four and you can read almost any AI agent repo or paper and actually know what's going on.\n\nI'm building all four in the open as @waku_agent: http://waku.one\n\nFull 20-min video in the first reply 👇\n\nYou Can Build Anything. You Can Learn Anything. 💪",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/U2x120QOPa",
+          "expandedUrl": "http://waku.one",
+          "displayUrl": "waku.one"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135144274094383104/vid/avc1/1670x1164/LDFLTI_XpKByEQis.mp4?tag=29",
+          "width": 1670,
+          "height": 1164
+        }
+      ],
+      "metrics": {
+        "likes": 292,
+        "retweets": 31,
+        "replies": 16,
+        "quotes": 0,
+        "bookmarks": 259,
+        "views": 9042
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137606730133704761",
+      "role": "self_thread",
+      "author": "@ShenSeanChen",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T17:48:53.000Z",
+      "url": "https://x.com/ShenSeanChen/status/2137606730133704761",
+      "text": "🎓 Master AI agents with me, free to join: https://seanchen.io/x\n🎥 Full video on YouTube: https://youtu.be/GrNbuWWJYiI\n🌟 Github Repo (2.5k): https://github.com/ShenSeanChen/waku-agent\n💻 Portable agent team memory: https://waku.one/x\n\nYou Can Build Anything. You Can Learn Anything. 💪",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/N5aNbhZFYb",
+          "expandedUrl": "https://seanchen.io/x",
+          "displayUrl": "seanchen.io/x"
+        },
+        {
+          "shortUrl": "https://t.co/eJTFmZewxo",
+          "expandedUrl": "https://youtu.be/GrNbuWWJYiI",
+          "displayUrl": "youtu.be/GrNbuWWJYiI"
+        },
+        {
+          "shortUrl": "https://t.co/w6nT9WNOP8",
+          "expandedUrl": "https://github.com/ShenSeanChen/waku-agent",
+          "displayUrl": "github.com/ShenSeanChen/w…"
+        },
+        {
+          "shortUrl": "https://t.co/XvaqAvrmXO",
+          "expandedUrl": "https://waku.one/x",
+          "displayUrl": "waku.one/x"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 301
+      },
+      "inReplyToId": "2137579338832757021",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137664944829046984",
+      "role": "reply",
+      "author": "@alesanchezr",
+      "authorHandle": "alesanchezr",
+      "authorName": "Ale",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T21:40:13.000Z",
+      "url": "https://x.com/alesanchezr/status/2137664944829046984",
+      "text": "@ShenSeanChen I've sine 1b dollar companies trying to fix just one of these problems, good look my friend. Epic times ahead!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 62
+      },
+      "inReplyToId": "2137579338832757021",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137672689913614491",
+      "role": "reply",
+      "author": "@ShenSeanChen",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T22:10:59.000Z",
+      "url": "https://x.com/ShenSeanChen/status/2137672689913614491",
+      "text": "@alesanchezr Wow super cool! They were struggling with which part of harness?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 60
+      },
+      "inReplyToId": "2137664944829046984",
+      "indentation": 1
+    },
+    {
+      "index": 4,
+      "id": "2137693735542558744",
+      "role": "reply",
+      "author": "@AlephBit",
+      "authorHandle": "AlephBit",
+      "authorName": "@AlephBit",
+      "authorVerified": false,
+      "createdAt": "2026-12-28T23:34:37.000Z",
+      "url": "https://x.com/AlephBit/status/2137693735542558744",
+      "text": "@ShenSeanChen This is basically my architecture, everybody got their own flavor to it at this point. The hardest part is pruning the system. There's also something interesting no one does that I noticed...",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 50
+      },
+      "inReplyToId": "2137579338832757021",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137695005842235858",
+      "role": "reply",
+      "author": "@ShenSeanChen",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T23:39:40.000Z",
+      "url": "https://x.com/ShenSeanChen/status/2137695005842235858",
+      "text": "@AlephBit What is it that no one does",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 46
+      },
+      "inReplyToId": "2137693735542558744",
+      "indentation": 1
+    },
+    {
+      "index": 6,
+      "id": "2137702136490369078",
+      "role": "reply",
+      "author": "@MagnusOptimo",
+      "authorHandle": "MagnusOptimo",
+      "authorName": "MagnusOptimo",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T00:08:00.000Z",
+      "url": "https://x.com/MagnusOptimo/status/2137702136490369078",
+      "text": "@ShenSeanChen Every AI is 100% dumb and there is nothing you can do about it.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 35
+      },
+      "inReplyToId": "2137579338832757021",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2137711694818508897",
+      "role": "reply",
+      "author": "@ShenSeanChen",
+      "authorHandle": "ShenSeanChen",
+      "authorName": "Shen Sean Chen",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T00:45:59.000Z",
+      "url": "https://x.com/ShenSeanChen/status/2137711694818508897",
+      "text": "@MagnusOptimo lol sure",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 39
+      },
+      "inReplyToId": "2137702136490369078",
+      "indentation": 1
+    },
+    {
+      "index": 8,
+      "id": "2137629532026773692",
+      "role": "reply",
+      "author": "@beth2049_",
+      "authorHandle": "beth2049_",
+      "authorName": "Beth",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T19:19:30.000Z",
+      "url": "https://x.com/beth2049_/status/2137629532026773692",
+      "text": "@ShenSeanChen Simple building blocks scale further than clever architectures most days",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 62
+      },
+      "inReplyToId": "2137579338832757021",
+      "indentation": 0
+    }
+  ]
+}

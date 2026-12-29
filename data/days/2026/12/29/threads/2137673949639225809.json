@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "item": {
+    "id": "2137673949639225809",
+    "rank": 5,
+    "score": 81,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "OpenGame 开源 2,375 个免费商用 3D 游戏角色库并原生提供 MCP 接口",
+    "summary": "包含 2,375 个已绑定骨骼贴图的原创 3D 角色与 168 种动作动画，兼容 Unity、Unreal、Three.js，支持 Claude Code 和 Codex 通过 MCP 自动检索集成。",
+    "reason": "open-source asset MCP",
+    "authorHandle": "Jackmudr",
+    "authorName": "Jack",
+    "authorVerified": true,
+    "authorFollowersCount": 14380,
+    "createdAt": "2026-12-28T22:16:00.000Z",
+    "xUrl": "https://x.com/Jackmudr/status/2137673949639225809",
+    "refUrl": "https://opengame.io/gcd",
+    "hasArticle": false,
+    "hasQuotedPost": true,
+    "metrics": {
+      "likes": 291,
+      "retweets": 30,
+      "replies": 33,
+      "quotes": 0,
+      "bookmarks": 473,
+      "views": 22827
+    },
+    "numPosts": 13,
+    "repliesCount": 12,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/29/threads/2137673949639225809.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137673949639225809",
+    "url": "https://x.com/Jackmudr/status/2137673949639225809",
+    "authorId": "2050976395795255296",
+    "authorHandle": "Jackmudr",
+    "authorName": "Jack",
+    "authorFollowersCount": 14380,
+    "authorVerified": true,
+    "createdAt": "2026-12-28T22:16:00.000Z",
+    "text": "为什么别人用 Claude Code 做出来的3D游戏，人物能跑、能跳、能打斗，你做出来的主角还是个圆球？🤯\n\nOpenGame 刚刚免费开放了一个大型3D游戏角色库，甚至专门给 AI Agent 做了 MCP 接口。\n\n▪️ 2375个原创3D角色，涵盖机甲、骑士、怪兽、二次元等风格。\n\n▪️ 168种动作动画，奔跑、格斗、跳跃、施法、死亡等。\n\n▪️ 骨骼、贴图、动作全部做好了，不需要自己重新建模。\n\n▪️ 支持 Unity、Unreal、Blender、Three.js 等。\n\n▪️ 免费商用，不用注册，不需要 API Key。\n\n最爽的是，接入 Claude Code 或 Codex 后，你甚至不用自己去网站挑素材。\n\n告诉 AI 你想做什么游戏、需要什么角色，它就能自己搜索、下载模型和动画，并尝试集成到游戏里。\n\n角色库：https://opengame.io/gcd\n\nGitHub：https://github.com/opengamehq/game-character-database\n\nMCP：https://characters.opengame.io/mcp\n\n以后再让 AI 做3D游戏，别让它拿几个圆柱体拼成人了。😂 https://x.com/0xrishi/status/2137546230096134358/video/1?5F=jOL5_us0AOTEZpauhAk&s=46",
+    "conversationId": "2137673949639225809",
+    "quotedPostId": "2137546230096134358",
+    "quotedPost": {
+      "id": "2137546230096134358",
+      "url": "https://x.com/0xRishi/status/2137546230096134358",
+      "authorId": "1180237968625274887",
+      "authorHandle": "0xRishi",
+      "authorName": "Rishi",
+      "authorFollowersCount": 10142,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:48:29.000Z",
+      "text": "Introducing OpenGame Game Character Database (GCD): the ultimate 3D character library for game creators & agents\n\n- 2,300+ original 3D characters, rigged and animated (160+ presets)\n- Save to library\n- Free MCP, CLI & API: no account needed, no limits\n\nhttps://opengame.io/gcd",
+      "conversationId": "2137546230096134358",
+      "quotedPostId": "2135016470954271008",
+      "lang": "en",
+      "metrics": {
+        "likes": 2227,
+        "retweets": 181,
+        "replies": 73,
+        "quotes": 23,
+        "bookmarks": 3629,
+        "views": 189596
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/2vj8E5Go0h",
+          "expandedUrl": "https://opengame.io/gcd",
+          "displayUrl": "opengame.io/gcd"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137544608447881216/vid/avc1/1920x1080/OXIEUlFNuR8eYvPg.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "fetchedAt": 1798545845415
+    },
+    "lang": "zh",
+    "metrics": {
+      "likes": 291,
+      "retweets": 30,
+      "replies": 33,
+      "quotes": 0,
+      "bookmarks": 473,
+      "views": 22827
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/xgKHQEpAku",
+        "expandedUrl": "https://opengame.io/gcd",
+        "displayUrl": "opengame.io/gcd"
+      },
+      {
+        "shortUrl": "https://t.co/XAbO8lZg0U",
+        "expandedUrl": "https://github.com/opengamehq/game-character-database",
+        "displayUrl": "github.com/opengamehq/gam…"
+      },
+      {
+        "shortUrl": "https://t.co/wcC82wFjXl",
+        "expandedUrl": "https://characters.opengame.io/mcp",
+        "displayUrl": "characters.opengame.io/mcp"
+      },
+      {
+        "shortUrl": "https://t.co/vwHb3TnYfw",
+        "expandedUrl": "https://x.com/0xrishi/status/2137546230096134358/video/1?5F=jOL5_us0AOTEZpauhAk&s=46",
+        "displayUrl": "x.com/0xrishi/status…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137544608447881216/vid/avc1/1920x1080/OXIEUlFNuR8eYvPg.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798545845415
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137677087343624621",
+      "url": "https://x.com/Xx960426765/status/2137677087343624621",
+      "authorId": "1725278963495247872",
+      "authorHandle": "Xx960426765",
+      "authorName": "AI，你怎么看？",
+      "authorFollowersCount": 1443,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T22:28:28.000Z",
+      "text": "@Jackmudr 圆球主角扎心了😂原来差的不是提示词，是角色资产库。2375个角色+MCP接口，这下Claude Code做游戏真能跑跳打斗了。",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 749
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137734210156900445",
+      "url": "https://x.com/Jackmudr/status/2137734210156900445",
+      "authorId": "2050976395795255296",
+      "authorHandle": "Jackmudr",
+      "authorName": "Jack",
+      "authorFollowersCount": 14380,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:15:27.000Z",
+      "text": "@Xx960426765 圆球拼半天真不如直接挂个库",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137677087343624621",
+      "inReplyToHandle": "Xx960426765",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 491
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137773112833806601",
+      "url": "https://x.com/AnyOne1725850/status/2137773112833806601",
+      "authorId": "1856054824283885568",
+      "authorHandle": "AnyOne1725850",
+      "authorName": "Any One",
+      "authorFollowersCount": 2444,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T04:50:02.000Z",
+      "text": "@Jackmudr Does the license give origin guarantee?",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 127
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137778443605676408",
+      "url": "https://x.com/captainvacuum/status/2137778443605676408",
+      "authorId": "1191516276864122880",
+      "authorHandle": "captainvacuum",
+      "authorName": "Steve Pryde",
+      "authorFollowersCount": 96,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T05:11:13.000Z",
+      "text": "@Jackmudr Yeah the license means even if you modify anything to your own style you still can’t redistribute it. No thanks I can just create my own with Astra now",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 130
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137881862450147626",
+      "url": "https://x.com/SilfmMedia/status/2137881862450147626",
+      "authorId": "2103139405632577536",
+      "authorHandle": "SilfmMedia",
+      "authorName": "硅基财刊",
+      "authorFollowersCount": 192,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T12:02:10.000Z",
+      "text": "能卖游戏，但不能把这些角色再打包发出去。\n授权从 12 月 26 日起生效：角色可以用在自己做的游戏里，包括拿去卖的游戏，免费，也不用署名。不能再分发这些文件，免费也不行，也不能塞进素材包、模板或素材库。角色装在做好的游戏里发出去，不算再分发。\nClaude Code 接入：claude mcp add --transport http opengame-game-character-database https://characters.opengame.io/mcp\nhttps://github.com/opengamehq/game-character-database/blob/main/LICENSE.md",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/LorU2RhvaK",
+          "expandedUrl": "https://characters.opengame.io/mcp",
+          "displayUrl": "characters.opengame.io/mcp"
+        },
+        {
+          "shortUrl": "https://t.co/uTLcX3eHRK",
+          "expandedUrl": "https://github.com/opengamehq/game-character-database/blob/main/LICENSE.md",
+          "displayUrl": "github.com/opengamehq/gam…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137747465432654054",
+      "url": "https://x.com/lsz914/status/2137747465432654054",
+      "authorId": "369817869",
+      "authorHandle": "lsz914",
+      "authorName": "Alan Lai",
+      "authorFollowersCount": 20,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T03:08:07.000Z",
+      "text": "@Jackmudr 发个视频上来给大家笑一笑，我实在是不知道怎么做人物动作，【左】6.3和【右】NEON也搞不明白。等一下测试一下楼主推荐这个。",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 283
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137747005481050112/vid/avc1/1280x720/tVIT_dgH-gHv1cnL.mp4?tag=29",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137819679662158070",
+      "url": "https://x.com/LinHang58168/status/2137819679662158070",
+      "authorId": "1954015285457170435",
+      "authorHandle": "LinHang58168",
+      "authorName": "OnChain航",
+      "authorFollowersCount": 130,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:55:05.000Z",
+      "text": "@Jackmudr 最近连着刷到素材库接 MCP 的帖子，感觉这是个趋势：以后拼的不是谁素材多，是谁的素材能被 Agent 直接调用。免费商用还免注册，这波确实大方。",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 53
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137737871792685154",
+      "url": "https://x.com/bashengshi/status/2137737871792685154",
+      "authorId": "1932129801298649088",
+      "authorHandle": "bashengshi",
+      "authorName": "巴神氏",
+      "authorFollowersCount": 445,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:30:00.000Z",
+      "text": "@Jackmudr 免费商用这条建议去仓库里核一遍license原文再接商单，角色风格如果撞上第三方IP，免费也救不了。技术上先拿一个角色在目标引擎里跑通全流程：骨骼命名、动画重定向、贴图尺寸、文件体积，这四样任何一样对不上，MCP自动下载2375个也只是自动下载一堆返工。跑通一个再批量，顺序别反。",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 170
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137732130700681264",
+      "url": "https://x.com/isnotho/status/2137732130700681264",
+      "authorId": "807780750988673024",
+      "authorHandle": "isnotho",
+      "authorName": "Ho.",
+      "authorFollowersCount": 56,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:07:11.000Z",
+      "text": "@Jackmudr 被圆球主角点名了，这就去给它换个角色",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 175
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://video.twimg.com/tweet_video/HarACf7bQAA8JQt.mp4",
+          "altText": "Ball Rolling GIF by sanderick",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137780049034072164",
+      "url": "https://x.com/jasonaistudio/status/2137780049034072164",
+      "authorId": "1531879702679670784",
+      "authorHandle": "jasonaistudio",
+      "authorName": "Jason",
+      "authorFollowersCount": 2,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T05:17:36.000Z",
+      "text": "@Jackmudr 角色库+MCP 解决的是「主角是个球」，但真到能玩，卡点会变成动作状态机、脚步滑动和碰撞盒对齐。2375 个角色如果骨骼命名和重定向规范统一，比数量本身值钱得多——Agent 最怕的不是没资产，是每个资产都要单独适配。",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 106
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137736754182439256",
+      "url": "https://x.com/wowaoooooo/status/2137736754182439256",
+      "authorId": "1265201308484562945",
+      "authorHandle": "wowaoooooo",
+      "authorName": "哇喔",
+      "authorFollowersCount": 657,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:25:34.000Z",
+      "text": "@Jackmudr 看到二次元和施法动作就走不动了，这得先去挑挑角色",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 142
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    },
+    {
+      "id": "2137819707155611847",
+      "url": "https://x.com/Z_zton/status/2137819707155611847",
+      "authorId": "3099212975",
+      "authorHandle": "Z_zton",
+      "authorName": "苟富贵",
+      "authorFollowersCount": 14,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:55:11.000Z",
+      "text": "@Jackmudr 免注册还不用 API Key 这点太友好了，先收藏。回头做小游戏 demo 直接让它自己挑角色，省得我满网找素材",
+      "conversationId": "2137673949639225809",
+      "inReplyToId": "2137673949639225809",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 41
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798545845415
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137673949639225809",
+      "role": "op",
+      "author": "@Jackmudr",
+      "authorHandle": "Jackmudr",
+      "authorName": "Jack",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T22:16:00.000Z",
+      "url": "https://x.com/Jackmudr/status/2137673949639225809",
+      "text": "为什么别人用 Claude Code 做出来的3D游戏，人物能跑、能跳、能打斗，你做出来的主角还是个圆球？🤯\n\nOpenGame 刚刚免费开放了一个大型3D游戏角色库，甚至专门给 AI Agent 做了 MCP 接口。\n\n▪️ 2375个原创3D角色，涵盖机甲、骑士、怪兽、二次元等风格。\n\n▪️ 168种动作动画，奔跑、格斗、跳跃、施法、死亡等。\n\n▪️ 骨骼、贴图、动作全部做好了，不需要自己重新建模。\n\n▪️ 支持 Unity、Unreal、Blender、Three.js 等。\n\n▪️ 免费商用，不用注册，不需要 API Key。\n\n最爽的是，接入 Claude Code 或 Codex 后，你甚至不用自己去网站挑素材。\n\n告诉 AI 你想做什么游戏、需要什么角色，它就能自己搜索、下载模型和动画，并尝试集成到游戏里。\n\n角色库：https://opengame.io/gcd\n\nGitHub：https://github.com/opengamehq/game-character-database\n\nMCP：https://characters.opengame.io/mcp\n\n以后再让 AI 做3D游戏，别让它拿几个圆柱体拼成人了。😂 https://x.com/0xrishi/status/2137546230096134358/video/1?5F=jOL5_us0AOTEZpauhAk&s=46",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/xgKHQEpAku",
+          "expandedUrl": "https://opengame.io/gcd",
+          "displayUrl": "opengame.io/gcd"
+        },
+        {
+          "shortUrl": "https://t.co/XAbO8lZg0U",
+          "expandedUrl": "https://github.com/opengamehq/game-character-database",
+          "displayUrl": "github.com/opengamehq/gam…"
+        },
+        {
+          "shortUrl": "https://t.co/wcC82wFjXl",
+          "expandedUrl": "https://characters.opengame.io/mcp",
+          "displayUrl": "characters.opengame.io/mcp"
+        },
+        {
+          "shortUrl": "https://t.co/vwHb3TnYfw",
+          "expandedUrl": "https://x.com/0xrishi/status/2137546230096134358/video/1?5F=jOL5_us0AOTEZpauhAk&s=46",
+          "displayUrl": "x.com/0xrishi/status…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137544608447881216/vid/avc1/1920x1080/OXIEUlFNuR8eYvPg.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "quotedPost": {
+        "id": "2137546230096134358",
+        "url": "https://x.com/0xRishi/status/2137546230096134358",
+        "authorHandle": "0xRishi",
+        "authorName": "Rishi",
+        "createdAt": "2026-12-28T13:48:29.000Z",
+        "text": "Introducing OpenGame Game Character Database (GCD): the ultimate 3D character library for game creators & agents\n\n- 2,300+ original 3D characters, rigged and animated (160+ presets)\n- Save to library\n- Free MCP, CLI & API: no account needed, no limits\n\nhttps://opengame.io/gcd",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137544608447881216/vid/avc1/1920x1080/OXIEUlFNuR8eYvPg.mp4?tag=29",
+            "width": 1920,
+            "height": 1080
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 291,
+        "retweets": 30,
+        "replies": 33,
+        "quotes": 0,
+        "bookmarks": 473,
+        "views": 22827
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137677087343624621",
+      "role": "reply",
+      "author": "@Xx960426765",
+      "authorHandle": "Xx960426765",
+      "authorName": "AI，你怎么看？",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T22:28:28.000Z",
+      "url": "https://x.com/Xx960426765/status/2137677087343624621",
+      "text": "@Jackmudr 圆球主角扎心了😂原来差的不是提示词，是角色资产库。2375个角色+MCP接口，这下Claude Code做游戏真能跑跳打斗了。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 749
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137734210156900445",
+      "role": "reply",
+      "author": "@Jackmudr",
+      "authorHandle": "Jackmudr",
+      "authorName": "Jack",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:15:27.000Z",
+      "url": "https://x.com/Jackmudr/status/2137734210156900445",
+      "text": "@Xx960426765 圆球拼半天真不如直接挂个库",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 491
+      },
+      "inReplyToId": "2137677087343624621",
+      "indentation": 1
+    },
+    {
+      "index": 3,
+      "id": "2137773112833806601",
+      "role": "reply",
+      "author": "@AnyOne1725850",
+      "authorHandle": "AnyOne1725850",
+      "authorName": "Any One",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T04:50:02.000Z",
+      "url": "https://x.com/AnyOne1725850/status/2137773112833806601",
+      "text": "@Jackmudr Does the license give origin guarantee?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 127
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2137778443605676408",
+      "role": "reply",
+      "author": "@captainvacuum",
+      "authorHandle": "captainvacuum",
+      "authorName": "Steve Pryde",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T05:11:13.000Z",
+      "url": "https://x.com/captainvacuum/status/2137778443605676408",
+      "text": "@Jackmudr Yeah the license means even if you modify anything to your own style you still can’t redistribute it. No thanks I can just create my own with Astra now",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 130
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137881862450147626",
+      "role": "reply",
+      "author": "@SilfmMedia",
+      "authorHandle": "SilfmMedia",
+      "authorName": "硅基财刊",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T12:02:10.000Z",
+      "url": "https://x.com/SilfmMedia/status/2137881862450147626",
+      "text": "能卖游戏，但不能把这些角色再打包发出去。\n授权从 12 月 26 日起生效：角色可以用在自己做的游戏里，包括拿去卖的游戏，免费，也不用署名。不能再分发这些文件，免费也不行，也不能塞进素材包、模板或素材库。角色装在做好的游戏里发出去，不算再分发。\nClaude Code 接入：claude mcp add --transport http opengame-game-character-database https://characters.opengame.io/mcp\nhttps://github.com/opengamehq/game-character-database/blob/main/LICENSE.md",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/LorU2RhvaK",
+          "expandedUrl": "https://characters.opengame.io/mcp",
+          "displayUrl": "characters.opengame.io/mcp"
+        },
+        {
+          "shortUrl": "https://t.co/uTLcX3eHRK",
+          "expandedUrl": "https://github.com/opengamehq/game-character-database/blob/main/LICENSE.md",
+          "displayUrl": "github.com/opengamehq/gam…"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2137747465432654054",
+      "role": "reply",
+      "author": "@lsz914",
+      "authorHandle": "lsz914",
+      "authorName": "Alan Lai",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T03:08:07.000Z",
+      "url": "https://x.com/lsz914/status/2137747465432654054",
+      "text": "@Jackmudr 发个视频上来给大家笑一笑，我实在是不知道怎么做人物动作，【左】6.3和【右】NEON也搞不明白。等一下测试一下楼主推荐这个。",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137747005481050112/vid/avc1/1280x720/tVIT_dgH-gHv1cnL.mp4?tag=29",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 283
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2137819679662158070",
+      "role": "reply",
+      "author": "@LinHang58168",
+      "authorHandle": "LinHang58168",
+      "authorName": "OnChain航",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:55:05.000Z",
+      "url": "https://x.com/LinHang58168/status/2137819679662158070",
+      "text": "@Jackmudr 最近连着刷到素材库接 MCP 的帖子，感觉这是个趋势：以后拼的不是谁素材多，是谁的素材能被 Agent 直接调用。免费商用还免注册，这波确实大方。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 53
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2137737871792685154",
+      "role": "reply",
+      "author": "@bashengshi",
+      "authorHandle": "bashengshi",
+      "authorName": "巴神氏",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:30:00.000Z",
+      "url": "https://x.com/bashengshi/status/2137737871792685154",
+      "text": "@Jackmudr 免费商用这条建议去仓库里核一遍license原文再接商单，角色风格如果撞上第三方IP，免费也救不了。技术上先拿一个角色在目标引擎里跑通全流程：骨骼命名、动画重定向、贴图尺寸、文件体积，这四样任何一样对不上，MCP自动下载2375个也只是自动下载一堆返工。跑通一个再批量，顺序别反。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 170
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2137732130700681264",
+      "role": "reply",
+      "author": "@isnotho",
+      "authorHandle": "isnotho",
+      "authorName": "Ho.",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:07:11.000Z",
+      "url": "https://x.com/isnotho/status/2137732130700681264",
+      "text": "@Jackmudr 被圆球主角点名了，这就去给它换个角色",
+      "urls": [],
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://video.twimg.com/tweet_video/HarACf7bQAA8JQt.mp4",
+          "altText": "Ball Rolling GIF by sanderick",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 175
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2137780049034072164",
+      "role": "reply",
+      "author": "@jasonaistudio",
+      "authorHandle": "jasonaistudio",
+      "authorName": "Jason",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T05:17:36.000Z",
+      "url": "https://x.com/jasonaistudio/status/2137780049034072164",
+      "text": "@Jackmudr 角色库+MCP 解决的是「主角是个球」，但真到能玩，卡点会变成动作状态机、脚步滑动和碰撞盒对齐。2375 个角色如果骨骼命名和重定向规范统一，比数量本身值钱得多——Agent 最怕的不是没资产，是每个资产都要单独适配。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 106
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2137736754182439256",
+      "role": "reply",
+      "author": "@wowaoooooo",
+      "authorHandle": "wowaoooooo",
+      "authorName": "哇喔",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T02:25:34.000Z",
+      "url": "https://x.com/wowaoooooo/status/2137736754182439256",
+      "text": "@Jackmudr 看到二次元和施法动作就走不动了，这得先去挑挑角色",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 142
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2137819707155611847",
+      "role": "reply",
+      "author": "@Z_zton",
+      "authorHandle": "Z_zton",
+      "authorName": "苟富贵",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:55:11.000Z",
+      "url": "https://x.com/Z_zton/status/2137819707155611847",
+      "text": "@Jackmudr 免注册还不用 API Key 这点太友好了，先收藏。回头做小游戏 demo 直接让它自己挑角色，省得我满网找素材",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 41
+      },
+      "inReplyToId": "2137673949639225809",
+      "indentation": 0
+    }
+  ]
+}

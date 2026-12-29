@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "item": {
+    "id": "2137556680930201984",
+    "rank": 5,
+    "score": 74,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Grok University 上线：22 门免费官方 AI 与 Agent 实战课程",
+    "summary": "SpaceXSI 团队推出 learn.grok.com，免费开放 22 份涵盖 Token 成本、上下文分工、Grok Bot 审批边界与多智能体协作的官方课程体系。",
+    "reason": "official curriculum",
+    "authorHandle": "Jonnyhlkw",
+    "authorName": "Jonny（X最真诚的人）",
+    "authorVerified": true,
+    "authorFollowersCount": 15149,
+    "createdAt": "2026-12-28T14:30:01.000Z",
+    "xUrl": "https://x.com/Jonnyhlkw/status/2137556680930201984",
+    "refUrl": "https://learn.grok.com/courses/ai-foundations",
+    "pic": "https://pbs.twimg.com/media/HaodYDpa0AADVaC.jpg",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 7440,
+      "retweets": 1795,
+      "replies": 244,
+      "quotes": 153,
+      "bookmarks": 8683,
+      "views": 393324
+    },
+    "numPosts": 14,
+    "repliesCount": 12,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2026/12/29/threads/2137556680930201984.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137556680930201984",
+    "url": "https://x.com/Jonnyhlkw/status/2137556680930201984",
+    "authorId": "2111675139930869762",
+    "authorHandle": "Jonnyhlkw",
+    "authorName": "Jonny（X最真诚的人）",
+    "authorFollowersCount": 15149,
+    "authorVerified": true,
+    "createdAt": "2026-12-28T14:30:01.000Z",
+    "text": "马斯克团队开了一所免费 AI 大学\n\n​叫 Grok University，由 SpaceXSI 团队刚在 12 月悄悄上线\n\n22 份官方 AI 智能体干货，不要学费，不要学生证，点开就能学，​我翻完目录直接看愣了\n\n平时外面卖几千块一期的智能体实操课，人家直接按 3 条路径全摊开：\n\n一、 AI Fluency 3 项\n\n​AI Foundations：讲模型怎么生成答案、识别幻觉、读懂 token 成本和上下文分工\nhttps://learn.grok.com/courses/ai-foundations\n\n​AI Adoption Maturity Model：拆解 AI 协作的 5 个成熟度阶段\nhttps://learn.grok.com/courses/ai-adoption-maturity-model\n\n​AI Durable Skills Framework：整理跟 AI 协作的长期耐用技能，在首页目录内可直接查看\nhttps://learn.grok.com/\n\n二、Grok Bot 12 项\n\n​Introduction to Grok Bot：交互课带官方徽章，配 Bot、连应用、设审批边界\nhttps://learn.grok.com/courses/introduction-to-grok-bot\n\n​Grok Bot for Marketing：交互课带官方徽章，教用多个 Bot 拆解发布流程\nhttps://learn.grok.com/courses/grok-bot-for-marketing\n\n​Grok Bot Best Practices：20 条实战经验速查文章\nhttps://learn.grok.com/learn/article/grok-bot-best-practices\n\n​Getting Started With Grok Bot in 5 Steps：5 步快速上手指南\nhttps://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps\n\n​Meet Grok Bot: Your Team of AI Agents：录播会，演示怎么搭自己的智能体团队\nhttps://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents\n\n三、Grok Build 7 项\n\n​Getting Started With Grok Build：交互课带官方徽章，选工作模式、审代码、设规则\nhttps://learn.grok.com/courses/getting-started-with-grok-build\n\n​Coding Agents：交互课，实战读代码库、开发功能、修 Bug 和写测试\nhttps://learn.grok.com/courses/coding-agents\n\n​Directing Agents：交互课带官方徽章，同时指挥多个智能体协作\nhttps://learn.grok.com/courses/directing-agents\n\n​Rules, Skills, and MCPs：录播会，讲透规则、技能和 MCP 协议配置\nhttps://learn.grok.com/courses/rules-skills-and-mcps\n\n​其余录播会含 Model Selection and Token Efficiency 等，直接在总目录点开\nhttps://learn.grok.com/\n\n​官方直达：https://learn.grok.com/",
+    "conversationId": "2137556680930201984",
+    "lang": "zh",
+    "metrics": {
+      "likes": 7440,
+      "retweets": 1795,
+      "replies": 244,
+      "quotes": 153,
+      "bookmarks": 8683,
+      "views": 393324
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/BxIehlC6wo",
+        "expandedUrl": "https://learn.grok.com/courses/ai-foundations",
+        "displayUrl": "learn.grok.com/courses/ai-fou…"
+      },
+      {
+        "shortUrl": "https://t.co/1kEr2lvoqN",
+        "expandedUrl": "https://learn.grok.com/courses/ai-adoption-maturity-model",
+        "displayUrl": "learn.grok.com/courses/ai-ado…"
+      },
+      {
+        "shortUrl": "https://t.co/VpOjpJ3CWT",
+        "expandedUrl": "https://learn.grok.com/",
+        "displayUrl": "learn.grok.com"
+      },
+      {
+        "shortUrl": "https://t.co/0r7zM7HX6R",
+        "expandedUrl": "https://learn.grok.com/courses/introduction-to-grok-bot",
+        "displayUrl": "learn.grok.com/courses/introd…"
+      },
+      {
+        "shortUrl": "https://t.co/x2Zsov4nhy",
+        "expandedUrl": "https://learn.grok.com/courses/grok-bot-for-marketing",
+        "displayUrl": "learn.grok.com/courses/grok-b…"
+      },
+      {
+        "shortUrl": "https://t.co/8FETxIL6tB",
+        "expandedUrl": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+        "displayUrl": "learn.grok.com/learn/article/…"
+      },
+      {
+        "shortUrl": "https://t.co/icpQh5IQrf",
+        "expandedUrl": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps",
+        "displayUrl": "learn.grok.com/learn/article/…"
+      },
+      {
+        "shortUrl": "https://t.co/Ux6FdDWSTg",
+        "expandedUrl": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents",
+        "displayUrl": "learn.grok.com/courses/meet-g…"
+      },
+      {
+        "shortUrl": "https://t.co/vvHerwIqXp",
+        "expandedUrl": "https://learn.grok.com/courses/getting-started-with-grok-build",
+        "displayUrl": "learn.grok.com/courses/gettin…"
+      },
+      {
+        "shortUrl": "https://t.co/v0M9CIYUVd",
+        "expandedUrl": "https://learn.grok.com/courses/coding-agents",
+        "displayUrl": "learn.grok.com/courses/coding…"
+      },
+      {
+        "shortUrl": "https://t.co/5d45VGxW0H",
+        "expandedUrl": "https://learn.grok.com/courses/directing-agents",
+        "displayUrl": "learn.grok.com/courses/direct…"
+      },
+      {
+        "shortUrl": "https://t.co/yCMlOd5krM",
+        "expandedUrl": "https://learn.grok.com/courses/rules-skills-and-mcps",
+        "displayUrl": "learn.grok.com/courses/rules-…"
+      }
+    ],
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaodYDpa0AADVaC.jpg",
+        "width": 1080,
+        "height": 2043
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaodYiebcAADcMy.jpg",
+        "width": 1080,
+        "height": 2064
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaodY8tbsAA0wuH.jpg",
+        "width": 1080,
+        "height": 2102
+      },
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaodZXHbEAAwy1E.jpg",
+        "width": 1080,
+        "height": 2090
+      }
+    ],
+    "fetchedAt": 1798546055859
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2137811836267626671",
+      "url": "https://x.com/Jonnyhlkw/status/2137811836267626671",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:23:55.000Z",
+      "text": "英文看不懂的话可以用谷歌浏览器自带的翻译，或者直接丢给你的 AI 提取内容学习",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "zh",
+      "metrics": {
+        "likes": 13,
+        "retweets": 1,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 2687
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    }
+  ],
+  "replies": [
+    {
+      "id": "2137796571228250564",
+      "url": "https://x.com/marybakermusic1/status/2137796571228250564",
+      "authorId": "1708936418138132480",
+      "authorHandle": "marybakermusic1",
+      "authorName": "marybakerproductions",
+      "authorFollowersCount": 752,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T06:23:15.000Z",
+      "text": "@Jonnyhlkw Thank you Jonny. I did not know about this. I am starting these courses tomorrow. We are never too old to learn. Elon ROCKS!!!",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "en",
+      "metrics": {
+        "likes": 15,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1806
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137807861594091851",
+      "url": "https://x.com/Jonnyhlkw/status/2137807861594091851",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:08:07.000Z",
+      "text": "@marybakermusic1 You are too kind, haha",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137796571228250564",
+      "inReplyToHandle": "marybakermusic1",
+      "lang": "en",
+      "metrics": {
+        "likes": 7,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1603
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137564224109048083",
+      "url": "https://x.com/TedCai233/status/2137564224109048083",
+      "authorId": "2108438560416415744",
+      "authorHandle": "TedCai233",
+      "authorName": "Ted Cai",
+      "authorFollowersCount": 2118,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:59:59.000Z",
+      "text": "@Jonnyhlkw 卖课的今晚睡不着了",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "zh",
+      "metrics": {
+        "likes": 20,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 6080
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137564856823988591",
+      "url": "https://x.com/Jonnyhlkw/status/2137564856823988591",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T15:02:30.000Z",
+      "text": "@TedCai233 这下好了，直接公开了",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137564224109048083",
+      "inReplyToHandle": "TedCai233",
+      "lang": "zh",
+      "metrics": {
+        "likes": 10,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5644
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137810520627695851",
+      "url": "https://x.com/nana_ai_diary/status/2137810520627695851",
+      "authorId": "1744652452081610752",
+      "authorHandle": "nana_ai_diary",
+      "authorName": "娜娜酱AI日记",
+      "authorFollowersCount": 7398,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:18:41.000Z",
+      "text": "@Jonnyhlkw 是全英文的吗",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "zh",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 801
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137811279738016011",
+      "url": "https://x.com/Jonnyhlkw/status/2137811279738016011",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:21:42.000Z",
+      "text": "@nana_ai_diary 对，全英文，用浏览器自带的翻译可以看",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137810520627695851",
+      "inReplyToHandle": "nana_ai_diary",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 738
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137656709019803928",
+      "url": "https://x.com/masterchanx/status/2137656709019803928",
+      "authorId": "1563309766889246721",
+      "authorHandle": "masterchanx",
+      "authorName": "Masterchan",
+      "authorFollowersCount": 207,
+      "authorVerified": false,
+      "createdAt": "2026-12-28T21:07:29.000Z",
+      "text": "@Jonnyhlkw Thank you for sharing this 🤝",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "en",
+      "metrics": {
+        "likes": 45,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4669
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137768334275805465",
+      "url": "https://x.com/Jonnyhlkw/status/2137768334275805465",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T04:31:03.000Z",
+      "text": "@masterchanx You're quite welcome.",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137656709019803928",
+      "inReplyToHandle": "masterchanx",
+      "lang": "en",
+      "metrics": {
+        "likes": 14,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 3078
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137800583666864357",
+      "url": "https://x.com/MGathero/status/2137800583666864357",
+      "authorId": "1003628227737346049",
+      "authorHandle": "MGathero",
+      "authorName": "Mister Gathero",
+      "authorFollowersCount": 79,
+      "authorVerified": false,
+      "createdAt": "2026-12-29T06:39:12.000Z",
+      "text": "@Jonnyhlkw Si hace días que estoy luchando con esa página que desde la tablet no puedo ver",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "es",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1138
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137807555095343359",
+      "url": "https://x.com/Jonnyhlkw/status/2137807555095343359",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:06:54.000Z",
+      "text": "@MGathero It's a pity bro",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137800583666864357",
+      "inReplyToHandle": "MGathero",
+      "lang": "en",
+      "metrics": {
+        "likes": 7,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 997
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137747796350718448",
+      "url": "https://x.com/AlicePaQi/status/2137747796350718448",
+      "authorId": "1644562870120710145",
+      "authorHandle": "AlicePaQi",
+      "authorName": "爱丽丝梦游仙境",
+      "authorFollowersCount": 8,
+      "authorVerified": false,
+      "createdAt": "2026-12-29T03:09:26.000Z",
+      "text": "@Jonnyhlkw 有无中文",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137556680930201984",
+      "inReplyToHandle": "Jonnyhlkw",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1789
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    },
+    {
+      "id": "2137769454297862231",
+      "url": "https://x.com/Jonnyhlkw/status/2137769454297862231",
+      "authorId": "2111675139930869762",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorFollowersCount": 15149,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T04:35:30.000Z",
+      "text": "@AlicePaQi 浏览器自带的翻译就好了",
+      "conversationId": "2137556680930201984",
+      "inReplyToId": "2137747796350718448",
+      "inReplyToHandle": "AlicePaQi",
+      "lang": "zh",
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1580
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546055859
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137556680930201984",
+      "role": "op",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:30:01.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137556680930201984",
+      "text": "马斯克团队开了一所免费 AI 大学\n\n​叫 Grok University，由 SpaceXSI 团队刚在 12 月悄悄上线\n\n22 份官方 AI 智能体干货，不要学费，不要学生证，点开就能学，​我翻完目录直接看愣了\n\n平时外面卖几千块一期的智能体实操课，人家直接按 3 条路径全摊开：\n\n一、 AI Fluency 3 项\n\n​AI Foundations：讲模型怎么生成答案、识别幻觉、读懂 token 成本和上下文分工\nhttps://learn.grok.com/courses/ai-foundations\n\n​AI Adoption Maturity Model：拆解 AI 协作的 5 个成熟度阶段\nhttps://learn.grok.com/courses/ai-adoption-maturity-model\n\n​AI Durable Skills Framework：整理跟 AI 协作的长期耐用技能，在首页目录内可直接查看\nhttps://learn.grok.com/\n\n二、Grok Bot 12 项\n\n​Introduction to Grok Bot：交互课带官方徽章，配 Bot、连应用、设审批边界\nhttps://learn.grok.com/courses/introduction-to-grok-bot\n\n​Grok Bot for Marketing：交互课带官方徽章，教用多个 Bot 拆解发布流程\nhttps://learn.grok.com/courses/grok-bot-for-marketing\n\n​Grok Bot Best Practices：20 条实战经验速查文章\nhttps://learn.grok.com/learn/article/grok-bot-best-practices\n\n​Getting Started With Grok Bot in 5 Steps：5 步快速上手指南\nhttps://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps\n\n​Meet Grok Bot: Your Team of AI Agents：录播会，演示怎么搭自己的智能体团队\nhttps://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents\n\n三、Grok Build 7 项\n\n​Getting Started With Grok Build：交互课带官方徽章，选工作模式、审代码、设规则\nhttps://learn.grok.com/courses/getting-started-with-grok-build\n\n​Coding Agents：交互课，实战读代码库、开发功能、修 Bug 和写测试\nhttps://learn.grok.com/courses/coding-agents\n\n​Directing Agents：交互课带官方徽章，同时指挥多个智能体协作\nhttps://learn.grok.com/courses/directing-agents\n\n​Rules, Skills, and MCPs：录播会，讲透规则、技能和 MCP 协议配置\nhttps://learn.grok.com/courses/rules-skills-and-mcps\n\n​其余录播会含 Model Selection and Token Efficiency 等，直接在总目录点开\nhttps://learn.grok.com/\n\n​官方直达：https://learn.grok.com/",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/BxIehlC6wo",
+          "expandedUrl": "https://learn.grok.com/courses/ai-foundations",
+          "displayUrl": "learn.grok.com/courses/ai-fou…"
+        },
+        {
+          "shortUrl": "https://t.co/1kEr2lvoqN",
+          "expandedUrl": "https://learn.grok.com/courses/ai-adoption-maturity-model",
+          "displayUrl": "learn.grok.com/courses/ai-ado…"
+        },
+        {
+          "shortUrl": "https://t.co/VpOjpJ3CWT",
+          "expandedUrl": "https://learn.grok.com/",
+          "displayUrl": "learn.grok.com"
+        },
+        {
+          "shortUrl": "https://t.co/0r7zM7HX6R",
+          "expandedUrl": "https://learn.grok.com/courses/introduction-to-grok-bot",
+          "displayUrl": "learn.grok.com/courses/introd…"
+        },
+        {
+          "shortUrl": "https://t.co/x2Zsov4nhy",
+          "expandedUrl": "https://learn.grok.com/courses/grok-bot-for-marketing",
+          "displayUrl": "learn.grok.com/courses/grok-b…"
+        },
+        {
+          "shortUrl": "https://t.co/8FETxIL6tB",
+          "expandedUrl": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+          "displayUrl": "learn.grok.com/learn/article/…"
+        },
+        {
+          "shortUrl": "https://t.co/icpQh5IQrf",
+          "expandedUrl": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps",
+          "displayUrl": "learn.grok.com/learn/article/…"
+        },
+        {
+          "shortUrl": "https://t.co/Ux6FdDWSTg",
+          "expandedUrl": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents",
+          "displayUrl": "learn.grok.com/courses/meet-g…"
+        },
+        {
+          "shortUrl": "https://t.co/vvHerwIqXp",
+          "expandedUrl": "https://learn.grok.com/courses/getting-started-with-grok-build",
+          "displayUrl": "learn.grok.com/courses/gettin…"
+        },
+        {
+          "shortUrl": "https://t.co/v0M9CIYUVd",
+          "expandedUrl": "https://learn.grok.com/courses/coding-agents",
+          "displayUrl": "learn.grok.com/courses/coding…"
+        },
+        {
+          "shortUrl": "https://t.co/5d45VGxW0H",
+          "expandedUrl": "https://learn.grok.com/courses/directing-agents",
+          "displayUrl": "learn.grok.com/courses/direct…"
+        },
+        {
+          "shortUrl": "https://t.co/yCMlOd5krM",
+          "expandedUrl": "https://learn.grok.com/courses/rules-skills-and-mcps",
+          "displayUrl": "learn.grok.com/courses/rules-…"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaodYDpa0AADVaC.jpg",
+          "width": 1080,
+          "height": 2043
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaodYiebcAADcMy.jpg",
+          "width": 1080,
+          "height": 2064
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaodY8tbsAA0wuH.jpg",
+          "width": 1080,
+          "height": 2102
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaodZXHbEAAwy1E.jpg",
+          "width": 1080,
+          "height": 2090
+        }
+      ],
+      "metrics": {
+        "likes": 7440,
+        "retweets": 1795,
+        "replies": 244,
+        "quotes": 153,
+        "bookmarks": 8683,
+        "views": 393324
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137811836267626671",
+      "role": "self_thread",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:23:55.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137811836267626671",
+      "text": "英文看不懂的话可以用谷歌浏览器自带的翻译，或者直接丢给你的 AI 提取内容学习",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 13,
+        "retweets": 1,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 2687
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2137656709019803928",
+      "role": "reply",
+      "author": "@masterchanx",
+      "authorHandle": "masterchanx",
+      "authorName": "Masterchan",
+      "authorVerified": false,
+      "createdAt": "2026-12-28T21:07:29.000Z",
+      "url": "https://x.com/masterchanx/status/2137656709019803928",
+      "text": "@Jonnyhlkw Thank you for sharing this 🤝",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 45,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 4669
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2137768334275805465",
+      "role": "reply",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T04:31:03.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137768334275805465",
+      "text": "@masterchanx You're quite welcome.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 14,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 3078
+      },
+      "inReplyToId": "2137656709019803928",
+      "indentation": 1
+    },
+    {
+      "index": 4,
+      "id": "2137564224109048083",
+      "role": "reply",
+      "author": "@TedCai233",
+      "authorHandle": "TedCai233",
+      "authorName": "Ted Cai",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:59:59.000Z",
+      "url": "https://x.com/TedCai233/status/2137564224109048083",
+      "text": "@Jonnyhlkw 卖课的今晚睡不着了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 20,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 6080
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2137564856823988591",
+      "role": "reply",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T15:02:30.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137564856823988591",
+      "text": "@TedCai233 这下好了，直接公开了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 10,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5644
+      },
+      "inReplyToId": "2137564224109048083",
+      "indentation": 1
+    },
+    {
+      "index": 6,
+      "id": "2137796571228250564",
+      "role": "reply",
+      "author": "@marybakermusic1",
+      "authorHandle": "marybakermusic1",
+      "authorName": "marybakerproductions",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T06:23:15.000Z",
+      "url": "https://x.com/marybakermusic1/status/2137796571228250564",
+      "text": "@Jonnyhlkw Thank you Jonny. I did not know about this. I am starting these courses tomorrow. We are never too old to learn. Elon ROCKS!!!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 15,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1806
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2137807861594091851",
+      "role": "reply",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:08:07.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137807861594091851",
+      "text": "@marybakermusic1 You are too kind, haha",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 7,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1603
+      },
+      "inReplyToId": "2137796571228250564",
+      "indentation": 1
+    },
+    {
+      "index": 8,
+      "id": "2137810520627695851",
+      "role": "reply",
+      "author": "@nana_ai_diary",
+      "authorHandle": "nana_ai_diary",
+      "authorName": "娜娜酱AI日记",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:18:41.000Z",
+      "url": "https://x.com/nana_ai_diary/status/2137810520627695851",
+      "text": "@Jonnyhlkw 是全英文的吗",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 801
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2137811279738016011",
+      "role": "reply",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:21:42.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137811279738016011",
+      "text": "@nana_ai_diary 对，全英文，用浏览器自带的翻译可以看",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 738
+      },
+      "inReplyToId": "2137810520627695851",
+      "indentation": 1
+    },
+    {
+      "index": 10,
+      "id": "2137800583666864357",
+      "role": "reply",
+      "author": "@MGathero",
+      "authorHandle": "MGathero",
+      "authorName": "Mister Gathero",
+      "authorVerified": false,
+      "createdAt": "2026-12-29T06:39:12.000Z",
+      "url": "https://x.com/MGathero/status/2137800583666864357",
+      "text": "@Jonnyhlkw Si hace días que estoy luchando con esa página que desde la tablet no puedo ver",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1138
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2137807555095343359",
+      "role": "reply",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T07:06:54.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137807555095343359",
+      "text": "@MGathero It's a pity bro",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 7,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 997
+      },
+      "inReplyToId": "2137800583666864357",
+      "indentation": 1
+    },
+    {
+      "index": 12,
+      "id": "2137747796350718448",
+      "role": "reply",
+      "author": "@AlicePaQi",
+      "authorHandle": "AlicePaQi",
+      "authorName": "爱丽丝梦游仙境",
+      "authorVerified": false,
+      "createdAt": "2026-12-29T03:09:26.000Z",
+      "url": "https://x.com/AlicePaQi/status/2137747796350718448",
+      "text": "@Jonnyhlkw 有无中文",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1789
+      },
+      "inReplyToId": "2137556680930201984",
+      "indentation": 0
+    },
+    {
+      "index": 13,
+      "id": "2137769454297862231",
+      "role": "reply",
+      "author": "@Jonnyhlkw",
+      "authorHandle": "Jonnyhlkw",
+      "authorName": "Jonny（X最真诚的人）",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T04:35:30.000Z",
+      "url": "https://x.com/Jonnyhlkw/status/2137769454297862231",
+      "text": "@AlicePaQi 浏览器自带的翻译就好了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 1580
+      },
+      "inReplyToId": "2137747796350718448",
+      "indentation": 1
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T12:01:24.292Z",
+  "item": {
+    "id": "2137541584992501996",
+    "rank": 2,
+    "score": 82,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Paper: How AI trading agents affect information demand and price discovery",
+    "summary": "SSRN lab-market study finds agentic trading crowds out fundamental information demand by 14.9% but cuts price mis-aggregation by 48%, yielding a net 20% improvement in price discovery.",
+    "reason": "market microstructure research",
+    "authorHandle": "PtrPomorski",
+    "authorName": "Piotr Pomorski",
+    "authorVerified": true,
+    "authorFollowersCount": 27227,
+    "createdAt": "2026-12-28T13:30:02.000Z",
+    "xUrl": "https://x.com/PtrPomorski/status/2137541584992501996",
+    "refUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598",
+    "pic": "https://pbs.twimg.com/media/Han9376X0AAqEVJ.jpg",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 44,
+      "retweets": 6,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 53,
+      "views": 2729
+    },
+    "numPosts": 2,
+    "repliesCount": 1,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/29/threads/2137541584992501996.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137541584992501996",
+    "url": "https://x.com/PtrPomorski/status/2137541584992501996",
+    "authorId": "3167049167",
+    "authorHandle": "PtrPomorski",
+    "authorName": "Piotr Pomorski",
+    "authorFollowersCount": 27227,
+    "authorVerified": true,
+    "createdAt": "2026-12-28T13:30:02.000Z",
+    "text": "\"Information Acquisition and Price Discovery in Agentic Trading Markets\", https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598\n\n\"We study, in a laboratory market, how AI trading agents affect the demand for fundamental information and price discovery. ...  On the one hand, access to the agent crowds out the demand for fundamental signals by 14.9%. On the other hand, it reduces the mis-aggregation of information in prices by 48%. The net effect is a 20% improvement in price discovery.\"",
+    "conversationId": "2137541584992501996",
+    "lang": "en",
+    "metrics": {
+      "likes": 44,
+      "retweets": 6,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 53,
+      "views": 2729
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/ogc90Zm5kg",
+        "expandedUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598",
+        "displayUrl": "papers.ssrn.com/sol3/papers.cf…"
+      },
+      {
+        "shortUrl": "https://t.co/qiRtcHSMVl",
+        "expandedUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598",
+        "displayUrl": "papers.ssrn.com/sol3/papers.cf…"
+      }
+    ],
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Han9376X0AAqEVJ.jpg",
+        "width": 1294,
+        "height": 1136
+      }
+    ],
+    "fetchedAt": 1798546169598
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137551899423371275",
+      "url": "https://x.com/accelithhq/status/2137551899423371275",
+      "authorId": "2031390863935655936",
+      "authorHandle": "accelithhq",
+      "authorName": "Andreas | Accelith",
+      "authorFollowersCount": 7,
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:11:01.000Z",
+      "text": "@PtrPomorski In panel A both arms still end around 75 when the posterior is near 1. So the agent mostly fixes prices in the middle of the range, and strong signals still get underpriced?",
+      "conversationId": "2137541584992501996",
+      "inReplyToId": "2137541584992501996",
+      "inReplyToHandle": "PtrPomorski",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 46
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798546169598
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137541584992501996",
+      "role": "op",
+      "author": "@PtrPomorski",
+      "authorHandle": "PtrPomorski",
+      "authorName": "Piotr Pomorski",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T13:30:02.000Z",
+      "url": "https://x.com/PtrPomorski/status/2137541584992501996",
+      "text": "\"Information Acquisition and Price Discovery in Agentic Trading Markets\", https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598\n\n\"We study, in a laboratory market, how AI trading agents affect the demand for fundamental information and price discovery. ...  On the one hand, access to the agent crowds out the demand for fundamental signals by 14.9%. On the other hand, it reduces the mis-aggregation of information in prices by 48%. The net effect is a 20% improvement in price discovery.\"",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/ogc90Zm5kg",
+          "expandedUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598",
+          "displayUrl": "papers.ssrn.com/sol3/papers.cf…"
+        },
+        {
+          "shortUrl": "https://t.co/qiRtcHSMVl",
+          "expandedUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7746598",
+          "displayUrl": "papers.ssrn.com/sol3/papers.cf…"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Han9376X0AAqEVJ.jpg",
+          "width": 1294,
+          "height": 1136
+        }
+      ],
+      "metrics": {
+        "likes": 44,
+        "retweets": 6,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 53,
+        "views": 2729
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137551899423371275",
+      "role": "reply",
+      "author": "@accelithhq",
+      "authorHandle": "accelithhq",
+      "authorName": "Andreas | Accelith",
+      "authorVerified": true,
+      "createdAt": "2026-12-28T14:11:01.000Z",
+      "url": "https://x.com/accelithhq/status/2137551899423371275",
+      "text": "@PtrPomorski In panel A both arms still end around 75 when the posterior is near 1. So the agent mostly fixes prices in the middle of the range, and strong signals still get underpriced?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 46
+      },
+      "inReplyToId": "2137541584992501996",
+      "indentation": 0
+    }
+  ]
+}
