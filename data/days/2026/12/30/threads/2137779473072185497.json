@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:01:24.292Z",
+  "item": {
+    "id": "2137779473072185497",
+    "rank": 3,
+    "score": 71,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Wrapping a retail broker API into an MCP server for agentic execution",
+    "summary": "Demonstrates exposing a live brokerage API as a Model Context Protocol (MCP) server so trading agents can move beyond passive chart dashboards to automated execution.",
+    "reason": "system build",
+    "authorHandle": "traderprad",
+    "authorName": "Sir Promptsalot",
+    "authorVerified": true,
+    "authorFollowersCount": 8700,
+    "createdAt": "2026-12-29T05:15:19.000Z",
+    "xUrl": "https://x.com/traderprad/status/2137779473072185497",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 16,
+      "retweets": 2,
+      "replies": 6,
+      "quotes": 1,
+      "bookmarks": 18,
+      "views": 2199
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/30/threads/2137779473072185497.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137779473072185497",
+    "url": "https://x.com/traderprad/status/2137779473072185497",
+    "authorId": "1062049194037325824",
+    "authorHandle": "traderprad",
+    "authorName": "Sir Promptsalot",
+    "authorFollowersCount": 8700,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T05:15:19.000Z",
+    "text": "Your feed is full of people wiring their broker API into a trading terminal. Cool, but you're still glued to the screen, just with prettier charts.\n\nAlmost nobody takes the next step: automating their trading and getting their time back. The classic route is turning your edge into an algo. But something else is brewing behind the scenes. Let me show you what @Coinbase meant by saying \"2027 will be all about agentic trading.\"\n\nHere's a demo of my broker API turned into an MCP server. Your AI @bot of choice can use it securely to place and manage orders, entry to exit. Pure execution.\n\nReal talk: it's not faster than hotkeys. LLM inference lag is real, so this isn't for scalpers or anyone who needs instant fills. But for swing traders? No brainer tool everyone should think about building even if you won't use it.\n\nBuild it with real guardrails and security: position limits, order size caps, kill switches, and scoped API keys. Then buy your time back for family and the things that matter, away from the screens.\n\nThis only gets faster as AI improves. The people building now will be way ahead.",
+    "conversationId": "2137779473072185497",
+    "lang": "en",
+    "metrics": {
+      "likes": 16,
+      "retweets": 2,
+      "replies": 6,
+      "quotes": 1,
+      "bookmarks": 18,
+      "views": 2199
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137776778701680640/vid/avc1/1920x1080/yqv569dk5X0jVkVT.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798632400358
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137779473072185497",
+      "role": "op",
+      "author": "@traderprad",
+      "authorHandle": "traderprad",
+      "authorName": "Sir Promptsalot",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T05:15:19.000Z",
+      "url": "https://x.com/traderprad/status/2137779473072185497",
+      "text": "Your feed is full of people wiring their broker API into a trading terminal. Cool, but you're still glued to the screen, just with prettier charts.\n\nAlmost nobody takes the next step: automating their trading and getting their time back. The classic route is turning your edge into an algo. But something else is brewing behind the scenes. Let me show you what @Coinbase meant by saying \"2027 will be all about agentic trading.\"\n\nHere's a demo of my broker API turned into an MCP server. Your AI @bot of choice can use it securely to place and manage orders, entry to exit. Pure execution.\n\nReal talk: it's not faster than hotkeys. LLM inference lag is real, so this isn't for scalpers or anyone who needs instant fills. But for swing traders? No brainer tool everyone should think about building even if you won't use it.\n\nBuild it with real guardrails and security: position limits, order size caps, kill switches, and scoped API keys. Then buy your time back for family and the things that matter, away from the screens.\n\nThis only gets faster as AI improves. The people building now will be way ahead.",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137776778701680640/vid/avc1/1920x1080/yqv569dk5X0jVkVT.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 16,
+        "retweets": 2,
+        "replies": 6,
+        "quotes": 1,
+        "bookmarks": 18,
+        "views": 2199
+      },
+      "indentation": 0
+    }
+  ]
+}

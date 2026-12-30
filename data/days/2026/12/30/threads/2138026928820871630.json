@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:01:24.292Z",
+  "item": {
+    "id": "2138026928820871630",
+    "rank": 1,
+    "score": 82,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "Live AI crypto trading postmortem and five non-execution workflows",
+    "summary": "Cites a live $10K-per-model experiment where 4 of 6 frontier AIs lost 30%–63% in 16 days, then outlines five research and analysis workflows that keep AI off the buy button.",
+    "reason": "risk critique & workflow",
+    "authorHandle": "StoicTA",
+    "authorName": "Stoic Trader",
+    "authorVerified": true,
+    "authorFollowersCount": 51487,
+    "createdAt": "2026-12-29T21:38:37.000Z",
+    "xUrl": "https://x.com/StoicTA/status/2138026928820871630",
+    "pic": "https://pbs.twimg.com/media/HavfgXKWUAAAT3E.jpg",
+    "hasArticle": true,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 16,
+      "retweets": 1,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 22,
+      "views": 3573
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/30/threads/2138026928820871630.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2138026928820871630",
+    "url": "https://x.com/StoicTA/status/2138026928820871630",
+    "authorId": "1527766215636156416",
+    "authorHandle": "StoicTA",
+    "authorName": "Stoic Trader",
+    "authorFollowersCount": 51487,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T21:38:37.000Z",
+    "text": "6 frontier AIs got $10K each to trade live crypto.\n\n16 days later, 4 of them were down 30% to 63%.\n\nHere's how I actually use AI for trading instead: 5 workflows, $0/month, and the AI never touches the buy button. https://x.com/i/article/2138013037114105856",
+    "article": {
+      "id": "2138013037114105856",
+      "title": "6 AIs Traded Real Money. 4 Got Wrecked. Here's How to Actually Use AI for Trading in 2027",
+      "text": "In October 2025, six of the smartest AI models on Earth got $10,000 each to trade live crypto. Real money. No backtests. No cherry-picking.\nSixteen days later, GPT-5 was down -62.7%. Gemini 2.5 Pro,",
+      "previewText": "In October 2025, six of the smartest AI models on Earth got $10,000 each to trade live crypto. Real money. No backtests. No cherry-picking.\nSixteen days later, GPT-5 was down -62.7%. Gemini 2.5 Pro,",
+      "coverImageUrl": "https://pbs.twimg.com/media/HavfgXKWUAAAT3E.jpg",
+      "isFull": false
+    },
+    "conversationId": "2138026928820871630",
+    "lang": "en",
+    "metrics": {
+      "likes": 16,
+      "retweets": 1,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 22,
+      "views": 3573
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/jm57x60ump",
+        "expandedUrl": "https://x.com/i/article/2138013037114105856",
+        "displayUrl": "x.com/i/article/2138…"
+      }
+    ],
+    "media": [],
+    "fetchedAt": 1798632400358
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138026928820871630",
+      "role": "op",
+      "author": "@StoicTA",
+      "authorHandle": "StoicTA",
+      "authorName": "Stoic Trader",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T21:38:37.000Z",
+      "url": "https://x.com/StoicTA/status/2138026928820871630",
+      "text": "6 frontier AIs got $10K each to trade live crypto.\n\n16 days later, 4 of them were down 30% to 63%.\n\nHere's how I actually use AI for trading instead: 5 workflows, $0/month, and the AI never touches the buy button. https://x.com/i/article/2138013037114105856",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/jm57x60ump",
+          "expandedUrl": "https://x.com/i/article/2138013037114105856",
+          "displayUrl": "x.com/i/article/2138…"
+        }
+      ],
+      "media": [],
+      "article": {
+        "id": "2138013037114105856",
+        "title": "6 AIs Traded Real Money. 4 Got Wrecked. Here's How to Actually Use AI for Trading in 2027",
+        "text": "In October 2025, six of the smartest AI models on Earth got $10,000 each to trade live crypto. Real money. No backtests. No cherry-picking.\nSixteen days later, GPT-5 was down -62.7%. Gemini 2.5 Pro,",
+        "previewText": "In October 2025, six of the smartest AI models on Earth got $10,000 each to trade live crypto. Real money. No backtests. No cherry-picking.\nSixteen days later, GPT-5 was down -62.7%. Gemini 2.5 Pro,",
+        "coverImageUrl": "https://pbs.twimg.com/media/HavfgXKWUAAAT3E.jpg",
+        "isFull": false
+      },
+      "metrics": {
+        "likes": 16,
+        "retweets": 1,
+        "replies": 7,
+        "quotes": 1,
+        "bookmarks": 22,
+        "views": 3573
+      },
+      "indentation": 0
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:01:24.292Z",
+  "item": {
+    "id": "2137882575238582514",
+    "rank": 2,
+    "score": 78,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "基于 Muse 与五个开源金融 Skill 搭建六模块私人投研与量化工作台",
+    "summary": "整合 Personal Finance、Trading Agent、InvestAgent、Vibe-Trading 与 Ternary AI 等开源仓库，将美股、A股、加密、量化、风控与档案拆分为独立模块进行投研与回测。",
+    "reason": "open-source workflow",
+    "authorHandle": "jackxiongtzos",
+    "authorName": "熊大",
+    "authorVerified": true,
+    "authorFollowersCount": 8044,
+    "createdAt": "2026-12-29T12:05:00.000Z",
+    "xUrl": "https://x.com/jackxiongtzos/status/2137882575238582514",
+    "refUrl": "https://github.com/6missedcalls/personal-finance-skill",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 76,
+      "retweets": 14,
+      "replies": 19,
+      "quotes": 0,
+      "bookmarks": 119,
+      "views": 13786
+    },
+    "numPosts": 1,
+    "repliesCount": 0,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/30/threads/2137882575238582514.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137882575238582514",
+    "url": "https://x.com/jackxiongtzos/status/2137882575238582514",
+    "authorId": "2080169387668172800",
+    "authorHandle": "jackxiongtzos",
+    "authorName": "熊大",
+    "authorFollowersCount": 8044,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T12:05:00.000Z",
+    "text": "给 Muse 搭了个私人投资助手，以后看市场、做研究、算风险都找它👀👀\n\n第一步，先装 5 个核心金融 Skill：\n\n1️⃣ Personal Finance\n管个人资产，记持仓、现金、负债，统计总资产和收益\nhttp://github.com/6missedcalls/personal-finance-skill\n\n2️⃣ Trading Agent\n做交易分析，技术指标、策略、期权、仓位计算\nhttp://github.com/pyuan07/trading-skills\n\n3️⃣ InvestAgent\n深度投研，分析公司基本面、行业发展和市场机会\nhttp://github.com/tohnee/investagent\n\n4️⃣ Vibe-Trading\n量化研究，多市场分析、策略开发、历史回测\nhttp://github.com/HKUDS/Vibe-Trading\n\n5️⃣ Ternary AI\n管投资组合，分析资产集中度、最大回撤和风险\nhttp://github.com/ternary-ai/skills\n\n第二步，工作台分 6 个模块：\n美股、A股、加密货币、量化、风险管理、投资档案，各管一块不打架。\n\n第三步，让它自动出报告：\n每日整理行情和持仓风险，每周看组合表现，每月统计总资产和收益率。\n\n第四步，加个投资模拟器：\n比如每月投5000，按年化5%、8%、10%、12%算，20年后差多少钱，一眼看清。\n\n最后给它定几条死规矩：\n行情必须有真实来源和更新时间，不许编价格和消息，重要计算用工具验算，策略必须说清风险和回撤，未经本人授权不许真交易\n\n需要注意：先装前面三个核心的，再慢慢补量化和风险管理，别一次全塞进去，装前先检查兼容性\n\n直接把下面这段发给它：\n\n（照着上面这套给我搭个私人投资助手。先检查每个 Skill 的兼容性，扫一遍再装前面三个核心的。工作台分美股、A股、加密货币、量化、风险管理、投资档案6个模块，每天出行情报告，每周看组合，每月统计资产。行情必须有真实来源，不许编价格，未经我授权不许真交易）",
+    "conversationId": "2137882575238582514",
+    "lang": "zh",
+    "metrics": {
+      "likes": 76,
+      "retweets": 14,
+      "replies": 19,
+      "quotes": 0,
+      "bookmarks": 119,
+      "views": 13786
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/VDch5PkVuD",
+        "expandedUrl": "https://github.com/6missedcalls/personal-finance-skill",
+        "displayUrl": "github.com/6missedcalls/p…"
+      },
+      {
+        "shortUrl": "https://t.co/3GmyzvduF9",
+        "expandedUrl": "https://github.com/pyuan07/trading-skills",
+        "displayUrl": "github.com/pyuan07/tradin…"
+      },
+      {
+        "shortUrl": "https://t.co/hUAZccQPLo",
+        "expandedUrl": "http://github.com/6missedcalls/personal-finance-skill",
+        "displayUrl": "github.com/6missedcalls/p…"
+      },
+      {
+        "shortUrl": "https://t.co/tYSah0QAKG",
+        "expandedUrl": "http://github.com/pyuan07/trading-skills",
+        "displayUrl": "github.com/pyuan07/tradin…"
+      },
+      {
+        "shortUrl": "https://t.co/5edJDFb7Gb",
+        "expandedUrl": "http://github.com/tohnee/investagent",
+        "displayUrl": "github.com/tohnee/investa…"
+      },
+      {
+        "shortUrl": "https://t.co/uWcBJxB4b4",
+        "expandedUrl": "http://github.com/HKUDS/Vibe-Trading",
+        "displayUrl": "github.com/HKUDS/Vibe-Tra…"
+      },
+      {
+        "shortUrl": "https://t.co/2mvSyqhuQb",
+        "expandedUrl": "http://github.com/ternary-ai/skills",
+        "displayUrl": "github.com/ternary-ai/ski…"
+      }
+    ],
+    "media": [],
+    "fetchedAt": 1798632400358
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137882575238582514",
+      "role": "op",
+      "author": "@jackxiongtzos",
+      "authorHandle": "jackxiongtzos",
+      "authorName": "熊大",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T12:05:00.000Z",
+      "url": "https://x.com/jackxiongtzos/status/2137882575238582514",
+      "text": "给 Muse 搭了个私人投资助手，以后看市场、做研究、算风险都找它👀👀\n\n第一步，先装 5 个核心金融 Skill：\n\n1️⃣ Personal Finance\n管个人资产，记持仓、现金、负债，统计总资产和收益\nhttp://github.com/6missedcalls/personal-finance-skill\n\n2️⃣ Trading Agent\n做交易分析，技术指标、策略、期权、仓位计算\nhttp://github.com/pyuan07/trading-skills\n\n3️⃣ InvestAgent\n深度投研，分析公司基本面、行业发展和市场机会\nhttp://github.com/tohnee/investagent\n\n4️⃣ Vibe-Trading\n量化研究，多市场分析、策略开发、历史回测\nhttp://github.com/HKUDS/Vibe-Trading\n\n5️⃣ Ternary AI\n管投资组合，分析资产集中度、最大回撤和风险\nhttp://github.com/ternary-ai/skills\n\n第二步，工作台分 6 个模块：\n美股、A股、加密货币、量化、风险管理、投资档案，各管一块不打架。\n\n第三步，让它自动出报告：\n每日整理行情和持仓风险，每周看组合表现，每月统计总资产和收益率。\n\n第四步，加个投资模拟器：\n比如每月投5000，按年化5%、8%、10%、12%算，20年后差多少钱，一眼看清。\n\n最后给它定几条死规矩：\n行情必须有真实来源和更新时间，不许编价格和消息，重要计算用工具验算，策略必须说清风险和回撤，未经本人授权不许真交易\n\n需要注意：先装前面三个核心的，再慢慢补量化和风险管理，别一次全塞进去，装前先检查兼容性\n\n直接把下面这段发给它：\n\n（照着上面这套给我搭个私人投资助手。先检查每个 Skill 的兼容性，扫一遍再装前面三个核心的。工作台分美股、A股、加密货币、量化、风险管理、投资档案6个模块，每天出行情报告，每周看组合，每月统计资产。行情必须有真实来源，不许编价格，未经我授权不许真交易）",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/VDch5PkVuD",
+          "expandedUrl": "https://github.com/6missedcalls/personal-finance-skill",
+          "displayUrl": "github.com/6missedcalls/p…"
+        },
+        {
+          "shortUrl": "https://t.co/3GmyzvduF9",
+          "expandedUrl": "https://github.com/pyuan07/trading-skills",
+          "displayUrl": "github.com/pyuan07/tradin…"
+        },
+        {
+          "shortUrl": "https://t.co/hUAZccQPLo",
+          "expandedUrl": "http://github.com/6missedcalls/personal-finance-skill",
+          "displayUrl": "github.com/6missedcalls/p…"
+        },
+        {
+          "shortUrl": "https://t.co/tYSah0QAKG",
+          "expandedUrl": "http://github.com/pyuan07/trading-skills",
+          "displayUrl": "github.com/pyuan07/tradin…"
+        },
+        {
+          "shortUrl": "https://t.co/5edJDFb7Gb",
+          "expandedUrl": "http://github.com/tohnee/investagent",
+          "displayUrl": "github.com/tohnee/investa…"
+        },
+        {
+          "shortUrl": "https://t.co/uWcBJxB4b4",
+          "expandedUrl": "http://github.com/HKUDS/Vibe-Trading",
+          "displayUrl": "github.com/HKUDS/Vibe-Tra…"
+        },
+        {
+          "shortUrl": "https://t.co/2mvSyqhuQb",
+          "expandedUrl": "http://github.com/ternary-ai/skills",
+          "displayUrl": "github.com/ternary-ai/ski…"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 76,
+        "retweets": 14,
+        "replies": 19,
+        "quotes": 0,
+        "bookmarks": 119,
+        "views": 13786
+      },
+      "indentation": 0
+    }
+  ]
+}

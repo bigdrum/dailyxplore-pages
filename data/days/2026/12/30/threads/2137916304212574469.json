@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:01:24.292Z",
+  "item": {
+    "id": "2137916304212574469",
+    "rank": 1,
+    "score": 92,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Poteto 公开通宵「软件工厂」完整配置：主从 Agent 分工与 7 个开源仓库",
+    "summary": "拆解其团队单月合并超万个 PR 且回滚率约 0.5% 的实践经验：由不写代码的主管 Bot（Matcha）统筹派活，专职 Bot 负责开发、验收与清理，并附带 noodle、how 等 7 个开源工具。",
+    "reason": "production workflow",
+    "authorHandle": "libhhv",
+    "authorName": "急急国王",
+    "authorVerified": true,
+    "authorFollowersCount": 2730,
+    "createdAt": "2026-12-29T14:19:02.000Z",
+    "xUrl": "https://x.com/libhhv/status/2137916304212574469",
+    "refUrl": "http://github.com/poteto/noodle",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 3168,
+      "retweets": 413,
+      "replies": 125,
+      "quotes": 24,
+      "bookmarks": 4887,
+      "views": 265298
+    },
+    "numPosts": 13,
+    "repliesCount": 12,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/30/threads/2137916304212574469.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2137916304212574469",
+    "url": "https://x.com/libhhv/status/2137916304212574469",
+    "authorId": "2074103953072234496",
+    "authorHandle": "libhhv",
+    "authorName": "急急国王",
+    "authorFollowersCount": 2730,
+    "authorVerified": true,
+    "createdAt": "2026-12-29T14:19:02.000Z",
+    "text": "卧槽！！土豆姐（@poteto）居然把她通宵跑「软件工厂」的完整配置公开了！🤯\n\n整整 7 个步骤，附带 7 个开源仓库，连 Agent 怎么分工、怎么验收、怎么防止反复犯错，全都给你拆明白了！\n\n最夸张的是她们团队的数据：\n\n📈 6 月到 10 月，月合并 PR 从 809 涨到 10,926！\n📈 参与开发人数从 15 人涨到 227 人！\n📈 土豆姐个人一个月合并 3,127 个 PR，回滚率约 1/200！\n\n这套玩法的核心就一句话：\n\n别让 Agent 只会写代码，要让它们组成一支能自主运转的软件团队！\n\n01｜先找到真正的瓶颈\n\n很多时候，慢的根本不是 Agent，而是人类：\n\n▪️ 需求每天重复解释。\n▪️ PR 堆积，审核不过来。\n▪️ Agent 说改好了，实际按钮根本点不动。\n▪️ 电脑一关，所有任务全部停摆。\n\n02｜搭建组织架构：一个主管 + 多个专职 Bot\n\n不要让一个 Agent 包办所有工作。\n\n土豆姐的做法是：\n一个不写代码的主管 Bot 负责派活，其他 Bot 分别负责用户反馈、开发、验证和清理。\n\n她的主管 Bot 叫 Matcha，只负责协调，不亲自写代码。\n\n想在终端复刻这套玩法：\n🔗 http://github.com/poteto/noodle\n\n03｜给 Agent 装上完整技能包\n\n这套工作流的核心技能包：pstack，包含 60 个免费 Skill。\n\n🔗 http://github.com/cursor/plugins…\n\n优先安装三个：\n\n▪️ /setup-pstack：选择模型、设置预算。\n▪️ /poteto-mode：内置 22 套实战工作流。\n▪️ /make-bot-ui：制作带按钮的界面，随时唤醒 Bot。\n\n面对陌生的老代码，先用 how 搞清楚逻辑再修改：\n\n🔗 http://github.com/poteto/how\n\n04｜最重要的一步：验证！无证不合！\n\n很多人只关心 Agent 能不能写代码，却忽略了最重要的验收环节。\n\n土豆姐把工作流拆成五个状态：\n\n待规划 → 开发中 → 验证中 → 等待审批 → 已合并。\n\n这里才是 Token 消耗的大头。\n\n配套工具直接抄：\n\n▪️ Verific：列出用户在应用里能执行的操作。\n🔗 http://github.com/poteto/verific…\n\n▪️ Playwright：让 Agent 自动操作应用、录制视频。\n🔗 http://github.com/microsoft/play…\n\n▪️ Bombadil：专门负责找茬、破坏性测试。\n🔗 http://github.com/antithesishq/b…\n\n最后你不需要逐行检查代码，看一段操作录屏，就能直观判断功能是否正常。\n\n05｜把犯过的错变成永久规则\n\n土豆姐曾经踩过一个大坑：\n\n一个定时器的错误修复方案，5 周后竟然被 Agent 复制到了 183 个定时器里！\n\n原因很简单：代码库里留下什么，Agent 就可能继续模仿什么。\n\n她的解决方案：\n\n修复 Bug → 删除错误示例 → 写入规则 → 防止再次发生。\n\n团队的 Lint 规则从 7 条增加到 167 条，代码注释则从 65,824 条减少到 1,227 条。\n\n无法写成静态规则的经验，就交给 brainmaxxing：\n\n🔗 http://github.com/poteto/brainma…\n\n06｜开启夜班模式：睡觉也能让 Agent 干活\n\n土豆姐甚至公开了自己的夜间任务指令：\n\n\"/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\"\n\n翻译一下：\n\n我要睡觉了，继续处理这批任务，即使 CI 偶尔失败，也要尽可能在早上之前完成合并。\n\n但前提是必须设置安全边界：\n\n🔒 登录和支付功能必须经过人工批准。\n🔒 一个 Bug 只允许提交一个 PR。\n🔒 没有录屏验证，绝对不能合并。\n\n千万别跳过前面的验证和规则建设，直接让 Agent 通宵写代码。\n\n否则第二天醒来，迎接你的可能不是成果，而是一堆垃圾代码。😂\n\n07｜最后看看实际战绩\n\n土豆姐分享的团队数据（6 月至 10 月）：\n\n📊 月合并 PR：809 → 10,926\n📊 参与开发人数：15 → 227\n📊 个人月合并 PR：685 → 3,127\n📊 回滚率：约 1/200\n\n这才是 Agent 真正值得期待的方向：\n\n不是让 AI 帮你多写几行代码，而是让 AI 接管一整套工作流程。\n\n建议先收藏这 7 个仓库，按照分工、验证、规则、自动化的顺序搭建。\n\n先把质量控制做好，再让 Agent 通宵替你干活！🔥\n\n原帖完整配置：\n↗ http://x.com/0xCodez/status\n🔗 http://github.com/poteto/brainma…",
+    "conversationId": "2137916304212574469",
+    "lang": "zh",
+    "metrics": {
+      "likes": 3168,
+      "retweets": 413,
+      "replies": 125,
+      "quotes": 24,
+      "bookmarks": 4887,
+      "views": 265298
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/3GuvurBPEW",
+        "expandedUrl": "http://github.com/poteto/noodle",
+        "displayUrl": "github.com/poteto/noodle"
+      },
+      {
+        "shortUrl": "https://t.co/ONfJVQOBbE",
+        "expandedUrl": "http://github.com/cursor/plugins",
+        "displayUrl": "github.com/cursor/plugins"
+      },
+      {
+        "shortUrl": "https://t.co/Z4sMUovCwO",
+        "expandedUrl": "http://github.com/poteto/how",
+        "displayUrl": "github.com/poteto/how"
+      },
+      {
+        "shortUrl": "https://t.co/E9jt0c3sSC",
+        "expandedUrl": "http://github.com/poteto/verific",
+        "displayUrl": "github.com/poteto/verific"
+      },
+      {
+        "shortUrl": "https://t.co/MqatuOzpZb",
+        "expandedUrl": "http://github.com/microsoft/play",
+        "displayUrl": "github.com/microsoft/play"
+      },
+      {
+        "shortUrl": "https://t.co/cYQc9NJT19",
+        "expandedUrl": "http://github.com/antithesishq/b",
+        "displayUrl": "github.com/antithesishq/b"
+      },
+      {
+        "shortUrl": "https://t.co/E3rIaSn64U",
+        "expandedUrl": "http://github.com/poteto/brainma",
+        "displayUrl": "github.com/poteto/brainma"
+      },
+      {
+        "shortUrl": "https://t.co/7g44maCbUP",
+        "expandedUrl": "http://x.com/0xCodez/status",
+        "displayUrl": "x.com/0xCodez/status"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2137916224462065664/vid/avc1/1920x1200/az7WyN-R1nzau8_j.mp4?tag=29",
+        "width": 1920,
+        "height": 1200
+      }
+    ],
+    "fetchedAt": 1798632275978
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2137968254476050476",
+      "url": "https://x.com/yunchanyq6/status/2137968254476050476",
+      "authorId": "2060749577075245056",
+      "authorHandle": "yunchanyq6",
+      "authorName": "Ying Chang",
+      "authorFollowersCount": 2821,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:45:28.000Z",
+      "text": "@libhhv @poteto 我们普通人的额度够这么玩吗？",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 17,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 8631
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138139612568809810",
+      "url": "https://x.com/der589405466982/status/2138139612568809810",
+      "authorId": "1740042827105771520",
+      "authorHandle": "der589405466982",
+      "authorName": "der隆道",
+      "authorFollowersCount": 754,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T05:06:23.000Z",
+      "text": "@libhhv @poteto “无证不合”换到内容运营也一样。我让 Muse 每天跑 20 条，发布前加合规预检，发布后日报逐条核对分发；少任何一头，自动化只是把风险放大，还放大得特别稳定。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 2931
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138242886781296851",
+      "url": "https://x.com/AnnieOuAnnie/status/2138242886781296851",
+      "authorId": "2110413728193941504",
+      "authorHandle": "AnnieOuAnnie",
+      "authorName": "AnnieOu",
+      "authorFollowersCount": 2413,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T11:56:45.000Z",
+      "text": "@libhhv @poteto 普通人抄这套最容易翻车的地方是直接上多Agent。土豆姐自己直播都说了，单次都还没让AI做对，上自动化只会通宵生产一仓库垃圾。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 21
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138214911251747085",
+      "url": "https://x.com/RayM8366/status/2138214911251747085",
+      "authorId": "1883538162590552064",
+      "authorHandle": "RayM8366",
+      "authorName": "Ray",
+      "authorFollowersCount": 1205,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T10:05:35.000Z",
+      "text": "@libhhv @poteto 土豆姐真是神啊，这下可以好好压榨AI了😮",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 191
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138116960361841058",
+      "url": "https://x.com/bazhendoufu2333/status/2138116960361841058",
+      "authorId": "1822106453441912832",
+      "authorHandle": "bazhendoufu2333",
+      "authorName": "ahr996",
+      "authorFollowersCount": 64,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T03:36:22.000Z",
+      "text": "@libhhv @poteto 这帖最值钱的不是 10,926 这个数字，是那个只验收、不干活的主管 Bot。\n\n产量指标可以刷：PR 拆得更碎，数字立刻好看。验收权刷不了——什么算做完、什么必须打回、错误怎么变成规则，这三件事定下来，通宵干活的 Agent 才不是批量造返工。\n\nAI 换掉的不是干活的人，是没有验收权的人。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 2251
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138036575640646072",
+      "url": "https://x.com/tarkelix/status/2138036575640646072",
+      "authorId": "1807788813550538752",
+      "authorHandle": "tarkelix",
+      "authorName": "老K",
+      "authorFollowersCount": 22,
+      "authorVerified": true,
+      "createdAt": "2026-12-29T22:16:57.000Z",
+      "text": "@libhhv @poteto 拿帖里两行数除了一下。要是个人和团队算的是同一批仓库，这个变化挺有意思。\n\n6 月，她一个人占了约 85%（685 / 809）。\n10 月，她个人合并量涨到原来的 4.6 倍，占比却降到 29%（3127 / 10926）。\n\n我最想看她怎么把活儿分出去的。哪一件事以前非得她点头，后来她睡着了也能过？",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5183
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138133900652392751",
+      "url": "https://x.com/Wynona_2000/status/2138133900652392751",
+      "authorId": "1938263133220708352",
+      "authorHandle": "Wynona_2000",
+      "authorName": "Wynona",
+      "authorFollowersCount": 1349,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T04:43:41.000Z",
+      "text": "@libhhv @poteto 这种视频到底咋做的",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 693
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138216005415629049",
+      "url": "https://x.com/universe2048/status/2138216005415629049",
+      "authorId": "238905071",
+      "authorHandle": "universe2048",
+      "authorName": "理性边疆 | Rational Frontier",
+      "authorFollowersCount": 378,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T10:09:56.000Z",
+      "text": "@libhhv @poteto 这个工作流没有无限token没意义。。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 234
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138186654598979653",
+      "url": "https://x.com/Semonstan/status/2138186654598979653",
+      "authorId": "2129901201160634368",
+      "authorHandle": "Semonstan",
+      "authorName": "Semonstan",
+      "authorFollowersCount": 1352,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T08:13:18.000Z",
+      "text": "@libhhv @poteto PR 从809涨到10926这个数字最说明问题：瓶颈早就不是“写代码”，而是验收和合并。软件工厂真正值钱的不是让 Agent 多干活，是让它干错了能被自动拦下、能回滚，不然通宵跑的只是一堆待返工的债。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 451
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138147673601667358",
+      "url": "https://x.com/isnotho/status/2138147673601667358",
+      "authorId": "807780750988673024",
+      "authorHandle": "isnotho",
+      "authorName": "Ho.",
+      "authorFollowersCount": 99,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T05:38:24.000Z",
+      "text": "@libhhv @poteto 7个仓库，我刚攒了8个，凑齐了",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1360
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://video.twimg.com/tweet_video/Haw5-HcbkAEtrNu.mp4",
+          "altText": "Ai Coding GIF by Meebits",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138211658724196656",
+      "url": "https://x.com/yufu_gu/status/2138211658724196656",
+      "authorId": "1552849478134415360",
+      "authorHandle": "yufu_gu",
+      "authorName": "老古董 Geoff",
+      "authorFollowersCount": 4794,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T09:52:40.000Z",
+      "text": "@libhhv @poteto 回滚率约1/200这个数据挺有参考价值。如果再补上缺陷率和每个有效PR的Token成本，就能更清楚地判断产量提升到底值不值。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 261
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    },
+    {
+      "id": "2138177987472400560",
+      "url": "https://x.com/Kamilteme/status/2138177987472400560",
+      "authorId": "2120775376553324544",
+      "authorHandle": "Kamilteme",
+      "authorName": "Kami日记",
+      "authorFollowersCount": 261,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T07:38:52.000Z",
+      "text": "@libhhv @poteto PR 数量是产能指标，不是价值指标。真正值得抄的是把需求澄清、独立验证、回滚和清理都产品化；如果 1/200 的回滚率经得起统计，那它的含金量远高于 10,926 这个数字。别只复刻「一个主管 + 多个 Bot」的架构，先把验收标准和停止条件写清楚。",
+      "conversationId": "2137916304212574469",
+      "inReplyToId": "2137916304212574469",
+      "inReplyToHandle": "libhhv",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 499
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798632275978
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2137916304212574469",
+      "role": "op",
+      "author": "@libhhv",
+      "authorHandle": "libhhv",
+      "authorName": "急急国王",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T14:19:02.000Z",
+      "url": "https://x.com/libhhv/status/2137916304212574469",
+      "text": "卧槽！！土豆姐（@poteto）居然把她通宵跑「软件工厂」的完整配置公开了！🤯\n\n整整 7 个步骤，附带 7 个开源仓库，连 Agent 怎么分工、怎么验收、怎么防止反复犯错，全都给你拆明白了！\n\n最夸张的是她们团队的数据：\n\n📈 6 月到 10 月，月合并 PR 从 809 涨到 10,926！\n📈 参与开发人数从 15 人涨到 227 人！\n📈 土豆姐个人一个月合并 3,127 个 PR，回滚率约 1/200！\n\n这套玩法的核心就一句话：\n\n别让 Agent 只会写代码，要让它们组成一支能自主运转的软件团队！\n\n01｜先找到真正的瓶颈\n\n很多时候，慢的根本不是 Agent，而是人类：\n\n▪️ 需求每天重复解释。\n▪️ PR 堆积，审核不过来。\n▪️ Agent 说改好了，实际按钮根本点不动。\n▪️ 电脑一关，所有任务全部停摆。\n\n02｜搭建组织架构：一个主管 + 多个专职 Bot\n\n不要让一个 Agent 包办所有工作。\n\n土豆姐的做法是：\n一个不写代码的主管 Bot 负责派活，其他 Bot 分别负责用户反馈、开发、验证和清理。\n\n她的主管 Bot 叫 Matcha，只负责协调，不亲自写代码。\n\n想在终端复刻这套玩法：\n🔗 http://github.com/poteto/noodle\n\n03｜给 Agent 装上完整技能包\n\n这套工作流的核心技能包：pstack，包含 60 个免费 Skill。\n\n🔗 http://github.com/cursor/plugins…\n\n优先安装三个：\n\n▪️ /setup-pstack：选择模型、设置预算。\n▪️ /poteto-mode：内置 22 套实战工作流。\n▪️ /make-bot-ui：制作带按钮的界面，随时唤醒 Bot。\n\n面对陌生的老代码，先用 how 搞清楚逻辑再修改：\n\n🔗 http://github.com/poteto/how\n\n04｜最重要的一步：验证！无证不合！\n\n很多人只关心 Agent 能不能写代码，却忽略了最重要的验收环节。\n\n土豆姐把工作流拆成五个状态：\n\n待规划 → 开发中 → 验证中 → 等待审批 → 已合并。\n\n这里才是 Token 消耗的大头。\n\n配套工具直接抄：\n\n▪️ Verific：列出用户在应用里能执行的操作。\n🔗 http://github.com/poteto/verific…\n\n▪️ Playwright：让 Agent 自动操作应用、录制视频。\n🔗 http://github.com/microsoft/play…\n\n▪️ Bombadil：专门负责找茬、破坏性测试。\n🔗 http://github.com/antithesishq/b…\n\n最后你不需要逐行检查代码，看一段操作录屏，就能直观判断功能是否正常。\n\n05｜把犯过的错变成永久规则\n\n土豆姐曾经踩过一个大坑：\n\n一个定时器的错误修复方案，5 周后竟然被 Agent 复制到了 183 个定时器里！\n\n原因很简单：代码库里留下什么，Agent 就可能继续模仿什么。\n\n她的解决方案：\n\n修复 Bug → 删除错误示例 → 写入规则 → 防止再次发生。\n\n团队的 Lint 规则从 7 条增加到 167 条，代码注释则从 65,824 条减少到 1,227 条。\n\n无法写成静态规则的经验，就交给 brainmaxxing：\n\n🔗 http://github.com/poteto/brainma…\n\n06｜开启夜班模式：睡觉也能让 Agent 干活\n\n土豆姐甚至公开了自己的夜间任务指令：\n\n\"/poteto-mode i'm going to bed. land the stack even if ci flakes. i want everything merged by morning.\"\n\n翻译一下：\n\n我要睡觉了，继续处理这批任务，即使 CI 偶尔失败，也要尽可能在早上之前完成合并。\n\n但前提是必须设置安全边界：\n\n🔒 登录和支付功能必须经过人工批准。\n🔒 一个 Bug 只允许提交一个 PR。\n🔒 没有录屏验证，绝对不能合并。\n\n千万别跳过前面的验证和规则建设，直接让 Agent 通宵写代码。\n\n否则第二天醒来，迎接你的可能不是成果，而是一堆垃圾代码。😂\n\n07｜最后看看实际战绩\n\n土豆姐分享的团队数据（6 月至 10 月）：\n\n📊 月合并 PR：809 → 10,926\n📊 参与开发人数：15 → 227\n📊 个人月合并 PR：685 → 3,127\n📊 回滚率：约 1/200\n\n这才是 Agent 真正值得期待的方向：\n\n不是让 AI 帮你多写几行代码，而是让 AI 接管一整套工作流程。\n\n建议先收藏这 7 个仓库，按照分工、验证、规则、自动化的顺序搭建。\n\n先把质量控制做好，再让 Agent 通宵替你干活！🔥\n\n原帖完整配置：\n↗ http://x.com/0xCodez/status\n🔗 http://github.com/poteto/brainma…",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/3GuvurBPEW",
+          "expandedUrl": "http://github.com/poteto/noodle",
+          "displayUrl": "github.com/poteto/noodle"
+        },
+        {
+          "shortUrl": "https://t.co/ONfJVQOBbE",
+          "expandedUrl": "http://github.com/cursor/plugins",
+          "displayUrl": "github.com/cursor/plugins"
+        },
+        {
+          "shortUrl": "https://t.co/Z4sMUovCwO",
+          "expandedUrl": "http://github.com/poteto/how",
+          "displayUrl": "github.com/poteto/how"
+        },
+        {
+          "shortUrl": "https://t.co/E9jt0c3sSC",
+          "expandedUrl": "http://github.com/poteto/verific",
+          "displayUrl": "github.com/poteto/verific"
+        },
+        {
+          "shortUrl": "https://t.co/MqatuOzpZb",
+          "expandedUrl": "http://github.com/microsoft/play",
+          "displayUrl": "github.com/microsoft/play"
+        },
+        {
+          "shortUrl": "https://t.co/cYQc9NJT19",
+          "expandedUrl": "http://github.com/antithesishq/b",
+          "displayUrl": "github.com/antithesishq/b"
+        },
+        {
+          "shortUrl": "https://t.co/E3rIaSn64U",
+          "expandedUrl": "http://github.com/poteto/brainma",
+          "displayUrl": "github.com/poteto/brainma"
+        },
+        {
+          "shortUrl": "https://t.co/7g44maCbUP",
+          "expandedUrl": "http://x.com/0xCodez/status",
+          "displayUrl": "x.com/0xCodez/status"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137916224462065664/vid/avc1/1920x1200/az7WyN-R1nzau8_j.mp4?tag=29",
+          "width": 1920,
+          "height": 1200
+        }
+      ],
+      "metrics": {
+        "likes": 3168,
+        "retweets": 413,
+        "replies": 125,
+        "quotes": 24,
+        "bookmarks": 4887,
+        "views": 265298
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2137968254476050476",
+      "role": "reply",
+      "author": "@yunchanyq6",
+      "authorHandle": "yunchanyq6",
+      "authorName": "Ying Chang",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T17:45:28.000Z",
+      "url": "https://x.com/yunchanyq6/status/2137968254476050476",
+      "text": "@libhhv @poteto 我们普通人的额度够这么玩吗？",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 17,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 8631
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138139612568809810",
+      "role": "reply",
+      "author": "@der589405466982",
+      "authorHandle": "der589405466982",
+      "authorName": "der隆道",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T05:06:23.000Z",
+      "url": "https://x.com/der589405466982/status/2138139612568809810",
+      "text": "@libhhv @poteto “无证不合”换到内容运营也一样。我让 Muse 每天跑 20 条，发布前加合规预检，发布后日报逐条核对分发；少任何一头，自动化只是把风险放大，还放大得特别稳定。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 2931
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138116960361841058",
+      "role": "reply",
+      "author": "@bazhendoufu2333",
+      "authorHandle": "bazhendoufu2333",
+      "authorName": "ahr996",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T03:36:22.000Z",
+      "url": "https://x.com/bazhendoufu2333/status/2138116960361841058",
+      "text": "@libhhv @poteto 这帖最值钱的不是 10,926 这个数字，是那个只验收、不干活的主管 Bot。\n\n产量指标可以刷：PR 拆得更碎，数字立刻好看。验收权刷不了——什么算做完、什么必须打回、错误怎么变成规则，这三件事定下来，通宵干活的 Agent 才不是批量造返工。\n\nAI 换掉的不是干活的人，是没有验收权的人。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 2251
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2138036575640646072",
+      "role": "reply",
+      "author": "@tarkelix",
+      "authorHandle": "tarkelix",
+      "authorName": "老K",
+      "authorVerified": true,
+      "createdAt": "2026-12-29T22:16:57.000Z",
+      "url": "https://x.com/tarkelix/status/2138036575640646072",
+      "text": "@libhhv @poteto 拿帖里两行数除了一下。要是个人和团队算的是同一批仓库，这个变化挺有意思。\n\n6 月，她一个人占了约 85%（685 / 809）。\n10 月，她个人合并量涨到原来的 4.6 倍，占比却降到 29%（3127 / 10926）。\n\n我最想看她怎么把活儿分出去的。哪一件事以前非得她点头，后来她睡着了也能过？",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 5183
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2138242886781296851",
+      "role": "reply",
+      "author": "@AnnieOuAnnie",
+      "authorHandle": "AnnieOuAnnie",
+      "authorName": "AnnieOu",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T11:56:45.000Z",
+      "url": "https://x.com/AnnieOuAnnie/status/2138242886781296851",
+      "text": "@libhhv @poteto 普通人抄这套最容易翻车的地方是直接上多Agent。土豆姐自己直播都说了，单次都还没让AI做对，上自动化只会通宵生产一仓库垃圾。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 21
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2138214911251747085",
+      "role": "reply",
+      "author": "@RayM8366",
+      "authorHandle": "RayM8366",
+      "authorName": "Ray",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T10:05:35.000Z",
+      "url": "https://x.com/RayM8366/status/2138214911251747085",
+      "text": "@libhhv @poteto 土豆姐真是神啊，这下可以好好压榨AI了😮",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 191
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2138133900652392751",
+      "role": "reply",
+      "author": "@Wynona_2000",
+      "authorHandle": "Wynona_2000",
+      "authorName": "Wynona",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T04:43:41.000Z",
+      "url": "https://x.com/Wynona_2000/status/2138133900652392751",
+      "text": "@libhhv @poteto 这种视频到底咋做的",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 693
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2138216005415629049",
+      "role": "reply",
+      "author": "@universe2048",
+      "authorHandle": "universe2048",
+      "authorName": "理性边疆 | Rational Frontier",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T10:09:56.000Z",
+      "url": "https://x.com/universe2048/status/2138216005415629049",
+      "text": "@libhhv @poteto 这个工作流没有无限token没意义。。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 234
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2138186654598979653",
+      "role": "reply",
+      "author": "@Semonstan",
+      "authorHandle": "Semonstan",
+      "authorName": "Semonstan",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T08:13:18.000Z",
+      "url": "https://x.com/Semonstan/status/2138186654598979653",
+      "text": "@libhhv @poteto PR 从809涨到10926这个数字最说明问题：瓶颈早就不是“写代码”，而是验收和合并。软件工厂真正值钱的不是让 Agent 多干活，是让它干错了能被自动拦下、能回滚，不然通宵跑的只是一堆待返工的债。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 451
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2138147673601667358",
+      "role": "reply",
+      "author": "@isnotho",
+      "authorHandle": "isnotho",
+      "authorName": "Ho.",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T05:38:24.000Z",
+      "url": "https://x.com/isnotho/status/2138147673601667358",
+      "text": "@libhhv @poteto 7个仓库，我刚攒了8个，凑齐了",
+      "urls": [],
+      "media": [
+        {
+          "type": "animated_gif",
+          "url": "https://video.twimg.com/tweet_video/Haw5-HcbkAEtrNu.mp4",
+          "altText": "Ai Coding GIF by Meebits",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1360
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2138211658724196656",
+      "role": "reply",
+      "author": "@yufu_gu",
+      "authorHandle": "yufu_gu",
+      "authorName": "老古董 Geoff",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T09:52:40.000Z",
+      "url": "https://x.com/yufu_gu/status/2138211658724196656",
+      "text": "@libhhv @poteto 回滚率约1/200这个数据挺有参考价值。如果再补上缺陷率和每个有效PR的Token成本，就能更清楚地判断产量提升到底值不值。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 261
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2138177987472400560",
+      "role": "reply",
+      "author": "@Kamilteme",
+      "authorHandle": "Kamilteme",
+      "authorName": "Kami日记",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T07:38:52.000Z",
+      "url": "https://x.com/Kamilteme/status/2138177987472400560",
+      "text": "@libhhv @poteto PR 数量是产能指标，不是价值指标。真正值得抄的是把需求澄清、独立验证、回滚和清理都产品化；如果 1/200 的回滚率经得起统计，那它的含金量远高于 10,926 这个数字。别只复刻「一个主管 + 多个 Bot」的架构，先把验收标准和停止条件写清楚。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 499
+      },
+      "inReplyToId": "2137916304212574469",
+      "indentation": 0
+    }
+  ]
+}
