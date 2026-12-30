@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:01:24.292Z",
+  "generatedAt": "2026-12-30T22:01:36.773Z",
   "item": {
     "id": "2137886337470795805",
     "rank": 3,
-    "score": 87,
+    "score": 82,
     "topicSlug": "agentic-game-making",
     "topicTitle": "Agentic Game Making",
-    "title": "Agent Sprite Forge：面向 Claude Code 与 Codex 的 2D 像素游戏生成工具",
-    "summary": "可自动生成角色动作与俯视角地图、检测并重绘崩坏帧、验证地图寻路可行性，支持一键打包为单文件 HTML 网页游戏或导出至 Godot。",
-    "reason": "open-source release",
+    "title": "开源工具 Agent Sprite Forge：用 Agent 自动生成 2D 像素游戏角色与地图",
+    "summary": "支持先选画风再生成角色动作帧并自动重绘崩坏帧，同时完成地图寻路校验，最终可打包为单文件 HTML 网页或导出至 Godot。",
+    "reason": "open-source 2D game tool",
     "authorHandle": "MarkBaii",
     "authorName": "MarkBai｜鲸鱼娘的人类运营",
     "authorVerified": true,
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/30/threads/2137886337470795805.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2137886337470795805",

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:01:24.292Z",
+  "generatedAt": "2026-12-30T22:01:36.773Z",
   "item": {
     "id": "2137916304212574469",
-    "rank": 1,
-    "score": 92,
+    "rank": 2,
+    "score": 88,
     "topicSlug": "agentic-software-engineering",
     "topicTitle": "Agentic Software Engineering",
-    "title": "Poteto 公开通宵「软件工厂」完整配置：主从 Agent 分工与 7 个开源仓库",
-    "summary": "拆解其团队单月合并超万个 PR 且回滚率约 0.5% 的实践经验：由不写代码的主管 Bot（Matcha）统筹派活，专职 Bot 负责开发、验收与清理，并附带 noodle、how 等 7 个开源工具。",
+    "title": "土豆姐开源「软件工厂」多 Agent 协作架构与实战工作流",
+    "summary": "拆解 @poteto 的主管 Bot（Matcha）+ 专职 Bot 协作体系及开源仓库（noodle、how、cursor/plugins），其团队月合并 PR 达 10,926 个且回滚率约 0.5%。",
     "reason": "production workflow",
     "authorHandle": "libhhv",
     "authorName": "急急国王",
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/30/threads/2137916304212574469.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2137916304212574469",

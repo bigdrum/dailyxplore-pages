@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T22:01:36.773Z",
+  "item": {
+    "id": "2138214011451662427",
+    "rank": 2,
+    "score": 86,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "Basefount previews Keyframe Mimic for one-pass video-to-3D animation via Codex & MCP",
+    "summary": "Combining deterministic hardcoding with an AI skill via Animcraft MCP, the upcoming tool turns reference videos into retargeted 3D game animations in one pass while cutting token usage.",
+    "reason": "3D animation MCP tool",
+    "authorHandle": "Basefount",
+    "authorName": "Basefount",
+    "authorVerified": false,
+    "authorFollowersCount": 1153,
+    "createdAt": "2026-12-30T10:02:01.000Z",
+    "xUrl": "https://x.com/Basefount/status/2138214011451662427",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 366,
+      "retweets": 31,
+      "replies": 4,
+      "quotes": 8,
+      "bookmarks": 634,
+      "views": 28078
+    },
+    "numPosts": 4,
+    "repliesCount": 3,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/30/threads/2138214011451662427.json",
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
+  },
+  "focalPost": {
+    "id": "2138214011451662427",
+    "url": "https://x.com/Basefount/status/2138214011451662427",
+    "authorId": "233588096",
+    "authorHandle": "Basefount",
+    "authorName": "Basefount",
+    "authorFollowersCount": 1153,
+    "authorVerified": false,
+    "createdAt": "2026-12-30T10:02:01.000Z",
+    "text": "Turn any video into 3D game animations in one pass! 🚀\n\nPowered by Codex & Animcraft MCP, \"Keyframe Mimic\" drops Jan 13. Hardcoding + AI Skill = 1-pass results, huge token savings, & effortless retargeting. ⚡\n\n#UE5  #3Danimation  #gamedev  #MCP",
+    "conversationId": "2138214011451662427",
+    "lang": "en",
+    "metrics": {
+      "likes": 366,
+      "retweets": 31,
+      "replies": 4,
+      "quotes": 8,
+      "bookmarks": 634,
+      "views": 28078
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138207130087755776/vid/avc1/960x720/ez4QMZCPLnYCdr7Y.mp4?tag=14",
+        "width": 1920,
+        "height": 1440
+      }
+    ],
+    "fetchedAt": 1798668173269
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138300338180685830",
+      "url": "https://x.com/artist_ankit_/status/2138300338180685830",
+      "authorId": "4708962625",
+      "authorHandle": "artist_ankit_",
+      "authorName": "Artist Ankit",
+      "authorFollowersCount": 81,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T15:45:02.000Z",
+      "text": "@Basefount Thief",
+      "conversationId": "2138214011451662427",
+      "inReplyToId": "2138214011451662427",
+      "inReplyToHandle": "Basefount",
+      "lang": "en",
+      "metrics": {
+        "likes": 8,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1031
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798668173269
+    },
+    {
+      "id": "2138378499857756234",
+      "url": "https://x.com/Redgumstudios26/status/2138378499857756234",
+      "authorId": "2118936877638270976",
+      "authorHandle": "Redgumstudios26",
+      "authorName": "Red gum studios",
+      "authorFollowersCount": 4,
+      "authorVerified": false,
+      "createdAt": "2026-12-30T20:55:38.000Z",
+      "text": "@Basefount That brilliant!!! How clean is the retargeting on stylised characters with weird proportions haha?",
+      "conversationId": "2138214011451662427",
+      "inReplyToId": "2138214011451662427",
+      "inReplyToHandle": "Basefount",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 154
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798668173269
+    },
+    {
+      "id": "2138258490032529598",
+      "url": "https://x.com/JEVOGATO/status/2138258490032529598",
+      "authorId": "857420606396022785",
+      "authorHandle": "JEVOGATO",
+      "authorName": "JEVO",
+      "authorFollowersCount": 134,
+      "authorVerified": false,
+      "createdAt": "2026-12-30T12:58:45.000Z",
+      "text": "@Basefount That video you copied is a reel for games. This is just straight  out theft",
+      "conversationId": "2138214011451662427",
+      "inReplyToId": "2138214011451662427",
+      "inReplyToHandle": "Basefount",
+      "lang": "en",
+      "metrics": {
+        "likes": 32,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1744
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798668173269
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138214011451662427",
+      "role": "op",
+      "author": "@Basefount",
+      "authorHandle": "Basefount",
+      "authorName": "Basefount",
+      "authorVerified": false,
+      "createdAt": "2026-12-30T10:02:01.000Z",
+      "url": "https://x.com/Basefount/status/2138214011451662427",
+      "text": "Turn any video into 3D game animations in one pass! 🚀\n\nPowered by Codex & Animcraft MCP, \"Keyframe Mimic\" drops Jan 13. Hardcoding + AI Skill = 1-pass results, huge token savings, & effortless retargeting. ⚡\n\n#UE5  #3Danimation  #gamedev  #MCP",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138207130087755776/vid/avc1/960x720/ez4QMZCPLnYCdr7Y.mp4?tag=14",
+          "width": 1920,
+          "height": 1440
+        }
+      ],
+      "metrics": {
+        "likes": 366,
+        "retweets": 31,
+        "replies": 4,
+        "quotes": 8,
+        "bookmarks": 634,
+        "views": 28078
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138258490032529598",
+      "role": "reply",
+      "author": "@JEVOGATO",
+      "authorHandle": "JEVOGATO",
+      "authorName": "JEVO",
+      "authorVerified": false,
+      "createdAt": "2026-12-30T12:58:45.000Z",
+      "url": "https://x.com/JEVOGATO/status/2138258490032529598",
+      "text": "@Basefount That video you copied is a reel for games. This is just straight  out theft",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 32,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1744
+      },
+      "inReplyToId": "2138214011451662427",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138300338180685830",
+      "role": "reply",
+      "author": "@artist_ankit_",
+      "authorHandle": "artist_ankit_",
+      "authorName": "Artist Ankit",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T15:45:02.000Z",
+      "url": "https://x.com/artist_ankit_/status/2138300338180685830",
+      "text": "@Basefount Thief",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 8,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 1031
+      },
+      "inReplyToId": "2138214011451662427",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138378499857756234",
+      "role": "reply",
+      "author": "@Redgumstudios26",
+      "authorHandle": "Redgumstudios26",
+      "authorName": "Red gum studios",
+      "authorVerified": false,
+      "createdAt": "2026-12-30T20:55:38.000Z",
+      "url": "https://x.com/Redgumstudios26/status/2138378499857756234",
+      "text": "@Basefount That brilliant!!! How clean is the retargeting on stylised characters with weird proportions haha?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 154
+      },
+      "inReplyToId": "2138214011451662427",
+      "indentation": 0
+    }
+  ]
+}
