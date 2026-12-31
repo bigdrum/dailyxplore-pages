@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T18:47:16.133Z",
+  "generatedAt": "2026-12-31T22:01:24.294Z",
   "item": {
     "id": "2138387154896335219",
     "rank": 5,
-    "score": 75,
+    "score": 76,
     "topicSlug": "agentic-game-making",
     "topicTitle": "Agentic Game Making",
-    "title": "awesome-gamedev-agent-skills：覆盖 12 种引擎的 82 项 AI 游戏开发技能包",
-    "summary": "集成建模、物理碰撞、NPC 寻路到自动试玩的全流程技能，支持 Claude Code、Codex 与 Cursor，3.0 版本新增可自主迭代打磨玩法的 Game Loop 模式。",
-    "reason": "open-source agent skills",
+    "title": "awesome-gamedev-agent-skills 3.0 新增 Game Loop，支持 AI 自动试玩迭代",
+    "summary": "项目打包 82 项游戏开发技能覆盖 12 种引擎，3.0 版本引入可配置迭代上限的 Game Loop，让编程 Agent 自动完成开发、试玩测试与优化。",
+    "reason": "open-source release",
     "authorHandle": "Linwzot",
     "authorName": "搬砖阿灿",
     "authorVerified": true,
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/31/threads/2138387154896335219.json",
-    "firstSeenRun": "13:47",
-    "lastUpdatedRun": "13:47"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138387154896335219",

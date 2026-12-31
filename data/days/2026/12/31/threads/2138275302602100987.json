@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T22:01:24.294Z",
+  "item": {
+    "id": "2138275302602100987",
+    "rank": 1,
+    "score": 90,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "Pure Zig/WASM 3D browser demo built with Codex, no Unreal or Three.js",
+    "summary": "Builder ported and extended a custom Zig/WASM 3D renderer in the browser using Codex, authoring models, textures, lighting, and movement without heavy engines.",
+    "reason": "first-hand builder demo",
+    "authorHandle": "grankovsky",
+    "authorName": "Vlad Grankovsky",
+    "authorVerified": true,
+    "authorFollowersCount": 162,
+    "createdAt": "2026-12-30T14:05:34.000Z",
+    "xUrl": "https://x.com/grankovsky/status/2138275302602100987",
+    "refUrl": "https://claudia.actor",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 105,
+      "retweets": 7,
+      "replies": 9,
+      "quotes": 4,
+      "bookmarks": 167,
+      "views": 11580
+    },
+    "numPosts": 14,
+    "repliesCount": 12,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2026/12/31/threads/2138275302602100987.json",
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
+  },
+  "focalPost": {
+    "id": "2138275302602100987",
+    "url": "https://x.com/grankovsky/status/2138275302602100987",
+    "authorId": "187465131",
+    "authorHandle": "grankovsky",
+    "authorName": "Vlad Grankovsky",
+    "authorFollowersCount": 162,
+    "authorVerified": true,
+    "createdAt": "2026-12-30T14:05:34.000Z",
+    "text": "Made Claudia run in the browser and open-source (thx Codex for a reset every day)\nNo Unreal, No ThreeJS, pure ZIG/WASM\nhttps://claudia.actor\n\nI extended the renderer by @ddalcu, created 3d models, textures, lights, movements. Character by @anabology",
+    "conversationId": "2138275302602100987",
+    "lang": "en",
+    "metrics": {
+      "likes": 105,
+      "retweets": 7,
+      "replies": 9,
+      "quotes": 4,
+      "bookmarks": 167,
+      "views": 11580
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/0jWa1bcTIW",
+        "expandedUrl": "https://claudia.actor",
+        "displayUrl": "claudia.actor"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138273426796052480/vid/avc1/2040x1674/gC9cDZJ1bfYiHwqK.mp4?tag=29",
+        "width": 2040,
+        "height": 1674
+      }
+    ],
+    "fetchedAt": 1798754540712
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2138376720084570296",
+      "url": "https://x.com/grankovsky/status/2138376720084570296",
+      "authorId": "187465131",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorFollowersCount": 162,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T20:48:33.000Z",
+      "text": "@ddalcu @anabology @claudia_popstar hours of model watching this type of content went into that work",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 661
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138376613507051520/vid/avc1/1512x1512/OM9v8ccm2Ygrp9i4.mp4?tag=29",
+          "width": 1512,
+          "height": 1512
+        }
+      ],
+      "fetchedAt": 1798754540713
+    }
+  ],
+  "replies": [
+    {
+      "id": "2138324472423940581",
+      "url": "https://x.com/neovyk/status/2138324472423940581",
+      "authorId": "2070924987272196096",
+      "authorHandle": "neovyk",
+      "authorName": "Vítor Oliveira",
+      "authorFollowersCount": 53,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T17:20:57.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar That's \"ugly\" Claudia 🤣",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 417
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138330194112881000",
+      "url": "https://x.com/grankovsky/status/2138330194112881000",
+      "authorId": "187465131",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorFollowersCount": 162,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T17:43:41.000Z",
+      "text": "@neovyk @ddalcu @anabology @claudia_popstar It's open source, make it better and open a PR 😉",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138324472423940581",
+      "inReplyToHandle": "neovyk",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 387
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138534601329090844",
+      "url": "https://x.com/elel0lele/status/2138534601329090844",
+      "authorId": "1098933531202351104",
+      "authorHandle": "elel0lele",
+      "authorName": "이원",
+      "authorFollowersCount": 7717,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T07:15:55.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar nice work- how did you manage the lip syncing part? i'm trying to - but it's really hard to get it done naturally",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 233
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138604391481413831",
+      "url": "https://x.com/grankovsky/status/2138604391481413831",
+      "authorId": "187465131",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorFollowersCount": 162,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:53:14.000Z",
+      "text": "@elel0lele @ddalcu @anabology @claudia_popstar Motion capture from muse video 2 😂 but I have a lipsync model too https://research.callable.com.ai/lipsync/",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138534601329090844",
+      "inReplyToHandle": "elel0lele",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 145
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/zCqCPyOi2U",
+          "expandedUrl": "https://research.callable.com.ai/lipsync/",
+          "displayUrl": "research.callable.com.ai/lipsync/"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138542998032179665",
+      "url": "https://x.com/moltyndev/status/2138542998032179665",
+      "authorId": "2074736350809759744",
+      "authorHandle": "moltyndev",
+      "authorName": "Andrew",
+      "authorFollowersCount": 301,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T07:49:17.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar This is not working as intended",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 148
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138603794791288913",
+      "url": "https://x.com/grankovsky/status/2138603794791288913",
+      "authorId": "187465131",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorFollowersCount": 162,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:50:52.000Z",
+      "text": "@moltyndev @ddalcu @anabology @claudia_popstar What's your device? It may be lower quality on older devices",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138542998032179665",
+      "inReplyToHandle": "moltyndev",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 75
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138482492667551919",
+      "url": "https://x.com/Hotfix92/status/2138482492667551919",
+      "authorId": "2113433813493682176",
+      "authorHandle": "Hotfix92",
+      "authorName": "H07F1X",
+      "authorFollowersCount": 13,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T03:48:51.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar is this for porn?",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 207
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138483360666206314",
+      "url": "https://x.com/grankovsky/status/2138483360666206314",
+      "authorId": "187465131",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorFollowersCount": 162,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T03:52:18.000Z",
+      "text": "@Hotfix92 @ddalcu @anabology @claudia_popstar no but feel free to fork it (pun intended)",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138482492667551919",
+      "inReplyToHandle": "Hotfix92",
+      "lang": "en",
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 194
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138630239504785415",
+      "url": "https://x.com/marcos_mola0/status/2138630239504785415",
+      "authorId": "2129250187637870592",
+      "authorHandle": "marcos_mola0",
+      "authorName": "marcos",
+      "authorFollowersCount": 9,
+      "authorVerified": false,
+      "createdAt": "2026-12-31T13:35:57.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar How do i undress her?",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 64
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138638266165571877",
+      "url": "https://x.com/grankovsky/status/2138638266165571877",
+      "authorId": "187465131",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorFollowersCount": 162,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:07:51.000Z",
+      "text": "@marcos_mola0 @ddalcu @anabology @claudia_popstar git clone https://github.com/hidoba/claudia.actor\ncd https://claudia.actor\ncodex \"undress her\"",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138630239504785415",
+      "inReplyToHandle": "marcos_mola0",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 62
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/qlsRAqwB8k",
+          "expandedUrl": "https://github.com/hidoba/claudia.actor",
+          "displayUrl": "github.com/hidoba/claudia…"
+        },
+        {
+          "shortUrl": "https://t.co/0jWa1bdryu",
+          "expandedUrl": "https://claudia.actor",
+          "displayUrl": "claudia.actor"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138591002105618462",
+      "url": "https://x.com/Lunnexex/status/2138591002105618462",
+      "authorId": "1571743337526214657",
+      "authorHandle": "Lunnexex",
+      "authorName": "Lunnexx",
+      "authorFollowersCount": 1465,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:00:02.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar I’d marry her in a heartbeat.",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 49
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    },
+    {
+      "id": "2138496772452536583",
+      "url": "https://x.com/rezmeram/status/2138496772452536583",
+      "authorId": "2163791168",
+      "authorHandle": "rezmeram",
+      "authorName": "RameshR",
+      "authorFollowersCount": 1260,
+      "authorVerified": false,
+      "createdAt": "2026-12-31T04:45:36.000Z",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar I see you implemented 'the Joker' mode too, scary...",
+      "conversationId": "2138275302602100987",
+      "inReplyToId": "2138275302602100987",
+      "inReplyToHandle": "grankovsky",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 158
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754540713
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138275302602100987",
+      "role": "op",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T14:05:34.000Z",
+      "url": "https://x.com/grankovsky/status/2138275302602100987",
+      "text": "Made Claudia run in the browser and open-source (thx Codex for a reset every day)\nNo Unreal, No ThreeJS, pure ZIG/WASM\nhttps://claudia.actor\n\nI extended the renderer by @ddalcu, created 3d models, textures, lights, movements. Character by @anabology",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/0jWa1bcTIW",
+          "expandedUrl": "https://claudia.actor",
+          "displayUrl": "claudia.actor"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138273426796052480/vid/avc1/2040x1674/gC9cDZJ1bfYiHwqK.mp4?tag=29",
+          "width": 2040,
+          "height": 1674
+        }
+      ],
+      "metrics": {
+        "likes": 105,
+        "retweets": 7,
+        "replies": 9,
+        "quotes": 4,
+        "bookmarks": 167,
+        "views": 11580
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138376720084570296",
+      "role": "self_thread",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T20:48:33.000Z",
+      "url": "https://x.com/grankovsky/status/2138376720084570296",
+      "text": "@ddalcu @anabology @claudia_popstar hours of model watching this type of content went into that work",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138376613507051520/vid/avc1/1512x1512/OM9v8ccm2Ygrp9i4.mp4?tag=29",
+          "width": 1512,
+          "height": 1512
+        }
+      ],
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 661
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138534601329090844",
+      "role": "reply",
+      "author": "@elel0lele",
+      "authorHandle": "elel0lele",
+      "authorName": "이원",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T07:15:55.000Z",
+      "url": "https://x.com/elel0lele/status/2138534601329090844",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar nice work- how did you manage the lip syncing part? i'm trying to - but it's really hard to get it done naturally",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 233
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138604391481413831",
+      "role": "reply",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:53:14.000Z",
+      "url": "https://x.com/grankovsky/status/2138604391481413831",
+      "text": "@elel0lele @ddalcu @anabology @claudia_popstar Motion capture from muse video 2 😂 but I have a lipsync model too https://research.callable.com.ai/lipsync/",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/zCqCPyOi2U",
+          "expandedUrl": "https://research.callable.com.ai/lipsync/",
+          "displayUrl": "research.callable.com.ai/lipsync/"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 145
+      },
+      "inReplyToId": "2138534601329090844",
+      "indentation": 1
+    },
+    {
+      "index": 4,
+      "id": "2138324472423940581",
+      "role": "reply",
+      "author": "@neovyk",
+      "authorHandle": "neovyk",
+      "authorName": "Vítor Oliveira",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T17:20:57.000Z",
+      "url": "https://x.com/neovyk/status/2138324472423940581",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar That's \"ugly\" Claudia 🤣",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 417
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2138330194112881000",
+      "role": "reply",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T17:43:41.000Z",
+      "url": "https://x.com/grankovsky/status/2138330194112881000",
+      "text": "@neovyk @ddalcu @anabology @claudia_popstar It's open source, make it better and open a PR 😉",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 387
+      },
+      "inReplyToId": "2138324472423940581",
+      "indentation": 1
+    },
+    {
+      "index": 6,
+      "id": "2138542998032179665",
+      "role": "reply",
+      "author": "@moltyndev",
+      "authorHandle": "moltyndev",
+      "authorName": "Andrew",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T07:49:17.000Z",
+      "url": "https://x.com/moltyndev/status/2138542998032179665",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar This is not working as intended",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 148
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2138603794791288913",
+      "role": "reply",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:50:52.000Z",
+      "url": "https://x.com/grankovsky/status/2138603794791288913",
+      "text": "@moltyndev @ddalcu @anabology @claudia_popstar What's your device? It may be lower quality on older devices",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 75
+      },
+      "inReplyToId": "2138542998032179665",
+      "indentation": 1
+    },
+    {
+      "index": 8,
+      "id": "2138630239504785415",
+      "role": "reply",
+      "author": "@marcos_mola0",
+      "authorHandle": "marcos_mola0",
+      "authorName": "marcos",
+      "authorVerified": false,
+      "createdAt": "2026-12-31T13:35:57.000Z",
+      "url": "https://x.com/marcos_mola0/status/2138630239504785415",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar How do i undress her?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 64
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2138638266165571877",
+      "role": "reply",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:07:51.000Z",
+      "url": "https://x.com/grankovsky/status/2138638266165571877",
+      "text": "@marcos_mola0 @ddalcu @anabology @claudia_popstar git clone https://github.com/hidoba/claudia.actor\ncd https://claudia.actor\ncodex \"undress her\"",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/qlsRAqwB8k",
+          "expandedUrl": "https://github.com/hidoba/claudia.actor",
+          "displayUrl": "github.com/hidoba/claudia…"
+        },
+        {
+          "shortUrl": "https://t.co/0jWa1bdryu",
+          "expandedUrl": "https://claudia.actor",
+          "displayUrl": "claudia.actor"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 62
+      },
+      "inReplyToId": "2138630239504785415",
+      "indentation": 1
+    },
+    {
+      "index": 10,
+      "id": "2138482492667551919",
+      "role": "reply",
+      "author": "@Hotfix92",
+      "authorHandle": "Hotfix92",
+      "authorName": "H07F1X",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T03:48:51.000Z",
+      "url": "https://x.com/Hotfix92/status/2138482492667551919",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar is this for porn?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 207
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 11,
+      "id": "2138483360666206314",
+      "role": "reply",
+      "author": "@grankovsky",
+      "authorHandle": "grankovsky",
+      "authorName": "Vlad Grankovsky",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T03:52:18.000Z",
+      "url": "https://x.com/grankovsky/status/2138483360666206314",
+      "text": "@Hotfix92 @ddalcu @anabology @claudia_popstar no but feel free to fork it (pun intended)",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 194
+      },
+      "inReplyToId": "2138482492667551919",
+      "indentation": 1
+    },
+    {
+      "index": 12,
+      "id": "2138591002105618462",
+      "role": "reply",
+      "author": "@Lunnexex",
+      "authorHandle": "Lunnexex",
+      "authorName": "Lunnexx",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:00:02.000Z",
+      "url": "https://x.com/Lunnexex/status/2138591002105618462",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar I’d marry her in a heartbeat.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 49
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    },
+    {
+      "index": 13,
+      "id": "2138496772452536583",
+      "role": "reply",
+      "author": "@rezmeram",
+      "authorHandle": "rezmeram",
+      "authorName": "RameshR",
+      "authorVerified": false,
+      "createdAt": "2026-12-31T04:45:36.000Z",
+      "url": "https://x.com/rezmeram/status/2138496772452536583",
+      "text": "@grankovsky @ddalcu @anabology @claudia_popstar I see you implemented 'the Joker' mode too, scary...",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 158
+      },
+      "inReplyToId": "2138275302602100987",
+      "indentation": 0
+    }
+  ]
+}

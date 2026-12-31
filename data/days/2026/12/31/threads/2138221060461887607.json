@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T18:47:16.133Z",
+  "generatedAt": "2026-12-31T22:01:24.294Z",
   "item": {
     "id": "2138221060461887607",
-    "rank": 5,
-    "score": 80,
+    "rank": 3,
+    "score": 85,
     "topicSlug": "agentic-software-engineering",
     "topicTitle": "Agentic Software Engineering",
-    "title": "AWS Open-Sources AI-DLC Workflow Engine for Coding Agents",
-    "summary": "MIT-0 native binary (awslabs/aidlc-workflows) that adds upfront architecture clarification and stage approval gates to Claude Code, Codex CLI, Cursor, and opencode.",
+    "title": "AWS open-sources AI-DLC, a gated workflow engine for coding agents",
+    "summary": "MIT-0 native binary (7.5K+ stars) for Claude Code, Codex, and Cursor that selects workflows from prompts, asks upfront architecture questions, and pauses at approval gates.",
     "reason": "open-source release",
     "authorHandle": "suraj_sharma14",
     "authorName": "Suraj Sharma",
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/31/threads/2138221060461887607.json",
-    "firstSeenRun": "13:47",
-    "lastUpdatedRun": "13:47"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138221060461887607",

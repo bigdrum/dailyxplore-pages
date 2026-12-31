@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T18:47:16.133Z",
+  "generatedAt": "2026-12-31T22:01:24.294Z",
   "item": {
     "id": "2138359839491580193",
-    "rank": 1,
-    "score": 88,
+    "rank": 3,
+    "score": 82,
     "topicSlug": "agentic-game-making",
     "topicTitle": "Agentic Game Making",
-    "title": "Multi-agent MCP workflow for 3D game assets across Three.js, Unity, and Unreal",
-    "summary": "Details an MCP pipeline connecting Tripo for 3D models, ElevenLabs for audio, and Blender for cleanup to eliminate manual asset prep and elevate AI-built games beyond cheap mobile aesthetics.",
+    "title": "Multi-agent MCP game pipeline: Tripo 3D, ElevenLabs audio, and Blender cleanup",
+    "summary": "Details an MCP-connected workflow that separates character, prop, environment, and audio generation across Three.js, Unity, Godot, and Unreal.",
     "reason": "production workflow",
     "authorHandle": "TokenGremlin",
     "authorName": "Token Gremlin",
@@ -31,8 +31,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2026/12/31/threads/2138359839491580193.json",
-    "firstSeenRun": "13:47",
-    "lastUpdatedRun": "13:47"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138359839491580193",

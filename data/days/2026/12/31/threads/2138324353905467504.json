@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T22:01:24.294Z",
+  "item": {
+    "id": "2138324353905467504",
+    "rank": 1,
+    "score": 76,
+    "topicSlug": "agentic-trading",
+    "topicTitle": "Agentic Trading",
+    "title": "开源项目 wall-street-skills：为 Claude Code 与 Codex 提供 100 项本地 Python 量化技能",
+    "summary": "该项目提供纯 Python 本地运行的量化研究（防泄漏回测、Rank IC）、交易执行（VWAP、订单簿扫描）及风控等 100 项技能，零外部依赖并支持一键集成至 Claude Code 或 Codex。",
+    "reason": "open-source release",
+    "authorHandle": "mr_mofun",
+    "authorName": "牧枫",
+    "authorVerified": true,
+    "authorFollowersCount": 2150,
+    "createdAt": "2026-12-30T17:20:28.000Z",
+    "xUrl": "https://x.com/mr_mofun/status/2138324353905467504",
+    "refUrl": "https://github.com/nekt0/wall-street-skills",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 21,
+      "retweets": 3,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 28,
+      "views": 1606
+    },
+    "numPosts": 2,
+    "repliesCount": 1,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/31/threads/2138324353905467504.json",
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
+  },
+  "focalPost": {
+    "id": "2138324353905467504",
+    "url": "https://x.com/mr_mofun/status/2138324353905467504",
+    "authorId": "1113918642",
+    "authorHandle": "mr_mofun",
+    "authorName": "牧枫",
+    "authorFollowersCount": 2150,
+    "authorVerified": true,
+    "createdAt": "2026-12-30T17:20:28.000Z",
+    "text": "一整套开源的100个华尔街技能：让Claude Code和Codex变成本地量化分析师！全部用纯Python本地运行，零API Key、零外部依赖，完全免费。\n\n仓库地址：http://github.com/nekt0/wall-street-skills\n\n📊覆盖8大领域：\n\n1. 量化研究（20）\n- 回测防泄漏、Rank IC等。\n\n2. 交易执行（15）\n- VWAP、实现短缺、订单簿扫描。\n\n3. 财务分析（15）\n- EPS桥接、盈利质量。\n\n4. 投资银行（10）\n- 并购稀释、DCF估值。\n\n5. 风险管理（10）\n- 压力测试、预期短缺。\n\n6. 组合管理（10）\n- 风险贡献、再平衡。\n\n7. 加密研究（10）\n- 资金费率、代币解锁。\n\n8. 市场情报（10）\n- 财报差异、SEC事实提取。\n\n使用方式：\n\n支持一键安装到Claude Code或Codex项目：\n\npython http://wss.py install claude --all --project ../my-project\n\n所有计算在本地完成，适合回测策略、估值公司、压力测试投资组合。无需联网、无需数据订阅。",
+    "conversationId": "2138324353905467504",
+    "lang": "zh",
+    "metrics": {
+      "likes": 21,
+      "retweets": 3,
+      "replies": 3,
+      "quotes": 0,
+      "bookmarks": 28,
+      "views": 1606
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/0hZixa134q",
+        "expandedUrl": "https://github.com/nekt0/wall-street-skills",
+        "displayUrl": "github.com/nekt0/wall-str…"
+      },
+      {
+        "shortUrl": "https://t.co/pVkVSE2yUb",
+        "expandedUrl": "http://github.com/nekt0/wall-street-skills",
+        "displayUrl": "github.com/nekt0/wall-str…"
+      },
+      {
+        "shortUrl": "https://t.co/XNrHYUfLxL",
+        "expandedUrl": "http://wss.py",
+        "displayUrl": "wss.py"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138324255251292160/vid/avc1/1440x1920/MQcUu1dJ4Y4mYXWI.mp4?tag=29",
+        "width": 1440,
+        "height": 1920
+      }
+    ],
+    "fetchedAt": 1798754787226
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138579159446405362",
+      "url": "https://x.com/ajs6888/status/2138579159446405362",
+      "authorId": "1518315606830829568",
+      "authorHandle": "ajs6888",
+      "authorName": "安叫兽|Bird🕊️ 🔶 BNB",
+      "authorFollowersCount": 16404,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T10:12:59.000Z",
+      "text": "@mr_mofun 100个技能看着挺全，先看看回测防泄漏做得怎么样。",
+      "conversationId": "2138324353905467504",
+      "inReplyToId": "2138324353905467504",
+      "inReplyToHandle": "mr_mofun",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798754787226
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138324353905467504",
+      "role": "op",
+      "author": "@mr_mofun",
+      "authorHandle": "mr_mofun",
+      "authorName": "牧枫",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T17:20:28.000Z",
+      "url": "https://x.com/mr_mofun/status/2138324353905467504",
+      "text": "一整套开源的100个华尔街技能：让Claude Code和Codex变成本地量化分析师！全部用纯Python本地运行，零API Key、零外部依赖，完全免费。\n\n仓库地址：http://github.com/nekt0/wall-street-skills\n\n📊覆盖8大领域：\n\n1. 量化研究（20）\n- 回测防泄漏、Rank IC等。\n\n2. 交易执行（15）\n- VWAP、实现短缺、订单簿扫描。\n\n3. 财务分析（15）\n- EPS桥接、盈利质量。\n\n4. 投资银行（10）\n- 并购稀释、DCF估值。\n\n5. 风险管理（10）\n- 压力测试、预期短缺。\n\n6. 组合管理（10）\n- 风险贡献、再平衡。\n\n7. 加密研究（10）\n- 资金费率、代币解锁。\n\n8. 市场情报（10）\n- 财报差异、SEC事实提取。\n\n使用方式：\n\n支持一键安装到Claude Code或Codex项目：\n\npython http://wss.py install claude --all --project ../my-project\n\n所有计算在本地完成，适合回测策略、估值公司、压力测试投资组合。无需联网、无需数据订阅。",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/0hZixa134q",
+          "expandedUrl": "https://github.com/nekt0/wall-street-skills",
+          "displayUrl": "github.com/nekt0/wall-str…"
+        },
+        {
+          "shortUrl": "https://t.co/pVkVSE2yUb",
+          "expandedUrl": "http://github.com/nekt0/wall-street-skills",
+          "displayUrl": "github.com/nekt0/wall-str…"
+        },
+        {
+          "shortUrl": "https://t.co/XNrHYUfLxL",
+          "expandedUrl": "http://wss.py",
+          "displayUrl": "wss.py"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138324255251292160/vid/avc1/1440x1920/MQcUu1dJ4Y4mYXWI.mp4?tag=29",
+          "width": 1440,
+          "height": 1920
+        }
+      ],
+      "metrics": {
+        "likes": 21,
+        "retweets": 3,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 28,
+        "views": 1606
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138579159446405362",
+      "role": "reply",
+      "author": "@ajs6888",
+      "authorHandle": "ajs6888",
+      "authorName": "安叫兽|Bird🕊️ 🔶 BNB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T10:12:59.000Z",
+      "url": "https://x.com/ajs6888/status/2138579159446405362",
+      "text": "@mr_mofun 100个技能看着挺全，先看看回测防泄漏做得怎么样。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "inReplyToId": "2138324353905467504",
+      "indentation": 0
+    }
+  ]
+}
