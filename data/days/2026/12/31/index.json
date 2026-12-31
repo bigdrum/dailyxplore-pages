@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T12:00:24.289Z",
+  "runs": [
+    "07:00"
+  ],
+  "topics": [
+    {
+      "slug": "agentic-game-making",
+      "title": "Agentic Game Making",
+      "shortTitle": "Game Making",
+      "description": "AI agents building playable games, 3D engines, shaders, assets, and autonomous game-dev workflows (EN + 中文).",
+      "curatorProvider": "agy:gemini-4-hydrogen-medium",
+      "candidateCount": 0,
+      "items": []
+    },
+    {
+      "slug": "agentic-software-engineering",
+      "title": "Agentic Software Engineering",
+      "shortTitle": "Software Eng",
+      "description": "Coding agents, harnesses, MCP/skills, subagent workflows, benchmarks, and lessons from shipping software with AI agents (EN + 中文).",
+      "curatorProvider": "agy:gemini-4-hydrogen-medium",
+      "candidateCount": 0,
+      "items": []
+    },
+    {
+      "slug": "agentic-trading",
+      "title": "Agentic Trading",
+      "shortTitle": "Trading",
+      "description": "Autonomous trading agents, LLM quant research, Polymarket/crypto/equities bots, backtesting, and market-microstructure experiments (EN + 中文).",
+      "curatorProvider": "agy:gemini-4-hydrogen-medium",
+      "candidateCount": 0,
+      "items": []
+    }
+  ]
+}
