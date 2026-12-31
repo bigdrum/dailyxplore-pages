@@ -598,6 +598,10 @@ a:hover {
   background: #000;
 }
 
+.media-grid video {
+  object-fit: contain;
+}
+
 .post-footer {
   display: flex;
   align-items: center;
