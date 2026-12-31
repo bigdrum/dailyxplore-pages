@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T18:47:16.133Z",
+  "item": {
+    "id": "2138592997424116115",
+    "rank": 3,
+    "score": 85,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Neural Swarms: MIT-Licensed Multi-Agent Harness for Coding CLIs",
+    "summary": "Open-source YAML-driven swarm harness orchestrating Claude Code, Codex, AGY, and Pi across existing coding subscriptions to compose custom multi-agent architectures.",
+    "reason": "open-source release",
+    "authorHandle": "neural_avb",
+    "authorName": "AVB",
+    "authorVerified": true,
+    "authorFollowersCount": 16018,
+    "createdAt": "2026-12-31T11:07:58.000Z",
+    "xUrl": "https://x.com/neural_avb/status/2138592997424116115",
+    "refUrl": "https://avbiswas.github.io/neural-swarms/",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 280,
+      "retweets": 18,
+      "replies": 74,
+      "quotes": 6,
+      "bookmarks": 354,
+      "views": 11772
+    },
+    "numPosts": 19,
+    "repliesCount": 12,
+    "selfThreadCount": 6,
+    "threadPath": "data/days/2026/12/31/threads/2138592997424116115.json",
+    "firstSeenRun": "13:47",
+    "lastUpdatedRun": "13:47"
+  },
+  "focalPost": {
+    "id": "2138592997424116115",
+    "url": "https://x.com/neural_avb/status/2138592997424116115",
+    "authorId": "1754194661084983296",
+    "authorHandle": "neural_avb",
+    "authorName": "AVB",
+    "authorFollowersCount": 16018,
+    "authorVerified": true,
+    "createdAt": "2026-12-31T11:07:58.000Z",
+    "text": "I built this swarm harness that lets you orchestrate swarms between Claude Code, Codex, AGY, Pi, or any agent harness. Open source & MIT.\n\nhttps://t.co/IRvvlCvbxn\n\nWorks using coding subs you already pay for so its pretty cheap\n\nYou can design ANY multi-agent arch by generating a YAML (details below)",
+    "conversationId": "2138592997424116115",
+    "lang": "en",
+    "metrics": {
+      "likes": 280,
+      "retweets": 18,
+      "replies": 74,
+      "quotes": 6,
+      "bookmarks": 354,
+      "views": 11772
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/aRwyZs3RU2",
+        "expandedUrl": "https://avbiswas.github.io/neural-swarms/",
+        "displayUrl": "avbiswas.github.io/neural-swarms/"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138588010186960896/vid/avc1/2506x1364/8qcjljQjtTQGTu8f.mp4?tag=29",
+        "width": 2506,
+        "height": 1364
+      }
+    ],
+    "fetchedAt": 1798743105482
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2138593000317993334",
+      "url": "https://x.com/neural_avb/status/2138593000317993334",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:07:59.000Z",
+      "text": "Most swarm tools lock you into one provider, one topology (usually isolated subagents under a lead), or $500+ API bills.\n\nIn neural-swarms, one YAML file can be used to define the entire team:\n\n  • Lead + workers\n  • Message board (channels, threads, mentions)\n  • Pipelines\n  • Walled teams vs singles\n  • Dynamic spawning",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 7,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 798
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha3LcHKasAA6XW2.jpg",
+          "width": 2470,
+          "height": 1310
+        }
+      ],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138593004860612825",
+      "url": "https://x.com/neural_avb/status/2138593004860612825",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:00.000Z",
+      "text": "Agents already have access to communication tools (sending 1-1 messages, and posting on message boards). The YAML can configure which agent has access to messaging/posting on which channels.\n\nCommunication + Sandbox + Goals is 90% of swarm orchestration",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138593000317993334",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 370
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha3MKzWa4AAw2ut.jpg",
+          "width": 2463,
+          "height": 1335
+        }
+      ],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138593007662469416",
+      "url": "https://x.com/neural_avb/status/2138593007662469416",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:00.000Z",
+      "text": "Cool thing #1 : Observability\n\nEvery swarm experiment starts up a live dashboard where you can see exactly what is being built - how agents communicate etc. An external coding agent can launch, monitor, and steer them for you.",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138593004860612825",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 257
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138591519091384320/vid/avc1/2480x1340/DWHEecHoZ8w8EhqE.mp4?tag=29",
+          "width": 2480,
+          "height": 1340
+        }
+      ],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138593010019615139",
+      "url": "https://x.com/neural_avb/status/2138593010019615139",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:01.000Z",
+      "text": "Cool thing #2: Custom environments\n\nYou can also give swarms their own world including any view to render and watch them live.\n\nAsk a coding agent write a tiny Python MCP server for the rules + a plain view.html for the UI, and the dashboard streams it live with full replay.\n\nhttps://x.com/neural_avb/status/2135309278064087209?Yg=nz622kxxKOfvxAJnAsE&s=20",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138593007662469416",
+      "inReplyToHandle": "neural_avb",
+      "quotedPostId": "2135309278064087209",
+      "quotedPost": {
+        "id": "2135309278064087209",
+        "url": "https://x.com/neural_avb/status/2135309278064087209",
+        "authorId": "1754194661084983296",
+        "authorHandle": "neural_avb",
+        "authorName": "AVB",
+        "authorFollowersCount": 16018,
+        "authorVerified": true,
+        "createdAt": "2026-12-22T09:39:38.000Z",
+        "text": "I am working on an amazing open source swarm library!\n\nHere I let Neon, Astra, and Opus collaborate on a 4-panel comic strip, by drawing straight to canvas. (for some reason, Opus chose to draw Dario Amodei in the comic)\n\nThe library works like docker-compose - it can create any swarm architecture you want via a jsonl spec, and set up any kind of messaging and sandbox protocol. Also environment-specific tools, dashboards, and renderers so you run any expt and visualize it live.\n\nSupports openrouter, claude code cli, codex cli, agy cli as well as acp.\n\nhttps://github.com/avbiswas/neural-swarms",
+        "lang": "en",
+        "metrics": {
+          "likes": 74,
+          "retweets": 7,
+          "replies": 21,
+          "quotes": 2,
+          "bookmarks": 0,
+          "views": 4602
+        },
+        "urls": [
+          {
+            "shortUrl": "https://t.co/NthhYFmP7c",
+            "expandedUrl": "https://github.com/avbiswas/neural-swarms",
+            "displayUrl": "github.com/avbiswas/neura…"
+          }
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135308896051036160/vid/avc1/1920x1180/-HXSoJ1wEQe5lA7h.mp4?tag=29",
+            "width": 1920,
+            "height": 1180
+          }
+        ],
+        "fetchedAt": 1798743105482
+      },
+      "lang": "en",
+      "metrics": {
+        "likes": 5,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 234
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Si3ADSXm3y",
+          "expandedUrl": "https://x.com/neural_avb/status/2135309278064087209?Yg=nz622kxxKOfvxAJnAsE&s=20",
+          "displayUrl": "x.com/neural_avb/sta…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138593012561354791",
+      "url": "https://x.com/neural_avb/status/2138593012561354791",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:01.000Z",
+      "text": "Cool thing #3: Live steering, resume ability, and postmortem\n\nYou can send messages externally yourself (or via another \"god\" agent) while the swarm runs, plus you can interview individual agents after the full thing has finished. This is great for alignment research as well.\n\nhttps://blog.neuralavb.com/opus-in-a-swarm/",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138593010019615139",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 5,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 315
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/WqLbxYnRK5",
+          "expandedUrl": "https://blog.neuralavb.com/opus-in-a-swarm/",
+          "displayUrl": "blog.neuralavb.com/opus-in-a-swar…"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha3OmT9bgAAqz52.jpg",
+          "width": 1229,
+          "height": 1276
+        }
+      ],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138593015577121253",
+      "url": "https://x.com/neural_avb/status/2138593015577121253",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:02.000Z",
+      "text": "Paste this into Claude Code, Codex, or Antigravity:\n\n\"\"\"Install neural-swarms for me:\n  https://t.co/NtBBJTpeam\"\"\"\n\nThen just prompt\n\"\"\"/neural-swarm-god <your task>.\"\"\"\n\nDefine any type of swarm you want in words, whatever provider you wish, or let your agent figure it out from your task description\n\nRepo (MIT): https://github.com/avbiswas/neural-swarms\nSite: https://avbiswas.github.io/neural-swarms/\nHow I built it: https://youtu.be/49z6LWc3BXc",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138593012561354791",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 281
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/DKYlRdnsFI",
+          "expandedUrl": "https://avbiswas.github.io/neural-swarms/install.md",
+          "displayUrl": "avbiswas.github.io/neural-swarms/…"
+        },
+        {
+          "shortUrl": "https://t.co/NthhYFmP7c",
+          "expandedUrl": "https://github.com/avbiswas/neural-swarms",
+          "displayUrl": "github.com/avbiswas/neura…"
+        },
+        {
+          "shortUrl": "https://t.co/IRvvlCvbxn",
+          "expandedUrl": "https://avbiswas.github.io/neural-swarms/",
+          "displayUrl": "avbiswas.github.io/neural-swarms/"
+        },
+        {
+          "shortUrl": "https://t.co/9GbQYVWVKM",
+          "expandedUrl": "https://youtu.be/49z6LWc3BXc",
+          "displayUrl": "youtu.be/49z6LWc3BXc"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798743105482
+    }
+  ],
+  "replies": [
+    {
+      "id": "2138635266369929394",
+      "url": "https://x.com/Meph0x/status/2138635266369929394",
+      "authorId": "1656848678177452047",
+      "authorHandle": "Meph0x",
+      "authorName": "Ayoush",
+      "authorFollowersCount": 139,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T13:55:56.000Z",
+      "text": "@neural_avb I write Elixir, so with anything like this the first thing I want to know is what happens when one of them dies. If a worker stops halfway, does the lead find out, or does it keep waiting for a message that's never coming?",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138637830369026361",
+      "url": "https://x.com/neural_avb/status/2138637830369026361",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:06:07.000Z",
+      "text": "Yeah when an agent directly messages another agent to do *some work* they can optionally pass a flag, example \"expect_reply=true\"\n\nIn the harness, every request is guaranteed one outcome:\n• the worker's reply\n• a failure notice if it crashes, times out, or hits its token cap mid-turn\n• a receipt if it ends its turn without answering\n\nIn any case, the sender agent gets notified when that process exits, including failures. Sender agents can also have loop/self-monitoring prompts to encourage them to proactively look for others.\n\nAs a task designer, you can also give certain agents the abiity to \"spawn\" new agents - so if the sender agents have it they can spawn it.\n\nSimulations can also be monitored by you or a long-running external AI agent (similar to a god), and it can respawn dead agents, increase token budget, or do anything via command line.",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138635266369929394",
+      "inReplyToHandle": "Meph0x",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 38
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138612343756173434",
+      "url": "https://x.com/uzzy_dev1/status/2138612343756173434",
+      "authorId": "2065830145114660865",
+      "authorHandle": "uzzy_dev1",
+      "authorName": "uzzy",
+      "authorFollowersCount": 1561,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T12:24:50.000Z",
+      "text": "@neural_avb claude code and codex in one group chat is lowkey scary",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138613140627800293",
+      "url": "https://x.com/neural_avb/status/2138613140627800293",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T12:28:00.000Z",
+      "text": "@uzzy_dev1 Throw in some neon and some opensource models in there too",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138612343756173434",
+      "inReplyToHandle": "uzzy_dev1",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 38
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138648524359352626",
+      "url": "https://x.com/andysmithai/status/2138648524359352626",
+      "authorId": "1971603881369944064",
+      "authorHandle": "andysmithai",
+      "authorName": "Andy Smith",
+      "authorFollowersCount": 83,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:48:37.000Z",
+      "text": "@neural_avb I need a team that improves itself by itself, not one I write myself",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 19
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138652504707788952",
+      "url": "https://x.com/neural_avb/status/2138652504707788952",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T15:04:26.000Z",
+      "text": "@andysmithai Yeah you can have a teammate thats only job is to distill memories/transcripts into skill files for other teammates. What you are asking for is a harness problem, not an orchestration problem (which this repo addresses)",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138648524359352626",
+      "inReplyToHandle": "andysmithai",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 23
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138595623335346338",
+      "url": "https://x.com/i_Am_Snow_Flake/status/2138595623335346338",
+      "authorId": "2409019536",
+      "authorHandle": "i_Am_Snow_Flake",
+      "authorName": "debugmodeon ",
+      "authorFollowersCount": 194,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:18:24.000Z",
+      "text": "@neural_avb ok running it on existing subs makes this way more tempting. how do the agents hand work to each other, just files?",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 77
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138597242978304197",
+      "url": "https://x.com/neural_avb/status/2138597242978304197",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:24:50.000Z",
+      "text": "@i_Am_Snow_Flake You can configure that. Send 1-1 dms, posting on group channels, and files are all allowed and configurable via a yaml file (including access policies that gate who can speak/post where)\n\nThe yaml can be configured by an agent (repo ships with a skill)",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138595623335346338",
+      "inReplyToHandle": "i_Am_Snow_Flake",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 75
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138596407263334845",
+      "url": "https://x.com/loopandbuild/status/2138596407263334845",
+      "authorId": "1916597810171932672",
+      "authorHandle": "loopandbuild",
+      "authorName": "Vinayak Paroonon Kooloth",
+      "authorFollowersCount": 65,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:21:31.000Z",
+      "text": "@neural_avb agent exit interviews sound so fun, congrats on shipping this",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 103
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138597408645013971",
+      "url": "https://x.com/neural_avb/status/2138597408645013971",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:25:30.000Z",
+      "text": "@loopandbuild That’s my favorite feature tbh coz it lets you reconstruct the context and probe why an agent took a specific decision!",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138596407263334845",
+      "inReplyToHandle": "loopandbuild",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 105
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138601179341017295",
+      "url": "https://x.com/Ethan__Fang/status/2138601179341017295",
+      "authorId": "1726222913509134336",
+      "authorHandle": "Ethan__Fang",
+      "authorName": "EthanFang",
+      "authorFollowersCount": 4263,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:40:29.000Z",
+      "text": "@neural_avb 蜂群编排有意思",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138592997424116115",
+      "inReplyToHandle": "neural_avb",
+      "lang": "ja",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 38
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    },
+    {
+      "id": "2138602274536685590",
+      "url": "https://x.com/neural_avb/status/2138602274536685590",
+      "authorId": "1754194661084983296",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorFollowersCount": 16018,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:44:50.000Z",
+      "text": "@Ethan__Fang Yep! Very fun too!",
+      "conversationId": "2138592997424116115",
+      "inReplyToId": "2138601179341017295",
+      "inReplyToHandle": "Ethan__Fang",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 40
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743105482
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138592997424116115",
+      "role": "op",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:07:58.000Z",
+      "url": "https://x.com/neural_avb/status/2138592997424116115",
+      "text": "I built this swarm harness that lets you orchestrate swarms between Claude Code, Codex, AGY, Pi, or any agent harness. Open source & MIT.\n\nhttps://t.co/IRvvlCvbxn\n\nWorks using coding subs you already pay for so its pretty cheap\n\nYou can design ANY multi-agent arch by generating a YAML (details below)",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/aRwyZs3RU2",
+          "expandedUrl": "https://avbiswas.github.io/neural-swarms/",
+          "displayUrl": "avbiswas.github.io/neural-swarms/"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138588010186960896/vid/avc1/2506x1364/8qcjljQjtTQGTu8f.mp4?tag=29",
+          "width": 2506,
+          "height": 1364
+        }
+      ],
+      "metrics": {
+        "likes": 280,
+        "retweets": 18,
+        "replies": 74,
+        "quotes": 6,
+        "bookmarks": 354,
+        "views": 11772
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138593000317993334",
+      "role": "self_thread",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:07:59.000Z",
+      "url": "https://x.com/neural_avb/status/2138593000317993334",
+      "text": "Most swarm tools lock you into one provider, one topology (usually isolated subagents under a lead), or $500+ API bills.\n\nIn neural-swarms, one YAML file can be used to define the entire team:\n\n  • Lead + workers\n  • Message board (channels, threads, mentions)\n  • Pipelines\n  • Walled teams vs singles\n  • Dynamic spawning",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha3LcHKasAA6XW2.jpg",
+          "width": 2470,
+          "height": 1310
+        }
+      ],
+      "metrics": {
+        "likes": 7,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 798
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138593004860612825",
+      "role": "self_thread",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:00.000Z",
+      "url": "https://x.com/neural_avb/status/2138593004860612825",
+      "text": "Agents already have access to communication tools (sending 1-1 messages, and posting on message boards). The YAML can configure which agent has access to messaging/posting on which channels.\n\nCommunication + Sandbox + Goals is 90% of swarm orchestration",
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha3MKzWa4AAw2ut.jpg",
+          "width": 2463,
+          "height": 1335
+        }
+      ],
+      "metrics": {
+        "likes": 4,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 370
+      },
+      "inReplyToId": "2138593000317993334",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138593007662469416",
+      "role": "self_thread",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:00.000Z",
+      "url": "https://x.com/neural_avb/status/2138593007662469416",
+      "text": "Cool thing #1 : Observability\n\nEvery swarm experiment starts up a live dashboard where you can see exactly what is being built - how agents communicate etc. An external coding agent can launch, monitor, and steer them for you.",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138591519091384320/vid/avc1/2480x1340/DWHEecHoZ8w8EhqE.mp4?tag=29",
+          "width": 2480,
+          "height": 1340
+        }
+      ],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 257
+      },
+      "inReplyToId": "2138593004860612825",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2138593010019615139",
+      "role": "self_thread",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:01.000Z",
+      "url": "https://x.com/neural_avb/status/2138593010019615139",
+      "text": "Cool thing #2: Custom environments\n\nYou can also give swarms their own world including any view to render and watch them live.\n\nAsk a coding agent write a tiny Python MCP server for the rules + a plain view.html for the UI, and the dashboard streams it live with full replay.\n\nhttps://x.com/neural_avb/status/2135309278064087209?Yg=nz622kxxKOfvxAJnAsE&s=20",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Si3ADSXm3y",
+          "expandedUrl": "https://x.com/neural_avb/status/2135309278064087209?Yg=nz622kxxKOfvxAJnAsE&s=20",
+          "displayUrl": "x.com/neural_avb/sta…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2135309278064087209",
+        "url": "https://x.com/neural_avb/status/2135309278064087209",
+        "authorHandle": "neural_avb",
+        "authorName": "AVB",
+        "createdAt": "2026-12-22T09:39:38.000Z",
+        "text": "I am working on an amazing open source swarm library!\n\nHere I let Neon, Astra, and Opus collaborate on a 4-panel comic strip, by drawing straight to canvas. (for some reason, Opus chose to draw Dario Amodei in the comic)\n\nThe library works like docker-compose - it can create any swarm architecture you want via a jsonl spec, and set up any kind of messaging and sandbox protocol. Also environment-specific tools, dashboards, and renderers so you run any expt and visualize it live.\n\nSupports openrouter, claude code cli, codex cli, agy cli as well as acp.\n\nhttps://github.com/avbiswas/neural-swarms",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135308896051036160/vid/avc1/1920x1180/-HXSoJ1wEQe5lA7h.mp4?tag=29",
+            "width": 1920,
+            "height": 1180
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 5,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 234
+      },
+      "inReplyToId": "2138593007662469416",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2138593012561354791",
+      "role": "self_thread",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:01.000Z",
+      "url": "https://x.com/neural_avb/status/2138593012561354791",
+      "text": "Cool thing #3: Live steering, resume ability, and postmortem\n\nYou can send messages externally yourself (or via another \"god\" agent) while the swarm runs, plus you can interview individual agents after the full thing has finished. This is great for alignment research as well.\n\nhttps://blog.neuralavb.com/opus-in-a-swarm/",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/WqLbxYnRK5",
+          "expandedUrl": "https://blog.neuralavb.com/opus-in-a-swarm/",
+          "displayUrl": "blog.neuralavb.com/opus-in-a-swar…"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha3OmT9bgAAqz52.jpg",
+          "width": 1229,
+          "height": 1276
+        }
+      ],
+      "metrics": {
+        "likes": 5,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 315
+      },
+      "inReplyToId": "2138593010019615139",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2138593015577121253",
+      "role": "self_thread",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:08:02.000Z",
+      "url": "https://x.com/neural_avb/status/2138593015577121253",
+      "text": "Paste this into Claude Code, Codex, or Antigravity:\n\n\"\"\"Install neural-swarms for me:\n  https://t.co/NtBBJTpeam\"\"\"\n\nThen just prompt\n\"\"\"/neural-swarm-god <your task>.\"\"\"\n\nDefine any type of swarm you want in words, whatever provider you wish, or let your agent figure it out from your task description\n\nRepo (MIT): https://github.com/avbiswas/neural-swarms\nSite: https://avbiswas.github.io/neural-swarms/\nHow I built it: https://youtu.be/49z6LWc3BXc",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/DKYlRdnsFI",
+          "expandedUrl": "https://avbiswas.github.io/neural-swarms/install.md",
+          "displayUrl": "avbiswas.github.io/neural-swarms/…"
+        },
+        {
+          "shortUrl": "https://t.co/NthhYFmP7c",
+          "expandedUrl": "https://github.com/avbiswas/neural-swarms",
+          "displayUrl": "github.com/avbiswas/neura…"
+        },
+        {
+          "shortUrl": "https://t.co/IRvvlCvbxn",
+          "expandedUrl": "https://avbiswas.github.io/neural-swarms/",
+          "displayUrl": "avbiswas.github.io/neural-swarms/"
+        },
+        {
+          "shortUrl": "https://t.co/9GbQYVWVKM",
+          "expandedUrl": "https://youtu.be/49z6LWc3BXc",
+          "displayUrl": "youtu.be/49z6LWc3BXc"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 3,
+        "views": 281
+      },
+      "inReplyToId": "2138593012561354791",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2138635266369929394",
+      "role": "reply",
+      "author": "@Meph0x",
+      "authorHandle": "Meph0x",
+      "authorName": "Ayoush",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T13:55:56.000Z",
+      "url": "https://x.com/Meph0x/status/2138635266369929394",
+      "text": "@neural_avb I write Elixir, so with anything like this the first thing I want to know is what happens when one of them dies. If a worker stops halfway, does the lead find out, or does it keep waiting for a message that's never coming?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2138637830369026361",
+      "role": "reply",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:06:07.000Z",
+      "url": "https://x.com/neural_avb/status/2138637830369026361",
+      "text": "Yeah when an agent directly messages another agent to do *some work* they can optionally pass a flag, example \"expect_reply=true\"\n\nIn the harness, every request is guaranteed one outcome:\n• the worker's reply\n• a failure notice if it crashes, times out, or hits its token cap mid-turn\n• a receipt if it ends its turn without answering\n\nIn any case, the sender agent gets notified when that process exits, including failures. Sender agents can also have loop/self-monitoring prompts to encourage them to proactively look for others.\n\nAs a task designer, you can also give certain agents the abiity to \"spawn\" new agents - so if the sender agents have it they can spawn it.\n\nSimulations can also be monitored by you or a long-running external AI agent (similar to a god), and it can respawn dead agents, increase token budget, or do anything via command line.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 38
+      },
+      "inReplyToId": "2138635266369929394",
+      "indentation": 1
+    },
+    {
+      "index": 9,
+      "id": "2138595623335346338",
+      "role": "reply",
+      "author": "@i_Am_Snow_Flake",
+      "authorHandle": "i_Am_Snow_Flake",
+      "authorName": "debugmodeon ",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:18:24.000Z",
+      "url": "https://x.com/i_Am_Snow_Flake/status/2138595623335346338",
+      "text": "@neural_avb ok running it on existing subs makes this way more tempting. how do the agents hand work to each other, just files?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 77
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 10,
+      "id": "2138597242978304197",
+      "role": "reply",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:24:50.000Z",
+      "url": "https://x.com/neural_avb/status/2138597242978304197",
+      "text": "@i_Am_Snow_Flake You can configure that. Send 1-1 dms, posting on group channels, and files are all allowed and configurable via a yaml file (including access policies that gate who can speak/post where)\n\nThe yaml can be configured by an agent (repo ships with a skill)",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 75
+      },
+      "inReplyToId": "2138595623335346338",
+      "indentation": 1
+    },
+    {
+      "index": 11,
+      "id": "2138596407263334845",
+      "role": "reply",
+      "author": "@loopandbuild",
+      "authorHandle": "loopandbuild",
+      "authorName": "Vinayak Paroonon Kooloth",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:21:31.000Z",
+      "url": "https://x.com/loopandbuild/status/2138596407263334845",
+      "text": "@neural_avb agent exit interviews sound so fun, congrats on shipping this",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 103
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 12,
+      "id": "2138597408645013971",
+      "role": "reply",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:25:30.000Z",
+      "url": "https://x.com/neural_avb/status/2138597408645013971",
+      "text": "@loopandbuild That’s my favorite feature tbh coz it lets you reconstruct the context and probe why an agent took a specific decision!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 105
+      },
+      "inReplyToId": "2138596407263334845",
+      "indentation": 1
+    },
+    {
+      "index": 13,
+      "id": "2138612343756173434",
+      "role": "reply",
+      "author": "@uzzy_dev1",
+      "authorHandle": "uzzy_dev1",
+      "authorName": "uzzy",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T12:24:50.000Z",
+      "url": "https://x.com/uzzy_dev1/status/2138612343756173434",
+      "text": "@neural_avb claude code and codex in one group chat is lowkey scary",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 28
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 14,
+      "id": "2138613140627800293",
+      "role": "reply",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T12:28:00.000Z",
+      "url": "https://x.com/neural_avb/status/2138613140627800293",
+      "text": "@uzzy_dev1 Throw in some neon and some opensource models in there too",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 38
+      },
+      "inReplyToId": "2138612343756173434",
+      "indentation": 1
+    },
+    {
+      "index": 15,
+      "id": "2138648524359352626",
+      "role": "reply",
+      "author": "@andysmithai",
+      "authorHandle": "andysmithai",
+      "authorName": "Andy Smith",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:48:37.000Z",
+      "url": "https://x.com/andysmithai/status/2138648524359352626",
+      "text": "@neural_avb I need a team that improves itself by itself, not one I write myself",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 19
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 16,
+      "id": "2138652504707788952",
+      "role": "reply",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T15:04:26.000Z",
+      "url": "https://x.com/neural_avb/status/2138652504707788952",
+      "text": "@andysmithai Yeah you can have a teammate thats only job is to distill memories/transcripts into skill files for other teammates. What you are asking for is a harness problem, not an orchestration problem (which this repo addresses)",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 23
+      },
+      "inReplyToId": "2138648524359352626",
+      "indentation": 1
+    },
+    {
+      "index": 17,
+      "id": "2138601179341017295",
+      "role": "reply",
+      "author": "@Ethan__Fang",
+      "authorHandle": "Ethan__Fang",
+      "authorName": "EthanFang",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:40:29.000Z",
+      "url": "https://x.com/Ethan__Fang/status/2138601179341017295",
+      "text": "@neural_avb 蜂群编排有意思",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 38
+      },
+      "inReplyToId": "2138592997424116115",
+      "indentation": 0
+    },
+    {
+      "index": 18,
+      "id": "2138602274536685590",
+      "role": "reply",
+      "author": "@neural_avb",
+      "authorHandle": "neural_avb",
+      "authorName": "AVB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T11:44:50.000Z",
+      "url": "https://x.com/neural_avb/status/2138602274536685590",
+      "text": "@Ethan__Fang Yep! Very fun too!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 40
+      },
+      "inReplyToId": "2138601179341017295",
+      "indentation": 1
+    }
+  ]
+}

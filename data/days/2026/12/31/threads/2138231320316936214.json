@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T18:47:16.133Z",
+  "item": {
+    "id": "2138231320316936214",
+    "rank": 4,
+    "score": 83,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Letta 多智能体协作架构解析：vLLM 优化实验中的调度性能对比",
+    "summary": "基于 8 张 B300 上 6 小时优化 vLLM 的实验，对比不同多智能体调度架构的效果：主控派单提升解码速度 12.6%，而主控写脚本并行调度可提升 32.8%。",
+    "reason": "architecture benchmark",
+    "authorHandle": "Gmine_Real",
+    "authorName": "Yan✨",
+    "authorVerified": true,
+    "authorFollowersCount": 35,
+    "createdAt": "2026-12-30T11:10:47.000Z",
+    "xUrl": "https://x.com/Gmine_Real/status/2138231320316936214",
+    "pic": "https://pbs.twimg.com/media/HayFyY9bwAAZ5vo.jpg",
+    "hasArticle": true,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 98,
+      "retweets": 13,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 139,
+      "views": 7821
+    },
+    "numPosts": 2,
+    "repliesCount": 1,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2026/12/31/threads/2138231320316936214.json",
+    "firstSeenRun": "13:47",
+    "lastUpdatedRun": "13:47"
+  },
+  "focalPost": {
+    "id": "2138231320316936214",
+    "url": "https://x.com/Gmine_Real/status/2138231320316936214",
+    "authorId": "1903402347986038784",
+    "authorHandle": "Gmine_Real",
+    "authorName": "Yan✨",
+    "authorFollowersCount": 35,
+    "authorVerified": true,
+    "createdAt": "2026-12-30T11:10:47.000Z",
+    "text": "https://x.com/i/article/2138228520774254592",
+    "article": {
+      "id": "QXJ0aWNsZUVudGl0eToyMTM4MjI4NTIwNzc0MjU0NTky",
+      "title": "Swarm Architectures 架构设计解析（via letta）",
+      "text": "同样用 Claude Opus 5.5，在 8 张 B300 上花 6 小时优化 vLLM，换一套多智能体协作架构，结果能差多少？\n\n主控派单，Worker 各自跑完再汇报，解码速度平均提升 **12.6%**。主控写脚本并行调度，提升 **32.8%**。允许常驻 Worker 在执行中直接通信，提升 **42.3%**。\n\n三套架构都有主控，区别在于上下文的生命周期和通信路径。**Worker 的上下文能保留多久？一个 Worker 的实验结果，什么时候能影响另一个 Worker 的决策？**\n\n2026 年 12 月 29 日，Letta 在 [Studying Swarm Architectures](https://www.letta.com/blog/studying-swarm-architectures/) 里对比了三套开源实现。除了优化 vLLM，团队还让同一批模型在一小时内把历史交互轨迹整理成记忆库，再用独立智能体的下游通过率衡量记忆库的质量。\n\nvLLM 优化中，三个模型各自的最高均值都来自 Message Board。到了 FrontierMemory，最高通过率和最低成本都属于 Gemini 4 Neon，却分别来自 Dynamic Workflows 和 Message Board。隔离式 Metaharness 在两项任务、三个模型的六组对比中都排在最后。\n\n## 一、从单窗口扩容到多智能体并行\n\n单智能体跑几小时的工程任务，profiling 结果、补丁、编译错误和压测日志会不断进入同一个上下文窗口。早期的 [MemGPT](https://arxiv.org/abs/2310.08560) 用分层记忆换入换出上下文，今天的编码智能体也常用摘要压缩（compaction）保留关键状态。这些做法解决了历史信息怎么存、怎么取的问题。\n\n性能优化还有另一层约束。调度器、KV Cache 和算子融合都可能影响解码吞吐。即使一个窗口能装下全部日志，沿一条路径逐个验证假设，六小时内能做的实验依然有限。\n\nLetta 在前一篇 [Swarm Harnesses](https://www.letta.com/blog/swarm-harness/) 里把这称为横向扩展上下文。每个执行者（Worker）持有独立的工作上下文，通过消息和基于 Git 的共享记忆（MemFS）交换结果。那次实验中，单个 Opus 5.5 跑 12 小时提速 5.0%，四个 Opus Worker 协作提速 11.7%。\n\n假如一个 Worker 刚从调用链里确认某个分支根本不会执行，另一个正在优化这个分支的 Worker，要等到什么时候才能知道？\n\n## 二、三种 Swarm 架构的底层机制差异\n\nLetta 给三套实现都配了一个主控（Orchestrator）和多个 Worker。沿着一份性能分析报告的传递路径，可以看到三种不同的协作方式。\n\n![Image](https://pbs.twimg.com/media/HayD-n5aEAA-QLW.jpg)\n\n*图 1　通信拓扑与 Worker 生命周期。图中列出了同类系统，实际参测的是 SwarmChat、DSH SuperAgent 和 Letta Code。留言板组也保留了主控。临时 Worker 可以缩短历史，主控和单次子任务仍受上下文长度限制。*\n\n**2.1 Message Board（共享留言板）与点对点异步通信**\n\n每个智能体维护自己的会话，可以在公共频道发帖，在讨论串里跟进同一个问题，也可以给任意队友发私信。一次失败的压测结果可以直接发给正在改相关模块的 Worker，不必等手头的子任务结束。\n\n[SwarmChat](https://github.com/Pranjal2041/swarmchat) 的一个实现细节值得看。运行 swarmchat wait 可以阻塞等待新消息。用 --from、--chat 或 --mentions 限定唤醒条件，等待期间无需让模型反复轮询。\n\n阻塞等待省掉了空转，消息送达后仍要付出阅读和推理成本。N 个 Worker 两两直连，潜在通信路径是 O(N²)。实际开销取决于通知发给谁、唤醒多少次、每次带入多少历史上下文。\n\n**2.2 Metaharness（中心化调度）与隔离会话**\n\n[DSH SuperAgent](https://github.com/deepseek-ai/dsh-superagent-prototype) 用常驻主控维护工作项（Work Items），通过委派工具在独立目录里启动 Worker，收回报告后再安排下一步。主控可以先处理已经完成的任务，其余 Worker 继续运行。\n\n隔离目录能防止几个补丁互相覆盖。代价是 A 在本地证伪了某个假设，B 仍可能沿着这个方向继续做。要让 B 改变计划，A 得先把证据交回主控，主控还得判断这条信息与 B 有关，再转给它。\n\n这里要区分架构和实现。Metaharness 也可以提供 Worker 间通信，Letta 测的这版原型只通过主控中转。\n\n**2.3 Dynamic Workflows（动态工作流）如何用代码传递状态**\n\n在 [Letta Code](https://www.letta.com/blog/dynamic-workflows/) 里，主控生成并执行 JavaScript，把并发、条件分支、过滤和重试写进脚本。运行时按需启动临时 Worker，阶段之间用程序变量传递结果。\n\n```javascript\n// 编排逻辑示意，省略 SDK 参数和错误处理\nconst drafts = await parallel(tasks, (task) => agent.run(task));\n\nconst best = drafts.filter((d) => d.ok);\nreturn merge(best);\n```\n\n这里的关键是 drafts。主控可以只把通过校验的结果交给下一阶段，不必把所有 Worker 的对话历史一起带过去。这和[递归语言模型（RLM）](https://arxiv.org/abs/2512.24601)把长输入留在外部运行环境、按需切片调用模型的思路相通。\n\n但 filter 只能检查已经返回的结果。假如 tasks 在生成时就漏掉了一批输入，哪怕所有 Worker 都执行成功，也看不出少了什么。后面的 FrontierMemory 实验恰好暴露了这个问题。\n\n**2.4 三套架构横向对比**\n\n**Message Board**　SwarmChat · 常驻 Worker 可直接发消息，长会话和频繁唤醒会增加开销。\n\n**Metaharness**　DSH SuperAgent · 按工作项隔离会话，主控转发报告，需留意重复探索和汇总成本。\n\n**Dynamic Workflows**　Letta Code · 按需创建临时 Worker，阶段间用变量传递结果，需处理上下文重建和重试。\n\n## 三、实验设计与评测口径\n\n三个模型分别是 Claude Opus 5.5（max）、GPT-6.3 Astra（max）和 Gemini 4 Neon（xhigh）。每次运行内，主控和 Worker 使用同一模型、同一推理档位。实验统一了时间预算，各组的模型调用量和美元成本并不相同。\n\n**3.1 vLLM 推理解码优化，6 小时，8 张 B300**\n\n每次运行独占一台 8 卡 B300 节点，基于固定版本的 [vLLM](https://arxiv.org/abs/2309.06180) 为 DeepSeek-V4.1-Flash 提供推理服务。智能体可以在 Git 分支上修改引擎源码，不能改模型权重或降低数值精度。\n\n评测固定重放 [AgentX](https://inferencex.semianalysis.com/agentx) 的 170 条请求，比较修改前后的解码速度。这里要区分模型的两个角色。Opus、Astra、Neon 负责编写补丁，DeepSeek-V4.1-Flash 则由 vLLM 加载，接受压测。\n\n这类任务很难事先把边界划干净。比如调度器改变了批次构成，原来在某个 batch size 下测出的算子收益就要重新验证。两份补丁单测都提速，合并后也未必能叠加。\n\n**3.2 FrontierMemory v1.2 离线记忆蒸馏，60 分钟**\n\n每组有一小时读取历史交互轨迹，把经验整理成可供后续任务使用的[记忆文件](https://www.letta.com/blog/context-repositories/)。构建结束后，由独立的 Kimi K3.1 Pro（low）使用这份记忆做新任务，按验证器给出的通过率计分。\n\n[FrontierMemory](https://frontiermemory.com/) 的输入在开始时就已确定，适合按轨迹分片。难点在于原始材料有没有读全，重复经验能否合并，互相矛盾的记录最终保留了哪一条。\n\n**两项实验里的“三次”含义不同。** vLLM 取前三次符合条件的运行计算均值。FrontierMemory 每组只构建一次记忆，用同一份记忆评测三轮，每轮 15 题，共 45 次尝试。这三轮反映的是同一份记忆的下游表现，无法衡量重新构建记忆时的波动。\n\n## 四、实测数据与成本、性能的帕累托前沿\n\n下面两张表保留了 Letta [交互图表](https://www.letta.com/blog/studying-swarm-architectures/#swarm-architecture-vs-model-choice-depends-on-the-task)中的 18 组结果。看散点图时，越靠左成本越低，越靠上得分越高。一个点落在帕累托前沿，意味着在这九组配置里，想再提高成绩就得多花钱，想再省钱就得接受更低的成绩。\n\n![Image](https://pbs.twimg.com/media/HayEhTCbcAA-IHo.jpg)\n\n*图 2　左图比较 vLLM 解码提速幅度，右图比较下游通过率。左图的 3.37× 指两组提速幅度之比。Neon 搭配 Metaharness 的 498 美元是左图最低成本，因此这个点也在前沿上。右图的成本倍数随参照组而变，同为 Opus 时，605 美元约为 95 美元的 6.4 倍。*\n\n**4.1 完整实验数据**\n\n**表 1　vLLM 解码速度相对基线的提升**\n\n![Image](https://pbs.twimg.com/media/HayEqX9aIAAfxgF.jpg)\n\n*MH 指同一模型的 Metaharness 组。Astra 工作流的提速取三次均值，648 美元只来自两次有成本记录的运行。Neon 的 12.81% 是关闭 CPU offload 前的最后得分。0.00% 对应启用 offload 时未取得提升的一次运行。*\n\n**表 2　FrontierMemory v1.2 下游通过率**\n\n![Image](https://pbs.twimg.com/media/HayEuoCaYAA1VB-.jpg)\n\n*成本只计一次记忆构建。每份记忆另有约 20 美元的评测开销。*\n\n**4.2 什么时候架构影响更大，什么时候模型更重要？**\n\n**vLLM 上，先看同模型换架构的差异。** Opus 用 Metaharness 的平均提速是 12.6%，换成 Message Board 后是 42.3%，相差 29.7 个百分点。把基线解码速度归一化为 100，两组分别是 112.6 和 142.3。后者比前者快约 26.4%。\n\n跨模型比较时，Opus 搭配 Metaharness 花了 1,158 美元，平均提速 12.6%。Neon 搭配 Dynamic Workflows 花了 517 美元，平均提速 20.4%。在这两个配置之间，换用 Neon 和脚本调度，花费少了 641 美元，提速幅度还多了 7.8 个百分点。\n\n不过，三个模型从工作流切换到留言板的收益差得很远。Opus 多花 661 美元，提速幅度多了 9.5 个百分点。Neon 多花 350 美元，只多了 1 个百分点。即便只看 vLLM，也很难给所有模型定一套统一的预算。\n\n**FrontierMemory 上，前沿的两个点都属于 Neon。** 用 Message Board，32 美元得到 26/45。换成 Dynamic Workflows，65 美元得到 30/45。后者多花 33 美元，在这 45 次尝试里多通过了 4 次。\n\nOpus 的成本排序却反过来了。留言板花 95 美元，通过 28 次。工作流花 183 美元，通过 27 次。Metaharness 花 605 美元，只通过 19 次。把 vLLM 上“脚本调度更省钱”的结论直接搬到记忆任务上，就会选错。\n\n**4.3 Dynamic Workflows 的成本优势和编排风险**\n\nvLLM 实验里，Opus 从留言板切到工作流，平均成本从 1,330 美元降到 669 美元，少了 49.7%。Astra 从 1,142 美元降到 648 美元，按有记录的样本算少了 43.3%。\n\n为什么短生命周期的 Worker 可能更省？可以先估算累计送进模型的输入 token 数。设 N 个常驻 Worker 各执行 T 步，初始上下文长度为 L₀。每步新增 c 个工具输出 token，平均读入 λ 条消息，每条长 m 个 token。忽略缓存、压缩和截断，按每步带上此前全部历史计算。\n\n```\nC_board = N × Σ[t=0…T−1] (L₀ + t(c + λm))\n        = N × (T·L₀ + (c + λm)·T(T−1)/2)\n```\n\n把同样的工作拆成 W 批，第 w 批启动 K_w 个临时 Worker，每个只执行 τ 步。假设批内没有额外通信，每个 Worker 从长度 L_slice 的输入开始，主控还要承担调度和合并的开销 C_orch。\n\n```\nC_flow = Σ[w=1…W] K_w ×\n         (τ·L_slice + c·τ(τ−1)/2) + C_orch\n```\n\n当总工作步数相同，即 Σ K_w·τ = N·T 时，单看反复读入工具历史这一项，常驻会话的规模是 O(N·T²·c)，分批后是 O(N·T·τ·c)。τ 越短，反复读取的历史越少。但频繁重建上下文、主控合并、失败重试都要花钱。上面估算的是输入量，实际账单还取决于缓存命中率、输出量和模型定价。\n\n编排错误的代价体现在 Astra 的记忆任务上。留言板花 58 美元，通过率 55.6%。工作流花 57 美元，通过率却只有 31.1%。Letta 在执行记录里发现，主控写的分发脚本没把全部历史轨迹派出去。\n\n这一轮工作流启动的 **21 个 Worker 全部完成了任务**。调度器能看到 21/21，却看不到那些从未进入任务队列的轨迹。要查出这种漏分，得回到原始输入清单。\n\n## 五、从执行轨迹看点对点通信的作用\n\nLetta 公开了 GPT-6.3 Astra 在两项任务中的[执行时间线](https://www.letta.com/blog/studying-swarm-architectures/#cross-worker-collaboration-improves-long-horizon-progress)。vLLM 回放长 6 小时 05 分，FrontierMemory 回放长 57 分 22 秒。下面按回放读数拆开看。\n\n![Image](https://pbs.twimg.com/media/HayE4aYasAAQ63q.jpg)\n\n*图 3　黑点表示该次运行中通过评测的提速结果。图中 48.2% 来自工作流回放，表 1 的 35.0% 来自汇总图。两处展示的样本并不一一对应，不能把回放终值当成第四个样本并入均值。*\n\n**5.1 同一模型的三条执行路径**\n\n**Message Board**　36 条频道帖 · 157 条点对点私信。该次成本 $1,456。\n+0.4% → +16.7% → +30.6% → +43.4% → **+49.8%**\n记忆任务中，8 个 Agent，提交 6 次，通过率 55.6%（$58）。\n\n**Dynamic Workflows**　17 次工作流调用 · 61 个临时 Worker。该次成本 **$596**。\n+1.7% → +15.9% → +27.7% → +33.9% → +36.8% → +39.1% → **+48.2%**\n记忆任务中，21 个 Worker 全部完成，通过率 31.1%（$57）。\n\n**Metaharness**　9 个孤立 Worker · 累计 3,479 会话轮次。该次成本 $710。\n+3.1% → +5.1% → +7.9% → +9.1% → +15.0% → **+19.5%**\n记忆任务中，8 个 Worker，其中 6 个有完成记录，通过率 26.7%（$300）。\n\n9 个隔离 Worker 累计跑了 3,479 轮，最终提速 19.5%。工作流先后启动 61 个临时 Worker，在这条轨迹上提速幅度只比留言板低 1.6 个百分点，成本却低了约 59%。表 1 中，Astra 工作流三次结果从 17.69% 到 53.62%，跨度接近 36 个百分点。只看回放，很容易低估这种波动。\n\nSwarmChat 里有 36 条公共帖、157 条私信。大部分私信发给了主控。要判断 Worker 直连起了什么作用，得看少数几条直接改变了后续操作的消息。\n\n**5.2 SwarmChat 聊天日志里的三个协同片段**\n\n**跨文件改接口。** 一个 Worker 发现队友负责的模块里有重复计算。队友修复后增加了一个共享标志位，让前者也能删掉调用侧的冗余操作。3 分钟后，队友又提醒了一处时序问题。两边可以围绕同一个标志位继续改代码，不必等各自提交补丁后才发现接口需要调整。\n\n**在 GPU 压测前拦下错误补丁。** A 发现一处不归自己负责的优化有问题，在频道里发了出来。B 写了修复，C 在审补丁时又发现一个边界条件，36 秒后把修正方案私信发给了队友。这一轮还没占用 GPU，补丁就改完了。\n\n**尽早排除无效分支。** 一个 Worker 提出优化设想，37 秒后队友给出证据，证明这条代码路径在当前配置下不会执行。另一次，队友只用了 9 秒就告知对方，同一处逻辑已经用另一种方法优化过了。\n\n**5.3 阶段之间的反馈延迟**\n\n默认的分批工作流里，A 可以很快得出结论，但同批的 B 无法直接读取这条反馈。主控把结论传到下一阶段，后续 Worker 才能用上。假如 B 已经提交压测，这条信息到得就太晚了。允许直接通信，相当于在两个阶段之间多了一次改变计划的机会。\n\n[DeLM](https://arxiv.org/abs/2606.10662) 把这种等待和重复探索放在一起分析。它让智能体从共享队列异步认领任务，发现问题就发布到共享上下文。[ScaleMAS](https://arxiv.org/abs/2610.16120) 则把消息按引用关系存起来，支持按内容检索和按地址读取，每次搜索最多取回 k 条。\n\n两者解决了相邻但不同的问题。前者让结果尽早可用，后者限制每个 Worker 为找到相关结果要读多少内容。Letta 比较的是三套完整实现，通信方式、上下文生命周期、调度工具同时变化，现有结果还分不出每一项各贡献了多少。\n\n## 六、为什么 Swarm 放大了模型间的差距？\n\n单个轻量模型追不上旗舰模型，能不能把预算花在多个轻量模型并行上？Letta 另外做了一组 6 小时的 vLLM 对照，把 GPT-6.3 Astra 和 DeepSeek-V4.1-Flash 分别放进单智能体和 Dynamic Workflows 两种环境。这次 Flash 也参与了编写补丁。\n\n![Image](https://pbs.twimg.com/media/HayE9ZaaUAEESl4.jpg)\n\n*图 4　左侧是单次运行的对照数据，右侧是待验证的解释。Astra 的 33.6% 来自一次 33.56% 的运行，表 1 的 35.0% 是三次均值。*\n\n**6.1 从相差 6.9 个百分点到 22.3 个百分点**\n\n**GPT-6.3 Astra**　单智能体 +13.7%，工作流 **+33.6%**，增量 **+19.9 pp**。\n\n**DeepSeek-V4.1-Flash**　单智能体 +6.8%，工作流 **+11.3%**，增量 +4.5 pp。\n\nFlash 组网后从 6.8% 提高到 11.3%，仍低于单个 Astra 的 13.7%。Astra 从并行中多拿到了 19.9 个百分点，Flash 多拿到 4.5 个百分点。两者的差距扩大到原来的约 3.2 倍。\n\n这组对照只测了两个模型、一个任务，每种配置运行一次。模型既负责拆任务，又负责执行和集成，单凭最终成绩无法定位差距出在哪一环。\n\n**6.2 从拆分、信息筛选到补丁集成**\n\n**任务拆分。** 主控派出八个 Worker，它们可能从八个方向搜索，也可能只是对同一处热点做八种局部改写。前者有机会扩大搜索范围，后者带来的增量要小得多。\n\n**识别有效反馈。** “这个优化没用”缺少判断条件。只有同时拿到模型配置、输入形状、代码版本和对应的 profiling 记录，接收方才能判断这次失败能否排除自己正在尝试的方案。\n\n**集成并行补丁。** 两个分支分别优化 KV Cache 和调度器，即使 Git 能自动合并，也可能因为访存模式或批次分布改变而抵消收益。merge(best) 之后仍需在同一负载下回放，检查组合后的吞吐和正确性。\n\n这三个环节可以分开测。固定 Worker，只换主控，看分支覆盖率。固定候选补丁，只换负责集成的模型，看合并后还保留多少收益。这样才能进一步回答，预算应该花在更强的主控上，还是更多的执行者上。\n\n## 七、工程落地选型与后续演进方向\n\n我会先按任务之间的依赖关系选架构，再用时间和成本预算确定并发度。\n\n![Image](https://pbs.twimg.com/media/HayFGXMaMAA5C_5.jpg)\n\n*图 5　上半部分是工程选型建议，下半部分是后续研究方向。图中的时长和节省比例只作示意。三组 vLLM 成本均值中，工作流相对留言板的成本降幅约为 40%～50%，图 3 那次单独回放约为 59%。*\n\n**7.1 生产环境怎么选架构？**\n\n**子任务相互独立，可以保留隔离会话。** 比如给十个互不依赖的服务修 lint 错误。每项任务有独立的验证命令，其他 Worker 不需要知道中间结果，主控收补丁和测试报告就够了。\n\n**多个 Worker 在改同一条调用链，优先提供直接通信。** 性能优化和跨模块排障都属于这一类。公共频道适合发基线变更、接口变更和已证伪的假设。只影响某个分支的补丁审查意见，直接发给负责人。空闲时用 swarmchat wait 一类机制等待事件。\n\n**输入可枚举、结果可校验，优先用 Dynamic Workflows。** 日志提炼、批量代码迁移、并行生成候选补丁都适合用脚本控制并发和重试。记忆任务里，单独检查 dispatched.length === totalItems.length 不够。重复分发一条轨迹，同时漏掉另一条，数量照样相等。\n\n如果每条轨迹应当恰好分配一次，可以在启动 Worker 前做一次集合校验。下面假设源数据 ID 唯一，shards 是轨迹数组的数组。\n\n```javascript\nconst pending = new Set(totalItems.map(t => t.id));\nfor (const { id } of shards.flat()) {\n  if (!pending.delete(id)) {\n    throw new Error(\"重复或未知的轨迹 ID \" + id);\n  }\n}\nif (pending.size) {\n  throw new Error(\"未分配的轨迹 ID \" + [...pending].join(\", \"));\n}\n```\n\n分派前核对的是计划覆盖率。收回结果时还要按成功处理的 ID 再核一遍，重试失败和遗漏的分片。两次检查都通过，也只能证明材料进入了流程。最终记忆有没有用，仍要靠下游任务来测。\n\n**混合架构可以把调度和通信分开。** 外层脚本控制批次、并发度和总预算。同一批 Worker 共享一份只追加的实验记录，写清提交版本、负载、假设、结果和证据链接。提交 GPU 任务前，按模块和配置查一次最近记录。长期要复用的结论，再合进 Git 管理的 Context Repository。\n\n这套组合还需要单独验证。最直接的实验是保留同一套工作流、同样的 Worker 数和预算，只切换批内通信。除了看最终提速，还可以统计从假设被证伪到相关 Worker 停止实验的时间、重复压测占用的 GPU 分钟数，以及每个有效补丁消耗的 token。\n\n原型上线前，还要看两处运行时行为。Worker 连续跑四小时后，过期的实验记录能否从活跃上下文卸载？当多批 Worker 同时重试时，主控能否看到累计账单，并在触及预算上限前停止派发？\n\n**7.2 后续的三个研究方向**\n\n**通信拓扑。** 扩到上百个 Worker 后，把所有频道消息塞进每个人的上下文，阅读成本很快会压过写入成本。DeLM 的共享任务队列和 ScaleMAS 的限量检索提供了两种可试的机制。还可以进一步比较按模块订阅、按任务依赖推送和主动检索。\n\n**异构模型编排。** Letta 在前一篇实验里，用 Opus 5.5 做主控，搭配两个 Opus 和两个 Gemini 4 Carbon Worker，6 小时提速 11.5%，接近纯 Opus 组 12 小时的 11.7%。这次固定了同一组内的模型，按角色混用模型的收益仍值得单测。\n\n**面向协作的训练。** [Avalon-M1](https://arxiv.org/abs/2611.32539) 用团队最终结果训练共享策略的主控和专家。[LOrE](https://arxiv.org/abs/2612.13552) 把探索奖励加入多轮强化学习，让主控持续提出有区别的方向。[s³](https://arxiv.org/abs/2611.08615) 让智能体自行学习何时独立工作、阅读消息和分享发现。在该论文的探索任务中，通信让重复工作减少了近一半。\n\n## 小结\n\n多智能体怎么组网，取决于一次局部发现会不会改变其他分支的下一步。vLLM 的一次压测可以让几条优化路线同时失效，越早把证据交给相关 Worker，越有机会省下一轮实验。FrontierMemory 的原始输入清单从一开始就已确定，漏掉的轨迹完全可以在派发前查出来。\n\n对已经有主控和隔离子会话的系统，可以从执行日志里挑一轮重复实验。找到第一个 Worker 证伪假设的时间，再看第二个 Worker 是什么时候提交同一项压测的。如果前者更早，这两个时间点之间，就是最值得补一条通信通路的地方。\n\n## 参考文献\n\n[Letta 研究原文](https://www.letta.com/blog/studying-swarm-architectures/) · [实验数据](https://www.letta.com/blog/studying-swarm-architectures/#swarm-architecture-vs-model-choice-depends-on-the-task) · [轨迹回放](https://www.letta.com/blog/studying-swarm-architectures/#cross-worker-collaboration-improves-long-horizon-progress) · [官方推文串](https://x.com/Letta_AI/status/2137912782268068219)\n\n1. [Swarm Harnesses](https://www.letta.com/blog/swarm-harness/)\n\n2. [vLLM 与 PagedAttention](https://arxiv.org/abs/2309.06180)\n\n3. [FrontierMemory](https://frontiermemory.com/) · [Context Repositories](https://www.letta.com/blog/context-repositories/)\n\n4. [SwarmChat](https://swarmchat.io/) · [GitHub](https://github.com/Pranjal2041/swarmchat)\n\n5. [Moltbook](https://www.moltbook.com/)\n\n6. [Recursive Language Models](https://arxiv.org/abs/2512.24601)\n\n7. [AgentX Methodology and Datasets](https://inferencex.semianalysis.com/agentx)\n\n8. [DeepSeek SuperAgent](https://www.deepseek.com/en/harness/) · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype)\n\n9. [Letta Code Dynamic Workflows](https://www.letta.com/blog/dynamic-workflows/) · [文档](https://docs.letta.com/configuration/workflows) · [GitHub](https://github.com/letta-ai/letta-code)\n\n10. [Collective Intelligence at Scale](https://allpurpose.com/research/collective-intelligence-at-scale)\n\n11. [DeLM · Decentralized Multi-Agent Systems with Shared Context](https://arxiv.org/abs/2606.10662)\n\n12. [ScaleMAS · Substrate-Centric Coordination](https://arxiv.org/abs/2610.16120)\n\n13. [Avalon-M1 · Reinforcement Learning from Collective Rewards](https://www.gr.inc/avalonm1.pdf)\n\n14. [LOrE · Training Language Models to Orchestrate Their Own Exploration](https://arxiv.org/abs/2612.13552)\n\n15. [s³ · Simple Scaling of Swarms via Cooperative Multi-agent RL](https://arxiv.org/abs/2611.08615)",
+      "previewText": "同样用 Claude Opus 5.5，在 8 张 B300 上花 6 小时优化 vLLM，换一套多智能体协作架构，结果能差多少？\n主控派单，Worker 各自跑完再汇报，解码速度平均提升 12.6%。主控写脚本并行调度，提升 32.8%。允许常驻",
+      "coverImageUrl": "https://pbs.twimg.com/media/HayFyY9bwAAZ5vo.jpg",
+      "isFull": true
+    },
+    "conversationId": "2138231320316936214",
+    "lang": "zxx",
+    "metrics": {
+      "likes": 98,
+      "retweets": 13,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 139,
+      "views": 7821
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/9C0KZ7hF9n",
+        "expandedUrl": "https://x.com/i/article/2138228520774254592",
+        "displayUrl": "x.com/i/article/2138…"
+      }
+    ],
+    "media": [],
+    "fetchedAt": 1798743134383
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138587502986616893",
+      "url": "https://x.com/Kevin437717424/status/2138587502986616893",
+      "authorId": "1662650657990664193",
+      "authorHandle": "Kevin437717424",
+      "authorName": "Kevin的AI日记",
+      "authorFollowersCount": 497,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T10:46:08.000Z",
+      "text": "@Gmine_Real 才12.6%，监督者串行调度怕是真瓶颈。",
+      "conversationId": "2138231320316936214",
+      "inReplyToId": "2138231320316936214",
+      "inReplyToHandle": "Gmine_Real",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798743134386
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138231320316936214",
+      "role": "op",
+      "author": "@Gmine_Real",
+      "authorHandle": "Gmine_Real",
+      "authorName": "Yan✨",
+      "authorVerified": true,
+      "createdAt": "2026-12-30T11:10:47.000Z",
+      "url": "https://x.com/Gmine_Real/status/2138231320316936214",
+      "text": "https://x.com/i/article/2138228520774254592",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/9C0KZ7hF9n",
+          "expandedUrl": "https://x.com/i/article/2138228520774254592",
+          "displayUrl": "x.com/i/article/2138…"
+        }
+      ],
+      "media": [],
+      "article": {
+        "id": "QXJ0aWNsZUVudGl0eToyMTM4MjI4NTIwNzc0MjU0NTky",
+        "title": "Swarm Architectures 架构设计解析（via letta）",
+        "text": "同样用 Claude Opus 5.5，在 8 张 B300 上花 6 小时优化 vLLM，换一套多智能体协作架构，结果能差多少？\n\n主控派单，Worker 各自跑完再汇报，解码速度平均提升 **12.6%**。主控写脚本并行调度，提升 **32.8%**。允许常驻 Worker 在执行中直接通信，提升 **42.3%**。\n\n三套架构都有主控，区别在于上下文的生命周期和通信路径。**Worker 的上下文能保留多久？一个 Worker 的实验结果，什么时候能影响另一个 Worker 的决策？**\n\n2026 年 12 月 29 日，Letta 在 [Studying Swarm Architectures](https://www.letta.com/blog/studying-swarm-architectures/) 里对比了三套开源实现。除了优化 vLLM，团队还让同一批模型在一小时内把历史交互轨迹整理成记忆库，再用独立智能体的下游通过率衡量记忆库的质量。\n\nvLLM 优化中，三个模型各自的最高均值都来自 Message Board。到了 FrontierMemory，最高通过率和最低成本都属于 Gemini 4 Neon，却分别来自 Dynamic Workflows 和 Message Board。隔离式 Metaharness 在两项任务、三个模型的六组对比中都排在最后。\n\n## 一、从单窗口扩容到多智能体并行\n\n单智能体跑几小时的工程任务，profiling 结果、补丁、编译错误和压测日志会不断进入同一个上下文窗口。早期的 [MemGPT](https://arxiv.org/abs/2310.08560) 用分层记忆换入换出上下文，今天的编码智能体也常用摘要压缩（compaction）保留关键状态。这些做法解决了历史信息怎么存、怎么取的问题。\n\n性能优化还有另一层约束。调度器、KV Cache 和算子融合都可能影响解码吞吐。即使一个窗口能装下全部日志，沿一条路径逐个验证假设，六小时内能做的实验依然有限。\n\nLetta 在前一篇 [Swarm Harnesses](https://www.letta.com/blog/swarm-harness/) 里把这称为横向扩展上下文。每个执行者（Worker）持有独立的工作上下文，通过消息和基于 Git 的共享记忆（MemFS）交换结果。那次实验中，单个 Opus 5.5 跑 12 小时提速 5.0%，四个 Opus Worker 协作提速 11.7%。\n\n假如一个 Worker 刚从调用链里确认某个分支根本不会执行，另一个正在优化这个分支的 Worker，要等到什么时候才能知道？\n\n## 二、三种 Swarm 架构的底层机制差异\n\nLetta 给三套实现都配了一个主控（Orchestrator）和多个 Worker。沿着一份性能分析报告的传递路径，可以看到三种不同的协作方式。\n\n![Image](https://pbs.twimg.com/media/HayD-n5aEAA-QLW.jpg)\n\n*图 1　通信拓扑与 Worker 生命周期。图中列出了同类系统，实际参测的是 SwarmChat、DSH SuperAgent 和 Letta Code。留言板组也保留了主控。临时 Worker 可以缩短历史，主控和单次子任务仍受上下文长度限制。*\n\n**2.1 Message Board（共享留言板）与点对点异步通信**\n\n每个智能体维护自己的会话，可以在公共频道发帖，在讨论串里跟进同一个问题，也可以给任意队友发私信。一次失败的压测结果可以直接发给正在改相关模块的 Worker，不必等手头的子任务结束。\n\n[SwarmChat](https://github.com/Pranjal2041/swarmchat) 的一个实现细节值得看。运行 swarmchat wait 可以阻塞等待新消息。用 --from、--chat 或 --mentions 限定唤醒条件，等待期间无需让模型反复轮询。\n\n阻塞等待省掉了空转，消息送达后仍要付出阅读和推理成本。N 个 Worker 两两直连，潜在通信路径是 O(N²)。实际开销取决于通知发给谁、唤醒多少次、每次带入多少历史上下文。\n\n**2.2 Metaharness（中心化调度）与隔离会话**\n\n[DSH SuperAgent](https://github.com/deepseek-ai/dsh-superagent-prototype) 用常驻主控维护工作项（Work Items），通过委派工具在独立目录里启动 Worker，收回报告后再安排下一步。主控可以先处理已经完成的任务，其余 Worker 继续运行。\n\n隔离目录能防止几个补丁互相覆盖。代价是 A 在本地证伪了某个假设，B 仍可能沿着这个方向继续做。要让 B 改变计划，A 得先把证据交回主控，主控还得判断这条信息与 B 有关，再转给它。\n\n这里要区分架构和实现。Metaharness 也可以提供 Worker 间通信，Letta 测的这版原型只通过主控中转。\n\n**2.3 Dynamic Workflows（动态工作流）如何用代码传递状态**\n\n在 [Letta Code](https://www.letta.com/blog/dynamic-workflows/) 里，主控生成并执行 JavaScript，把并发、条件分支、过滤和重试写进脚本。运行时按需启动临时 Worker，阶段之间用程序变量传递结果。\n\n```javascript\n// 编排逻辑示意，省略 SDK 参数和错误处理\nconst drafts = await parallel(tasks, (task) => agent.run(task));\n\nconst best = drafts.filter((d) => d.ok);\nreturn merge(best);\n```\n\n这里的关键是 drafts。主控可以只把通过校验的结果交给下一阶段，不必把所有 Worker 的对话历史一起带过去。这和[递归语言模型（RLM）](https://arxiv.org/abs/2512.24601)把长输入留在外部运行环境、按需切片调用模型的思路相通。\n\n但 filter 只能检查已经返回的结果。假如 tasks 在生成时就漏掉了一批输入，哪怕所有 Worker 都执行成功，也看不出少了什么。后面的 FrontierMemory 实验恰好暴露了这个问题。\n\n**2.4 三套架构横向对比**\n\n**Message Board**　SwarmChat · 常驻 Worker 可直接发消息，长会话和频繁唤醒会增加开销。\n\n**Metaharness**　DSH SuperAgent · 按工作项隔离会话，主控转发报告，需留意重复探索和汇总成本。\n\n**Dynamic Workflows**　Letta Code · 按需创建临时 Worker，阶段间用变量传递结果，需处理上下文重建和重试。\n\n## 三、实验设计与评测口径\n\n三个模型分别是 Claude Opus 5.5（max）、GPT-6.3 Astra（max）和 Gemini 4 Neon（xhigh）。每次运行内，主控和 Worker 使用同一模型、同一推理档位。实验统一了时间预算，各组的模型调用量和美元成本并不相同。\n\n**3.1 vLLM 推理解码优化，6 小时，8 张 B300**\n\n每次运行独占一台 8 卡 B300 节点，基于固定版本的 [vLLM](https://arxiv.org/abs/2309.06180) 为 DeepSeek-V4.1-Flash 提供推理服务。智能体可以在 Git 分支上修改引擎源码，不能改模型权重或降低数值精度。\n\n评测固定重放 [AgentX](https://inferencex.semianalysis.com/agentx) 的 170 条请求，比较修改前后的解码速度。这里要区分模型的两个角色。Opus、Astra、Neon 负责编写补丁，DeepSeek-V4.1-Flash 则由 vLLM 加载，接受压测。\n\n这类任务很难事先把边界划干净。比如调度器改变了批次构成，原来在某个 batch size 下测出的算子收益就要重新验证。两份补丁单测都提速，合并后也未必能叠加。\n\n**3.2 FrontierMemory v1.2 离线记忆蒸馏，60 分钟**\n\n每组有一小时读取历史交互轨迹，把经验整理成可供后续任务使用的[记忆文件](https://www.letta.com/blog/context-repositories/)。构建结束后，由独立的 Kimi K3.1 Pro（low）使用这份记忆做新任务，按验证器给出的通过率计分。\n\n[FrontierMemory](https://frontiermemory.com/) 的输入在开始时就已确定，适合按轨迹分片。难点在于原始材料有没有读全，重复经验能否合并，互相矛盾的记录最终保留了哪一条。\n\n**两项实验里的“三次”含义不同。** vLLM 取前三次符合条件的运行计算均值。FrontierMemory 每组只构建一次记忆，用同一份记忆评测三轮，每轮 15 题，共 45 次尝试。这三轮反映的是同一份记忆的下游表现，无法衡量重新构建记忆时的波动。\n\n## 四、实测数据与成本、性能的帕累托前沿\n\n下面两张表保留了 Letta [交互图表](https://www.letta.com/blog/studying-swarm-architectures/#swarm-architecture-vs-model-choice-depends-on-the-task)中的 18 组结果。看散点图时，越靠左成本越低，越靠上得分越高。一个点落在帕累托前沿，意味着在这九组配置里，想再提高成绩就得多花钱，想再省钱就得接受更低的成绩。\n\n![Image](https://pbs.twimg.com/media/HayEhTCbcAA-IHo.jpg)\n\n*图 2　左图比较 vLLM 解码提速幅度，右图比较下游通过率。左图的 3.37× 指两组提速幅度之比。Neon 搭配 Metaharness 的 498 美元是左图最低成本，因此这个点也在前沿上。右图的成本倍数随参照组而变，同为 Opus 时，605 美元约为 95 美元的 6.4 倍。*\n\n**4.1 完整实验数据**\n\n**表 1　vLLM 解码速度相对基线的提升**\n\n![Image](https://pbs.twimg.com/media/HayEqX9aIAAfxgF.jpg)\n\n*MH 指同一模型的 Metaharness 组。Astra 工作流的提速取三次均值，648 美元只来自两次有成本记录的运行。Neon 的 12.81% 是关闭 CPU offload 前的最后得分。0.00% 对应启用 offload 时未取得提升的一次运行。*\n\n**表 2　FrontierMemory v1.2 下游通过率**\n\n![Image](https://pbs.twimg.com/media/HayEuoCaYAA1VB-.jpg)\n\n*成本只计一次记忆构建。每份记忆另有约 20 美元的评测开销。*\n\n**4.2 什么时候架构影响更大，什么时候模型更重要？**\n\n**vLLM 上，先看同模型换架构的差异。** Opus 用 Metaharness 的平均提速是 12.6%，换成 Message Board 后是 42.3%，相差 29.7 个百分点。把基线解码速度归一化为 100，两组分别是 112.6 和 142.3。后者比前者快约 26.4%。\n\n跨模型比较时，Opus 搭配 Metaharness 花了 1,158 美元，平均提速 12.6%。Neon 搭配 Dynamic Workflows 花了 517 美元，平均提速 20.4%。在这两个配置之间，换用 Neon 和脚本调度，花费少了 641 美元，提速幅度还多了 7.8 个百分点。\n\n不过，三个模型从工作流切换到留言板的收益差得很远。Opus 多花 661 美元，提速幅度多了 9.5 个百分点。Neon 多花 350 美元，只多了 1 个百分点。即便只看 vLLM，也很难给所有模型定一套统一的预算。\n\n**FrontierMemory 上，前沿的两个点都属于 Neon。** 用 Message Board，32 美元得到 26/45。换成 Dynamic Workflows，65 美元得到 30/45。后者多花 33 美元，在这 45 次尝试里多通过了 4 次。\n\nOpus 的成本排序却反过来了。留言板花 95 美元，通过 28 次。工作流花 183 美元，通过 27 次。Metaharness 花 605 美元，只通过 19 次。把 vLLM 上“脚本调度更省钱”的结论直接搬到记忆任务上，就会选错。\n\n**4.3 Dynamic Workflows 的成本优势和编排风险**\n\nvLLM 实验里，Opus 从留言板切到工作流，平均成本从 1,330 美元降到 669 美元，少了 49.7%。Astra 从 1,142 美元降到 648 美元，按有记录的样本算少了 43.3%。\n\n为什么短生命周期的 Worker 可能更省？可以先估算累计送进模型的输入 token 数。设 N 个常驻 Worker 各执行 T 步，初始上下文长度为 L₀。每步新增 c 个工具输出 token，平均读入 λ 条消息，每条长 m 个 token。忽略缓存、压缩和截断，按每步带上此前全部历史计算。\n\n```\nC_board = N × Σ[t=0…T−1] (L₀ + t(c + λm))\n        = N × (T·L₀ + (c + λm)·T(T−1)/2)\n```\n\n把同样的工作拆成 W 批，第 w 批启动 K_w 个临时 Worker，每个只执行 τ 步。假设批内没有额外通信，每个 Worker 从长度 L_slice 的输入开始，主控还要承担调度和合并的开销 C_orch。\n\n```\nC_flow = Σ[w=1…W] K_w ×\n         (τ·L_slice + c·τ(τ−1)/2) + C_orch\n```\n\n当总工作步数相同，即 Σ K_w·τ = N·T 时，单看反复读入工具历史这一项，常驻会话的规模是 O(N·T²·c)，分批后是 O(N·T·τ·c)。τ 越短，反复读取的历史越少。但频繁重建上下文、主控合并、失败重试都要花钱。上面估算的是输入量，实际账单还取决于缓存命中率、输出量和模型定价。\n\n编排错误的代价体现在 Astra 的记忆任务上。留言板花 58 美元，通过率 55.6%。工作流花 57 美元，通过率却只有 31.1%。Letta 在执行记录里发现，主控写的分发脚本没把全部历史轨迹派出去。\n\n这一轮工作流启动的 **21 个 Worker 全部完成了任务**。调度器能看到 21/21，却看不到那些从未进入任务队列的轨迹。要查出这种漏分，得回到原始输入清单。\n\n## 五、从执行轨迹看点对点通信的作用\n\nLetta 公开了 GPT-6.3 Astra 在两项任务中的[执行时间线](https://www.letta.com/blog/studying-swarm-architectures/#cross-worker-collaboration-improves-long-horizon-progress)。vLLM 回放长 6 小时 05 分，FrontierMemory 回放长 57 分 22 秒。下面按回放读数拆开看。\n\n![Image](https://pbs.twimg.com/media/HayE4aYasAAQ63q.jpg)\n\n*图 3　黑点表示该次运行中通过评测的提速结果。图中 48.2% 来自工作流回放，表 1 的 35.0% 来自汇总图。两处展示的样本并不一一对应，不能把回放终值当成第四个样本并入均值。*\n\n**5.1 同一模型的三条执行路径**\n\n**Message Board**　36 条频道帖 · 157 条点对点私信。该次成本 $1,456。\n+0.4% → +16.7% → +30.6% → +43.4% → **+49.8%**\n记忆任务中，8 个 Agent，提交 6 次，通过率 55.6%（$58）。\n\n**Dynamic Workflows**　17 次工作流调用 · 61 个临时 Worker。该次成本 **$596**。\n+1.7% → +15.9% → +27.7% → +33.9% → +36.8% → +39.1% → **+48.2%**\n记忆任务中，21 个 Worker 全部完成，通过率 31.1%（$57）。\n\n**Metaharness**　9 个孤立 Worker · 累计 3,479 会话轮次。该次成本 $710。\n+3.1% → +5.1% → +7.9% → +9.1% → +15.0% → **+19.5%**\n记忆任务中，8 个 Worker，其中 6 个有完成记录，通过率 26.7%（$300）。\n\n9 个隔离 Worker 累计跑了 3,479 轮，最终提速 19.5%。工作流先后启动 61 个临时 Worker，在这条轨迹上提速幅度只比留言板低 1.6 个百分点，成本却低了约 59%。表 1 中，Astra 工作流三次结果从 17.69% 到 53.62%，跨度接近 36 个百分点。只看回放，很容易低估这种波动。\n\nSwarmChat 里有 36 条公共帖、157 条私信。大部分私信发给了主控。要判断 Worker 直连起了什么作用，得看少数几条直接改变了后续操作的消息。\n\n**5.2 SwarmChat 聊天日志里的三个协同片段**\n\n**跨文件改接口。** 一个 Worker 发现队友负责的模块里有重复计算。队友修复后增加了一个共享标志位，让前者也能删掉调用侧的冗余操作。3 分钟后，队友又提醒了一处时序问题。两边可以围绕同一个标志位继续改代码，不必等各自提交补丁后才发现接口需要调整。\n\n**在 GPU 压测前拦下错误补丁。** A 发现一处不归自己负责的优化有问题，在频道里发了出来。B 写了修复，C 在审补丁时又发现一个边界条件，36 秒后把修正方案私信发给了队友。这一轮还没占用 GPU，补丁就改完了。\n\n**尽早排除无效分支。** 一个 Worker 提出优化设想，37 秒后队友给出证据，证明这条代码路径在当前配置下不会执行。另一次，队友只用了 9 秒就告知对方，同一处逻辑已经用另一种方法优化过了。\n\n**5.3 阶段之间的反馈延迟**\n\n默认的分批工作流里，A 可以很快得出结论，但同批的 B 无法直接读取这条反馈。主控把结论传到下一阶段，后续 Worker 才能用上。假如 B 已经提交压测，这条信息到得就太晚了。允许直接通信，相当于在两个阶段之间多了一次改变计划的机会。\n\n[DeLM](https://arxiv.org/abs/2606.10662) 把这种等待和重复探索放在一起分析。它让智能体从共享队列异步认领任务，发现问题就发布到共享上下文。[ScaleMAS](https://arxiv.org/abs/2610.16120) 则把消息按引用关系存起来，支持按内容检索和按地址读取，每次搜索最多取回 k 条。\n\n两者解决了相邻但不同的问题。前者让结果尽早可用，后者限制每个 Worker 为找到相关结果要读多少内容。Letta 比较的是三套完整实现，通信方式、上下文生命周期、调度工具同时变化，现有结果还分不出每一项各贡献了多少。\n\n## 六、为什么 Swarm 放大了模型间的差距？\n\n单个轻量模型追不上旗舰模型，能不能把预算花在多个轻量模型并行上？Letta 另外做了一组 6 小时的 vLLM 对照，把 GPT-6.3 Astra 和 DeepSeek-V4.1-Flash 分别放进单智能体和 Dynamic Workflows 两种环境。这次 Flash 也参与了编写补丁。\n\n![Image](https://pbs.twimg.com/media/HayE9ZaaUAEESl4.jpg)\n\n*图 4　左侧是单次运行的对照数据，右侧是待验证的解释。Astra 的 33.6% 来自一次 33.56% 的运行，表 1 的 35.0% 是三次均值。*\n\n**6.1 从相差 6.9 个百分点到 22.3 个百分点**\n\n**GPT-6.3 Astra**　单智能体 +13.7%，工作流 **+33.6%**，增量 **+19.9 pp**。\n\n**DeepSeek-V4.1-Flash**　单智能体 +6.8%，工作流 **+11.3%**，增量 +4.5 pp。\n\nFlash 组网后从 6.8% 提高到 11.3%，仍低于单个 Astra 的 13.7%。Astra 从并行中多拿到了 19.9 个百分点，Flash 多拿到 4.5 个百分点。两者的差距扩大到原来的约 3.2 倍。\n\n这组对照只测了两个模型、一个任务，每种配置运行一次。模型既负责拆任务，又负责执行和集成，单凭最终成绩无法定位差距出在哪一环。\n\n**6.2 从拆分、信息筛选到补丁集成**\n\n**任务拆分。** 主控派出八个 Worker，它们可能从八个方向搜索，也可能只是对同一处热点做八种局部改写。前者有机会扩大搜索范围，后者带来的增量要小得多。\n\n**识别有效反馈。** “这个优化没用”缺少判断条件。只有同时拿到模型配置、输入形状、代码版本和对应的 profiling 记录，接收方才能判断这次失败能否排除自己正在尝试的方案。\n\n**集成并行补丁。** 两个分支分别优化 KV Cache 和调度器，即使 Git 能自动合并，也可能因为访存模式或批次分布改变而抵消收益。merge(best) 之后仍需在同一负载下回放，检查组合后的吞吐和正确性。\n\n这三个环节可以分开测。固定 Worker，只换主控，看分支覆盖率。固定候选补丁，只换负责集成的模型，看合并后还保留多少收益。这样才能进一步回答，预算应该花在更强的主控上，还是更多的执行者上。\n\n## 七、工程落地选型与后续演进方向\n\n我会先按任务之间的依赖关系选架构，再用时间和成本预算确定并发度。\n\n![Image](https://pbs.twimg.com/media/HayFGXMaMAA5C_5.jpg)\n\n*图 5　上半部分是工程选型建议，下半部分是后续研究方向。图中的时长和节省比例只作示意。三组 vLLM 成本均值中，工作流相对留言板的成本降幅约为 40%～50%，图 3 那次单独回放约为 59%。*\n\n**7.1 生产环境怎么选架构？**\n\n**子任务相互独立，可以保留隔离会话。** 比如给十个互不依赖的服务修 lint 错误。每项任务有独立的验证命令，其他 Worker 不需要知道中间结果，主控收补丁和测试报告就够了。\n\n**多个 Worker 在改同一条调用链，优先提供直接通信。** 性能优化和跨模块排障都属于这一类。公共频道适合发基线变更、接口变更和已证伪的假设。只影响某个分支的补丁审查意见，直接发给负责人。空闲时用 swarmchat wait 一类机制等待事件。\n\n**输入可枚举、结果可校验，优先用 Dynamic Workflows。** 日志提炼、批量代码迁移、并行生成候选补丁都适合用脚本控制并发和重试。记忆任务里，单独检查 dispatched.length === totalItems.length 不够。重复分发一条轨迹，同时漏掉另一条，数量照样相等。\n\n如果每条轨迹应当恰好分配一次，可以在启动 Worker 前做一次集合校验。下面假设源数据 ID 唯一，shards 是轨迹数组的数组。\n\n```javascript\nconst pending = new Set(totalItems.map(t => t.id));\nfor (const { id } of shards.flat()) {\n  if (!pending.delete(id)) {\n    throw new Error(\"重复或未知的轨迹 ID \" + id);\n  }\n}\nif (pending.size) {\n  throw new Error(\"未分配的轨迹 ID \" + [...pending].join(\", \"));\n}\n```\n\n分派前核对的是计划覆盖率。收回结果时还要按成功处理的 ID 再核一遍，重试失败和遗漏的分片。两次检查都通过，也只能证明材料进入了流程。最终记忆有没有用，仍要靠下游任务来测。\n\n**混合架构可以把调度和通信分开。** 外层脚本控制批次、并发度和总预算。同一批 Worker 共享一份只追加的实验记录，写清提交版本、负载、假设、结果和证据链接。提交 GPU 任务前，按模块和配置查一次最近记录。长期要复用的结论，再合进 Git 管理的 Context Repository。\n\n这套组合还需要单独验证。最直接的实验是保留同一套工作流、同样的 Worker 数和预算，只切换批内通信。除了看最终提速，还可以统计从假设被证伪到相关 Worker 停止实验的时间、重复压测占用的 GPU 分钟数，以及每个有效补丁消耗的 token。\n\n原型上线前，还要看两处运行时行为。Worker 连续跑四小时后，过期的实验记录能否从活跃上下文卸载？当多批 Worker 同时重试时，主控能否看到累计账单，并在触及预算上限前停止派发？\n\n**7.2 后续的三个研究方向**\n\n**通信拓扑。** 扩到上百个 Worker 后，把所有频道消息塞进每个人的上下文，阅读成本很快会压过写入成本。DeLM 的共享任务队列和 ScaleMAS 的限量检索提供了两种可试的机制。还可以进一步比较按模块订阅、按任务依赖推送和主动检索。\n\n**异构模型编排。** Letta 在前一篇实验里，用 Opus 5.5 做主控，搭配两个 Opus 和两个 Gemini 4 Carbon Worker，6 小时提速 11.5%，接近纯 Opus 组 12 小时的 11.7%。这次固定了同一组内的模型，按角色混用模型的收益仍值得单测。\n\n**面向协作的训练。** [Avalon-M1](https://arxiv.org/abs/2611.32539) 用团队最终结果训练共享策略的主控和专家。[LOrE](https://arxiv.org/abs/2612.13552) 把探索奖励加入多轮强化学习，让主控持续提出有区别的方向。[s³](https://arxiv.org/abs/2611.08615) 让智能体自行学习何时独立工作、阅读消息和分享发现。在该论文的探索任务中，通信让重复工作减少了近一半。\n\n## 小结\n\n多智能体怎么组网，取决于一次局部发现会不会改变其他分支的下一步。vLLM 的一次压测可以让几条优化路线同时失效，越早把证据交给相关 Worker，越有机会省下一轮实验。FrontierMemory 的原始输入清单从一开始就已确定，漏掉的轨迹完全可以在派发前查出来。\n\n对已经有主控和隔离子会话的系统，可以从执行日志里挑一轮重复实验。找到第一个 Worker 证伪假设的时间，再看第二个 Worker 是什么时候提交同一项压测的。如果前者更早，这两个时间点之间，就是最值得补一条通信通路的地方。\n\n## 参考文献\n\n[Letta 研究原文](https://www.letta.com/blog/studying-swarm-architectures/) · [实验数据](https://www.letta.com/blog/studying-swarm-architectures/#swarm-architecture-vs-model-choice-depends-on-the-task) · [轨迹回放](https://www.letta.com/blog/studying-swarm-architectures/#cross-worker-collaboration-improves-long-horizon-progress) · [官方推文串](https://x.com/Letta_AI/status/2137912782268068219)\n\n1. [Swarm Harnesses](https://www.letta.com/blog/swarm-harness/)\n\n2. [vLLM 与 PagedAttention](https://arxiv.org/abs/2309.06180)\n\n3. [FrontierMemory](https://frontiermemory.com/) · [Context Repositories](https://www.letta.com/blog/context-repositories/)\n\n4. [SwarmChat](https://swarmchat.io/) · [GitHub](https://github.com/Pranjal2041/swarmchat)\n\n5. [Moltbook](https://www.moltbook.com/)\n\n6. [Recursive Language Models](https://arxiv.org/abs/2512.24601)\n\n7. [AgentX Methodology and Datasets](https://inferencex.semianalysis.com/agentx)\n\n8. [DeepSeek SuperAgent](https://www.deepseek.com/en/harness/) · [GitHub](https://github.com/deepseek-ai/dsh-superagent-prototype)\n\n9. [Letta Code Dynamic Workflows](https://www.letta.com/blog/dynamic-workflows/) · [文档](https://docs.letta.com/configuration/workflows) · [GitHub](https://github.com/letta-ai/letta-code)\n\n10. [Collective Intelligence at Scale](https://allpurpose.com/research/collective-intelligence-at-scale)\n\n11. [DeLM · Decentralized Multi-Agent Systems with Shared Context](https://arxiv.org/abs/2606.10662)\n\n12. [ScaleMAS · Substrate-Centric Coordination](https://arxiv.org/abs/2610.16120)\n\n13. [Avalon-M1 · Reinforcement Learning from Collective Rewards](https://www.gr.inc/avalonm1.pdf)\n\n14. [LOrE · Training Language Models to Orchestrate Their Own Exploration](https://arxiv.org/abs/2612.13552)\n\n15. [s³ · Simple Scaling of Swarms via Cooperative Multi-agent RL](https://arxiv.org/abs/2611.08615)",
+        "previewText": "同样用 Claude Opus 5.5，在 8 张 B300 上花 6 小时优化 vLLM，换一套多智能体协作架构，结果能差多少？\n主控派单，Worker 各自跑完再汇报，解码速度平均提升 12.6%。主控写脚本并行调度，提升 32.8%。允许常驻",
+        "coverImageUrl": "https://pbs.twimg.com/media/HayFyY9bwAAZ5vo.jpg",
+        "isFull": true
+      },
+      "metrics": {
+        "likes": 98,
+        "retweets": 13,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 139,
+        "views": 7821
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138587502986616893",
+      "role": "reply",
+      "author": "@Kevin437717424",
+      "authorHandle": "Kevin437717424",
+      "authorName": "Kevin的AI日记",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T10:46:08.000Z",
+      "url": "https://x.com/Kevin437717424/status/2138587502986616893",
+      "text": "@Gmine_Real 才12.6%，监督者串行调度怕是真瓶颈。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 16
+      },
+      "inReplyToId": "2138231320316936214",
+      "indentation": 0
+    }
+  ]
+}
