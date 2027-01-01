@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "item": {
+    "id": "2138538143888347355",
+    "rank": 5,
+    "score": 80,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "Agent Sprite Forge：覆盖 2D 游戏全流程与单帧修复的开源 Agent Skills",
+    "summary": "涵盖 2D 角色设计、八方向骨骼动画、道具地图制作与可玩 HTML 导出的开源 Skill 套件，支持单帧坏图局部重绘与脚底打滑检测，适配 Codex 与 Claude Code。",
+    "reason": "open-source agent skill suite",
+    "authorHandle": "JamesDa55049936",
+    "authorName": "路遥",
+    "authorVerified": true,
+    "authorFollowersCount": 8900,
+    "createdAt": "2026-12-31T07:30:00.000Z",
+    "xUrl": "https://x.com/JamesDa55049936/status/2138538143888347355",
+    "refUrl": "https://github.com/0x0funky/agent-sprite-forge",
+    "pic": "https://pbs.twimg.com/media/HanUxKpXoAAkACd.jpg",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 97,
+      "retweets": 12,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 117,
+      "views": 6981
+    },
+    "numPosts": 5,
+    "repliesCount": 4,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2027/01/01/threads/2138538143888347355.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2138538143888347355",
+    "url": "https://x.com/JamesDa55049936/status/2138538143888347355",
+    "authorId": "1643246417870491654",
+    "authorHandle": "JamesDa55049936",
+    "authorName": "路遥",
+    "authorFollowersCount": 8900,
+    "authorVerified": true,
+    "createdAt": "2026-12-31T07:30:00.000Z",
+    "text": "现在用 AI 做 2D 游戏，连美术团队都能给自己配齐了。\n\nGitHub 上发现一个已经拿下 1.5 万 Star 的项目，叫 Agent Sprite Forge。\n\n最让我感兴趣的是，它居然连角色跑步时脚底打滑这种细节都会检查。\n\n整套 Skills 覆盖了游戏开发的 5 个环节。\n\n① 角色设计：文字或参考图生成像素风、高清 2D 角色。\n\n② 骨骼动作与动画：待机、跑步、跳跃、攻击、受击以及八方向移动。\n\n③ 道具设计：生成不同角度的武器、装备和游戏物品。\n\n④ 地图制作：地形碰撞、动态水流、光影和环境动画。\n\n⑤ 游戏开发：横版闯关、Boss 战、地图探索，最终导出浏览器可以直接玩的 HTML 游戏。\n\n生成的动画出现像素错位、角色变形，还能单独修复出问题的帧，不用整段重新生成。\n\n支持 Codex、Grok、Antigravity，Claude Code 可以搭配 Codex 负责绘图。\n\nGitHub：\nhttps://github.com/0x0funky/agent-sprite-forge\n想玩的直接把下面这段提示词发给 Muse 或 Codex。\n\n「阅读并检查这个开源项目，配置所需 Skills。帮我制作一款像素风武侠闯关游戏，先设计 3 套角色供我选择，再制作轻功、剑术、闪避、受击动画，以及竹林、客栈、山谷地图。加入 Boss 战、装备掉落和技能升级系统，最终导出 HTML 游戏，实际试玩并修复问题。涉及额外费用提前确认。」\n\n小时候玩游戏，天天幻想自己能做一款。\n\n现在最大的障碍，可能是想做的游戏太多了。\n\n https://x.com/Juzi6869/status/2137487219346797047/photo/1",
+    "conversationId": "2138538143888347355",
+    "lang": "zh",
+    "metrics": {
+      "likes": 97,
+      "retweets": 12,
+      "replies": 7,
+      "quotes": 1,
+      "bookmarks": 117,
+      "views": 6981
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/InMx7vhDjQ",
+        "expandedUrl": "https://github.com/0x0funky/agent-sprite-forge",
+        "displayUrl": "github.com/0x0funky/agent…"
+      },
+      {
+        "shortUrl": "https://t.co/y2L76ZsGxn",
+        "expandedUrl": "https://x.com/Juzi6869/status/2137487219346797047/photo/1",
+        "displayUrl": "x.com/Juzi6869/statu…"
+      }
+    ],
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HanUxKpXoAAkACd.jpg",
+        "width": 2560,
+        "height": 2764
+      }
+    ],
+    "fetchedAt": 1798805064820
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138549741453746440",
+      "url": "https://x.com/Dragondrill88/status/2138549741453746440",
+      "authorId": "1918906106929348608",
+      "authorHandle": "Dragondrill88",
+      "authorName": "岐黃觀人 A TCM Pavilioner",
+      "authorFollowersCount": 6944,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T08:16:05.000Z",
+      "text": "@JamesDa55049936 连打滑都管，够细",
+      "conversationId": "2138538143888347355",
+      "inReplyToId": "2138538143888347355",
+      "inReplyToHandle": "JamesDa55049936",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 120
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805064820
+    },
+    {
+      "id": "2138571103446708604",
+      "url": "https://x.com/cherry0104123/status/2138571103446708604",
+      "authorId": "1701140726367858688",
+      "authorHandle": "cherry0104123",
+      "authorName": "Cherry手撕榴莲",
+      "authorFollowersCount": 9336,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T09:40:58.000Z",
+      "text": "@JamesDa55049936 最后一句话说得太准了，想法太多反而成了新瓶颈。",
+      "conversationId": "2138538143888347355",
+      "inReplyToId": "2138538143888347355",
+      "inReplyToHandle": "JamesDa55049936",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 109
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805064820
+    },
+    {
+      "id": "2138553930481324123",
+      "url": "https://x.com/kumaramit08081/status/2138553930481324123",
+      "authorId": "1077834735504650242",
+      "authorHandle": "kumaramit08081",
+      "authorName": "电报成品号🔥苹果谷歌ID",
+      "authorFollowersCount": 1,
+      "authorVerified": false,
+      "createdAt": "2026-12-31T08:32:44.000Z",
+      "text": "@JamesDa55049936 这能查出走路滑步吗？还是得自己一帧帧调吧",
+      "conversationId": "2138538143888347355",
+      "inReplyToId": "2138538143888347355",
+      "inReplyToHandle": "JamesDa55049936",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 137
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805064820
+    },
+    {
+      "id": "2138790426710827318",
+      "url": "https://x.com/shufufua/status/2138790426710827318",
+      "authorId": "1931964954095304704",
+      "authorHandle": "shufufua",
+      "authorName": "秋",
+      "authorFollowersCount": 13,
+      "authorVerified": false,
+      "createdAt": "2027-01-01T00:12:29.000Z",
+      "text": "@JamesDa55049936 一个人做游戏最耗时间的就是素材一致性，角色换个动作就变脸。Agent Sprite Forge 这种把美术管线打包好的，对我这种单人用 AI 做解压小游戏的简直是刚需。好奇问下，生成的素材风格统一度怎么样，会不会每张图都像不同画师画的？",
+      "conversationId": "2138538143888347355",
+      "inReplyToId": "2138538143888347355",
+      "inReplyToHandle": "JamesDa55049936",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 104
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805064820
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138538143888347355",
+      "role": "op",
+      "author": "@JamesDa55049936",
+      "authorHandle": "JamesDa55049936",
+      "authorName": "路遥",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T07:30:00.000Z",
+      "url": "https://x.com/JamesDa55049936/status/2138538143888347355",
+      "text": "现在用 AI 做 2D 游戏，连美术团队都能给自己配齐了。\n\nGitHub 上发现一个已经拿下 1.5 万 Star 的项目，叫 Agent Sprite Forge。\n\n最让我感兴趣的是，它居然连角色跑步时脚底打滑这种细节都会检查。\n\n整套 Skills 覆盖了游戏开发的 5 个环节。\n\n① 角色设计：文字或参考图生成像素风、高清 2D 角色。\n\n② 骨骼动作与动画：待机、跑步、跳跃、攻击、受击以及八方向移动。\n\n③ 道具设计：生成不同角度的武器、装备和游戏物品。\n\n④ 地图制作：地形碰撞、动态水流、光影和环境动画。\n\n⑤ 游戏开发：横版闯关、Boss 战、地图探索，最终导出浏览器可以直接玩的 HTML 游戏。\n\n生成的动画出现像素错位、角色变形，还能单独修复出问题的帧，不用整段重新生成。\n\n支持 Codex、Grok、Antigravity，Claude Code 可以搭配 Codex 负责绘图。\n\nGitHub：\nhttps://github.com/0x0funky/agent-sprite-forge\n想玩的直接把下面这段提示词发给 Muse 或 Codex。\n\n「阅读并检查这个开源项目，配置所需 Skills。帮我制作一款像素风武侠闯关游戏，先设计 3 套角色供我选择，再制作轻功、剑术、闪避、受击动画，以及竹林、客栈、山谷地图。加入 Boss 战、装备掉落和技能升级系统，最终导出 HTML 游戏，实际试玩并修复问题。涉及额外费用提前确认。」\n\n小时候玩游戏，天天幻想自己能做一款。\n\n现在最大的障碍，可能是想做的游戏太多了。\n\n https://x.com/Juzi6869/status/2137487219346797047/photo/1",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/InMx7vhDjQ",
+          "expandedUrl": "https://github.com/0x0funky/agent-sprite-forge",
+          "displayUrl": "github.com/0x0funky/agent…"
+        },
+        {
+          "shortUrl": "https://t.co/y2L76ZsGxn",
+          "expandedUrl": "https://x.com/Juzi6869/status/2137487219346797047/photo/1",
+          "displayUrl": "x.com/Juzi6869/statu…"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HanUxKpXoAAkACd.jpg",
+          "width": 2560,
+          "height": 2764
+        }
+      ],
+      "metrics": {
+        "likes": 97,
+        "retweets": 12,
+        "replies": 7,
+        "quotes": 1,
+        "bookmarks": 117,
+        "views": 6981
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138549741453746440",
+      "role": "reply",
+      "author": "@Dragondrill88",
+      "authorHandle": "Dragondrill88",
+      "authorName": "岐黃觀人 A TCM Pavilioner",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T08:16:05.000Z",
+      "url": "https://x.com/Dragondrill88/status/2138549741453746440",
+      "text": "@JamesDa55049936 连打滑都管，够细",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 120
+      },
+      "inReplyToId": "2138538143888347355",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138571103446708604",
+      "role": "reply",
+      "author": "@cherry0104123",
+      "authorHandle": "cherry0104123",
+      "authorName": "Cherry手撕榴莲",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T09:40:58.000Z",
+      "url": "https://x.com/cherry0104123/status/2138571103446708604",
+      "text": "@JamesDa55049936 最后一句话说得太准了，想法太多反而成了新瓶颈。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 109
+      },
+      "inReplyToId": "2138538143888347355",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138553930481324123",
+      "role": "reply",
+      "author": "@kumaramit08081",
+      "authorHandle": "kumaramit08081",
+      "authorName": "电报成品号🔥苹果谷歌ID",
+      "authorVerified": false,
+      "createdAt": "2026-12-31T08:32:44.000Z",
+      "url": "https://x.com/kumaramit08081/status/2138553930481324123",
+      "text": "@JamesDa55049936 这能查出走路滑步吗？还是得自己一帧帧调吧",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 137
+      },
+      "inReplyToId": "2138538143888347355",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2138790426710827318",
+      "role": "reply",
+      "author": "@shufufua",
+      "authorHandle": "shufufua",
+      "authorName": "秋",
+      "authorVerified": false,
+      "createdAt": "2027-01-01T00:12:29.000Z",
+      "url": "https://x.com/shufufua/status/2138790426710827318",
+      "text": "@JamesDa55049936 一个人做游戏最耗时间的就是素材一致性，角色换个动作就变脸。Agent Sprite Forge 这种把美术管线打包好的，对我这种单人用 AI 做解压小游戏的简直是刚需。好奇问下，生成的素材风格统一度怎么样，会不会每张图都像不同画师画的？",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 104
+      },
+      "inReplyToId": "2138538143888347355",
+      "indentation": 0
+    }
+  ]
+}

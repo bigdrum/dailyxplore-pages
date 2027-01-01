@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "item": {
+    "id": "2138714175564120137",
+    "rank": 4,
+    "score": 80,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "CI-speedup skill: 65 techniques for sub-30s PR CI and 95% cost cuts",
+    "summary": "Synthesizes Ramp's <30s PR CI prompt and OpenClaw's 95% CI cost-reduction write-up into 65 concrete playbook techniques and reusable recipes for an agentic ci-speedup skill.",
+    "reason": "agent skill & playbook",
+    "authorHandle": "yonasbe",
+    "authorName": "Yonas Beshawred",
+    "authorVerified": true,
+    "authorFollowersCount": 2464,
+    "createdAt": "2026-12-31T19:09:29.000Z",
+    "xUrl": "https://x.com/yonasbe/status/2138714175564120137",
+    "refUrl": "https://starsling.dev/ci-playbooks/ramp",
+    "hasArticle": false,
+    "hasQuotedPost": true,
+    "metrics": {
+      "likes": 94,
+      "retweets": 3,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 263,
+      "views": 12331
+    },
+    "numPosts": 2,
+    "repliesCount": 1,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2027/01/01/threads/2138714175564120137.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2138714175564120137",
+    "url": "https://x.com/yonasbe/status/2138714175564120137",
+    "authorId": "183477966",
+    "authorHandle": "yonasbe",
+    "authorName": "Yonas Beshawred",
+    "authorFollowersCount": 2464,
+    "authorVerified": true,
+    "createdAt": "2026-12-31T19:09:29.000Z",
+    "text": "Two great CI optimization posts yesterday to close out the year: @pontusab shared his updated prompt for getting PR CI under 30 seconds, and @vincent_koc updated his write-up on making OpenClaw's CI 95% cheaper.\n\nWe added both to their CI playbooks, which now have 65 techniques between them (18 from Ramp, 47 from OpenClaw), and turned the new tactics into recipes in our ci-speedup skill. Here's what they say 👇\n\n1) Do less work inside each test:\n→ Build routes and schemas once per test process and reset only the per-test state\n→ Clear the test database with one DELETE statement (about 45 ms to 2 ms per test on Glass)\n→ Switch tracing off in tests. On Glass, the tracing library kept each test process open about 10 seconds at exit\nThose three together took a Glass backend test job at Ramp from 150s to about 100s\n→ Profile jsdom first. Computing styles was about half of Glass's test time, and patching jsdom's selector matching took its ~4,600 test suite from 3:17 to 2:37\n→ For a throwaway test Postgres, benchmark fsync=off or run it on tmpfs\n→ Point tests at 127.0.0.1 if they stall trying IPv6 localhost first\n→ Log in once in a Playwright setup project and reuse the saved storageState\n\n2) Run fewer tests on each PR without missing failures:\n→ Select tests from the changed owners and the code that depends on them. Replaying one OpenClaw PR went from 12,562 tests in 131 jobs to 967 tests in 21\n→ Keep both sides of renamed files, and run the full suite when a path can't be resolved\n→ Run the selector beside the full suite before switching, and widen it after any miss\n→ Intentionally break a file outside the obvious diff path and confirm CI turns red\n→ Keep a switch that forces the full run\n\n3) Stop shipping and saving things nobody uses:\n→ Add .git and node_modules to .dockerignore\n→ Only let main save caches. PRs just restore\n→ Save release-check npm downloads only from main, like OpenClaw does\n→ On a personal fork, disable inherited scheduled workflows you don't need\n\nWhat changed:\n• Ramp's playbook now includes Pontus's new post, and four Glass techniques link a ci-speedup recipe your agent can apply\n• OpenClaw's playbook gained technique 47, plus new examples from OpenClaw's own commits\n• ci-speedup has recipes for all of the above, plus stricter safety rules for test selection\n\nHow to get both the Ramp and OpenClaw updates. Paste this into your coding agent:\n\nRead the markdown versions of the Ramp and OpenClaw CI playbooks linked below and apply the techniques that fit this repository. Measure a baseline from recent CI runs, then show me what you'd change before opening a PR.\n\n🔗 Ramp's CI playbook: https://starsling.dev/ci-playbooks/ramp\n🔗 OpenClaw's CI playbook: https://starsling.dev/ci-playbooks/openclaw\n🔗 Vincent's write-up: https://vincent.build/openclaw-ci-cost-reduction/\n\nInstall the @starslingdev skill:\ngh skill install starslingdev/skills",
+    "conversationId": "2138714175564120137",
+    "quotedPostId": "2138283403619533248",
+    "quotedPost": {
+      "id": "2138283403619533248",
+      "url": "https://x.com/pontusab/status/2138283403619533248",
+      "authorId": "72615190",
+      "authorHandle": "pontusab",
+      "authorName": "Pontus Abrahamsson",
+      "authorFollowersCount": 36204,
+      "authorVerified": true,
+      "createdAt": "2026-12-30T14:37:45.000Z",
+      "text": "1-minute CI is already too slow.\n\nUpdated prompt to get your PR CI under 30 seconds ⚡",
+      "lang": "en",
+      "metrics": {
+        "likes": 582,
+        "retweets": 24,
+        "replies": 43,
+        "quotes": 7,
+        "bookmarks": 0,
+        "views": 48622
+      },
+      "urls": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Hay1W6_XwAAR3uP.jpg",
+          "width": 1487,
+          "height": 4096
+        }
+      ],
+      "fetchedAt": 1798805169003
+    },
+    "lang": "en",
+    "metrics": {
+      "likes": 94,
+      "retweets": 3,
+      "replies": 1,
+      "quotes": 0,
+      "bookmarks": 263,
+      "views": 12331
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/XHoXMkztDb",
+        "expandedUrl": "https://starsling.dev/ci-playbooks/ramp",
+        "displayUrl": "starsling.dev/ci-playbooks/r…"
+      },
+      {
+        "shortUrl": "https://t.co/SzoKyMClNR",
+        "expandedUrl": "https://starsling.dev/ci-playbooks/openclaw",
+        "displayUrl": "starsling.dev/ci-playbooks/o…"
+      },
+      {
+        "shortUrl": "https://t.co/5lxI30OKR5",
+        "expandedUrl": "https://vincent.build/openclaw-ci-cost-reduction/",
+        "displayUrl": "vincent.build/openclaw-ci-co…"
+      }
+    ],
+    "media": [],
+    "fetchedAt": 1798805169003
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138812822767452263",
+      "url": "https://x.com/justinsidesjr/status/2138812822767452263",
+      "authorId": "2443265624",
+      "authorHandle": "justinsidesjr",
+      "authorName": "justin s",
+      "authorFollowersCount": 134,
+      "authorVerified": false,
+      "createdAt": "2027-01-01T01:41:28.000Z",
+      "text": "@yonasbe @pontusab @vincent_koc @bot implement where relevant for builds",
+      "conversationId": "2138714175564120137",
+      "inReplyToId": "2138714175564120137",
+      "inReplyToHandle": "yonasbe",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 98
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805169003
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138714175564120137",
+      "role": "op",
+      "author": "@yonasbe",
+      "authorHandle": "yonasbe",
+      "authorName": "Yonas Beshawred",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T19:09:29.000Z",
+      "url": "https://x.com/yonasbe/status/2138714175564120137",
+      "text": "Two great CI optimization posts yesterday to close out the year: @pontusab shared his updated prompt for getting PR CI under 30 seconds, and @vincent_koc updated his write-up on making OpenClaw's CI 95% cheaper.\n\nWe added both to their CI playbooks, which now have 65 techniques between them (18 from Ramp, 47 from OpenClaw), and turned the new tactics into recipes in our ci-speedup skill. Here's what they say 👇\n\n1) Do less work inside each test:\n→ Build routes and schemas once per test process and reset only the per-test state\n→ Clear the test database with one DELETE statement (about 45 ms to 2 ms per test on Glass)\n→ Switch tracing off in tests. On Glass, the tracing library kept each test process open about 10 seconds at exit\nThose three together took a Glass backend test job at Ramp from 150s to about 100s\n→ Profile jsdom first. Computing styles was about half of Glass's test time, and patching jsdom's selector matching took its ~4,600 test suite from 3:17 to 2:37\n→ For a throwaway test Postgres, benchmark fsync=off or run it on tmpfs\n→ Point tests at 127.0.0.1 if they stall trying IPv6 localhost first\n→ Log in once in a Playwright setup project and reuse the saved storageState\n\n2) Run fewer tests on each PR without missing failures:\n→ Select tests from the changed owners and the code that depends on them. Replaying one OpenClaw PR went from 12,562 tests in 131 jobs to 967 tests in 21\n→ Keep both sides of renamed files, and run the full suite when a path can't be resolved\n→ Run the selector beside the full suite before switching, and widen it after any miss\n→ Intentionally break a file outside the obvious diff path and confirm CI turns red\n→ Keep a switch that forces the full run\n\n3) Stop shipping and saving things nobody uses:\n→ Add .git and node_modules to .dockerignore\n→ Only let main save caches. PRs just restore\n→ Save release-check npm downloads only from main, like OpenClaw does\n→ On a personal fork, disable inherited scheduled workflows you don't need\n\nWhat changed:\n• Ramp's playbook now includes Pontus's new post, and four Glass techniques link a ci-speedup recipe your agent can apply\n• OpenClaw's playbook gained technique 47, plus new examples from OpenClaw's own commits\n• ci-speedup has recipes for all of the above, plus stricter safety rules for test selection\n\nHow to get both the Ramp and OpenClaw updates. Paste this into your coding agent:\n\nRead the markdown versions of the Ramp and OpenClaw CI playbooks linked below and apply the techniques that fit this repository. Measure a baseline from recent CI runs, then show me what you'd change before opening a PR.\n\n🔗 Ramp's CI playbook: https://starsling.dev/ci-playbooks/ramp\n🔗 OpenClaw's CI playbook: https://starsling.dev/ci-playbooks/openclaw\n🔗 Vincent's write-up: https://vincent.build/openclaw-ci-cost-reduction/\n\nInstall the @starslingdev skill:\ngh skill install starslingdev/skills",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/XHoXMkztDb",
+          "expandedUrl": "https://starsling.dev/ci-playbooks/ramp",
+          "displayUrl": "starsling.dev/ci-playbooks/r…"
+        },
+        {
+          "shortUrl": "https://t.co/SzoKyMClNR",
+          "expandedUrl": "https://starsling.dev/ci-playbooks/openclaw",
+          "displayUrl": "starsling.dev/ci-playbooks/o…"
+        },
+        {
+          "shortUrl": "https://t.co/5lxI30OKR5",
+          "expandedUrl": "https://vincent.build/openclaw-ci-cost-reduction/",
+          "displayUrl": "vincent.build/openclaw-ci-co…"
+        }
+      ],
+      "media": [],
+      "quotedPost": {
+        "id": "2138283403619533248",
+        "url": "https://x.com/pontusab/status/2138283403619533248",
+        "authorHandle": "pontusab",
+        "authorName": "Pontus Abrahamsson",
+        "createdAt": "2026-12-30T14:37:45.000Z",
+        "text": "1-minute CI is already too slow.\n\nUpdated prompt to get your PR CI under 30 seconds ⚡",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Hay1W6_XwAAR3uP.jpg",
+            "width": 1487,
+            "height": 4096
+          }
+        ]
+      },
+      "metrics": {
+        "likes": 94,
+        "retweets": 3,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 263,
+        "views": 12331
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138812822767452263",
+      "role": "reply",
+      "author": "@justinsidesjr",
+      "authorHandle": "justinsidesjr",
+      "authorName": "justin s",
+      "authorVerified": false,
+      "createdAt": "2027-01-01T01:41:28.000Z",
+      "url": "https://x.com/justinsidesjr/status/2138812822767452263",
+      "text": "@yonasbe @pontusab @vincent_koc @bot implement where relevant for builds",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 98
+      },
+      "inReplyToId": "2138714175564120137",
+      "indentation": 0
+    }
+  ]
+}

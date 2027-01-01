@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "item": {
+    "id": "2138621207943709101",
+    "rank": 5,
+    "score": 75,
+    "topicSlug": "agentic-software-engineering",
+    "topicTitle": "Agentic Software Engineering",
+    "title": "Building a mini Claude Code harness from scratch in pure Python",
+    "summary": "Step-by-step implementation of a framework-free coding agent in Python covering the core agentic loop, tool calling, MCP servers, persistent memory, and model switching.",
+    "reason": "harness tutorial",
+    "authorHandle": "TechWithTimm",
+    "authorName": "Tech With Tim",
+    "authorVerified": true,
+    "authorFollowersCount": 17466,
+    "createdAt": "2026-12-31T13:00:04.000Z",
+    "xUrl": "https://x.com/TechWithTimm/status/2138621207943709101",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 110,
+      "retweets": 16,
+      "replies": 15,
+      "quotes": 1,
+      "bookmarks": 112,
+      "views": 3438
+    },
+    "numPosts": 4,
+    "repliesCount": 3,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2027/01/01/threads/2138621207943709101.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2138621207943709101",
+    "url": "https://x.com/TechWithTimm/status/2138621207943709101",
+    "authorId": "1026568384840777728",
+    "authorHandle": "TechWithTimm",
+    "authorName": "Tech With Tim",
+    "authorFollowersCount": 17466,
+    "authorVerified": true,
+    "createdAt": "2026-12-31T13:00:04.000Z",
+    "text": "how I built a mini Claude Code in pure python\n\n> agent loop\n> tool calling\n> MCP servers\n> memory\n> model switching\n\nno frameworks at all\n\n00:00 | Overview\n00:45 | Environment/Project Setup\n03:38 | What is an LLM & How it Works\n05:50 | V0: Calling LLMs\n09:25 | Model Selection & Local Models\n13:47 | HubSpot Free Resource\n14:44 | V1: Tool Calling\n22:56 | V2: Agentic Loop\n25:36 | V3: MCP Servers\n30:53 | V4: Saving Memory\n33:55 | Full Harness Build",
+    "conversationId": "2138621207943709101",
+    "lang": "en",
+    "metrics": {
+      "likes": 110,
+      "retweets": 16,
+      "replies": 15,
+      "quotes": 1,
+      "bookmarks": 112,
+      "views": 3438
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138533698182189056/vid/avc1/1920x1080/ZPHda9A8j6XDgK1G.mp4?tag=29",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "fetchedAt": 1798805185853
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138771152495353954",
+      "url": "https://x.com/AIenthusiast10/status/2138771152495353954",
+      "authorId": "133956649",
+      "authorHandle": "AIenthusiast10",
+      "authorName": "Autonomous_AJ",
+      "authorFollowersCount": 885,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T22:55:53.000Z",
+      "text": "@TechWithTimm If someone stops at V2, tool calling plus the loop, what would they miss first? My guess is memory, well before MCP.",
+      "conversationId": "2138621207943709101",
+      "inReplyToId": "2138621207943709101",
+      "inReplyToHandle": "TechWithTimm",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805185854
+    },
+    {
+      "id": "2138681467941331048",
+      "url": "https://x.com/ajs6888/status/2138681467941331048",
+      "authorId": "1518315606830829568",
+      "authorHandle": "ajs6888",
+      "authorName": "安叫兽|Bird🕊️ 🔶 BNB",
+      "authorFollowersCount": 16419,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:59:31.000Z",
+      "text": "@TechWithTimm 不用框架这点挺好，Agent 循环怎么跑一眼就能看明白。",
+      "conversationId": "2138621207943709101",
+      "inReplyToId": "2138621207943709101",
+      "inReplyToHandle": "TechWithTimm",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805185854
+    },
+    {
+      "id": "2138648660531695843",
+      "url": "https://x.com/MPhuong609/status/2138648660531695843",
+      "authorId": "1504448949276405763",
+      "authorHandle": "MPhuong609",
+      "authorName": "Steel Horizon 🍀",
+      "authorFollowersCount": 281894,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:49:09.000Z",
+      "text": "@TechWithTimm I’m impressed you built it all in pure Python! Must've been a challenge without frameworks. What was the most difficult part of that process for you?",
+      "conversationId": "2138621207943709101",
+      "inReplyToId": "2138621207943709101",
+      "inReplyToHandle": "TechWithTimm",
+      "lang": "en",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798805185854
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138621207943709101",
+      "role": "op",
+      "author": "@TechWithTimm",
+      "authorHandle": "TechWithTimm",
+      "authorName": "Tech With Tim",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T13:00:04.000Z",
+      "url": "https://x.com/TechWithTimm/status/2138621207943709101",
+      "text": "how I built a mini Claude Code in pure python\n\n> agent loop\n> tool calling\n> MCP servers\n> memory\n> model switching\n\nno frameworks at all\n\n00:00 | Overview\n00:45 | Environment/Project Setup\n03:38 | What is an LLM & How it Works\n05:50 | V0: Calling LLMs\n09:25 | Model Selection & Local Models\n13:47 | HubSpot Free Resource\n14:44 | V1: Tool Calling\n22:56 | V2: Agentic Loop\n25:36 | V3: MCP Servers\n30:53 | V4: Saving Memory\n33:55 | Full Harness Build",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138533698182189056/vid/avc1/1920x1080/ZPHda9A8j6XDgK1G.mp4?tag=29",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "metrics": {
+        "likes": 110,
+        "retweets": 16,
+        "replies": 15,
+        "quotes": 1,
+        "bookmarks": 112,
+        "views": 3438
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138771152495353954",
+      "role": "reply",
+      "author": "@AIenthusiast10",
+      "authorHandle": "AIenthusiast10",
+      "authorName": "Autonomous_AJ",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T22:55:53.000Z",
+      "url": "https://x.com/AIenthusiast10/status/2138771152495353954",
+      "text": "@TechWithTimm If someone stops at V2, tool calling plus the loop, what would they miss first? My guess is memory, well before MCP.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "inReplyToId": "2138621207943709101",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138681467941331048",
+      "role": "reply",
+      "author": "@ajs6888",
+      "authorHandle": "ajs6888",
+      "authorName": "安叫兽|Bird🕊️ 🔶 BNB",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:59:31.000Z",
+      "url": "https://x.com/ajs6888/status/2138681467941331048",
+      "text": "@TechWithTimm 不用框架这点挺好，Agent 循环怎么跑一眼就能看明白。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 25
+      },
+      "inReplyToId": "2138621207943709101",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138648660531695843",
+      "role": "reply",
+      "author": "@MPhuong609",
+      "authorHandle": "MPhuong609",
+      "authorName": "Steel Horizon 🍀",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T14:49:09.000Z",
+      "url": "https://x.com/MPhuong609/status/2138648660531695843",
+      "text": "@TechWithTimm I’m impressed you built it all in pure Python! Must've been a challenge without frameworks. What was the most difficult part of that process for you?",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "inReplyToId": "2138621207943709101",
+      "indentation": 0
+    }
+  ]
+}

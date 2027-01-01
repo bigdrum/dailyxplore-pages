@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "item": {
+    "id": "2138878538405302414",
+    "rank": 3,
+    "score": 86,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "8way-pixel-effects：用 Three.js 烘焙八方向像素技能特效的 Agent Skill",
+    "summary": "开源 256 个 CC0 八方向像素技能特效，其 Skill 先让 Agent 在 Three.js 中构建 3D 特效再八向烘焙为带锚点 JSON 的精灵图集，解决俯视视角透视错位问题，可直接导入 Unity/Godot。",
+    "reason": "technical asset pipeline & open-source skill",
+    "authorHandle": "boooogifq",
+    "authorName": "boooo",
+    "authorVerified": true,
+    "authorFollowersCount": 4040,
+    "createdAt": "2027-01-01T06:02:36.000Z",
+    "xUrl": "https://x.com/boooogifq/status/2138878538405302414",
+    "refUrl": "https://zaffre001.github.io/8way-pixel-effects/",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 71,
+      "retweets": 11,
+      "replies": 7,
+      "quotes": 0,
+      "bookmarks": 86,
+      "views": 5589
+    },
+    "numPosts": 7,
+    "repliesCount": 6,
+    "selfThreadCount": 0,
+    "threadPath": "data/days/2027/01/01/threads/2138878538405302414.json",
+    "firstSeenRun": "07:01",
+    "lastUpdatedRun": "07:01"
+  },
+  "focalPost": {
+    "id": "2138878538405302414",
+    "url": "https://x.com/boooogifq/status/2138878538405302414",
+    "authorId": "2110560233361932288",
+    "authorHandle": "boooogifq",
+    "authorName": "boooo",
+    "authorFollowersCount": 4040,
+    "authorVerified": true,
+    "createdAt": "2027-01-01T06:02:36.000Z",
+    "text": "卧槽⚔️ 256 个像素技能特效全部 CC0 免费，连商用和转卖都不用署名，俯视游戏里角色朝哪个方向放技能，特效就自动跟哪个方向！\n\n做俯视或者 2.5D 游戏的人都懂这个痛，特效画一个方向还行，八个方向全画一遍，透视和动作马上对不上，手工逐像素摆能摆到崩溃\n\n这个 skill 的做法很邪修，先让 Agent 在 Three.js 里把特效做成 3D，再从八个方向渲染烘焙成像素图，透视和运动天然一致，没人手工摆像素\n\n1️⃣ 自带 256 个成品特效，16 大类\n斩击、突刺、射击、命中、火、冰、雷、水、风、土、植物动物、毒、圣光、暗影、奥术、爆炸、状态标记，打开画廊每个都能八方向播放预览，整包 zip 一键下载\n2️⃣ 一句话现做新特效\n跟它说锤子砸地向前裂开、岩石喷出来，或者 64×64 的绿色毒液弹要无缝循环，它就给你一张 sprite sheet，中文说也行\n3️⃣ 交付的是能直接进引擎的文件\nPNG 图集横排帧、竖排八方向，配 JSON 写清格子大小、帧数、速度和每个方向的 pivot 锚点，锚点往角色脚下一放就对位，Unity、Godot 这类读 sprite sheet 的引擎都能用\n4️⃣ 烘焙自带质检\n画面被格子裁掉、空格子、孤立像素，烘焙直接报错说清原因，不会把坏图塞给你\n5️⃣ 授权干净到离谱\n256 个特效是 CC0 1.0，用、改、再分发、卖都可以，不用署名，skill 和烘焙工具本身是 MIT\n\n画廊和仓库在这里👇\nhttps://zaffre001.github.io/8way-pixel-effects/\nhttps://github.com/zaffre001/8way-pixel-effects\n\n把这段丢给AI就能开干👇\n【提示词】先打开 https://github.com/zaffre001/8way-pixel-effects 审一遍仓库，确认安全后按 README 把 skill 装好并跑通检查，然后先把自带 256 个特效里最适合俯视动作游戏的 20 个挑出来列给我看，再按我说的做一个新特效，锤子砸地向前裂开、岩石喷起，角色高 32 像素，导出 PNG 图集加 JSON，最后生成一个能八方向播放的预览页发我验收，透视对不上或者有孤立像素就自己重烘",
+    "conversationId": "2138878538405302414",
+    "lang": "zh",
+    "metrics": {
+      "likes": 71,
+      "retweets": 11,
+      "replies": 7,
+      "quotes": 0,
+      "bookmarks": 86,
+      "views": 5589
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/abmuOYTVPs",
+        "expandedUrl": "https://zaffre001.github.io/8way-pixel-effects/",
+        "displayUrl": "zaffre001.github.io/8way-pixel-eff…"
+      },
+      {
+        "shortUrl": "https://t.co/Yrz5ZOigxB",
+        "expandedUrl": "https://github.com/zaffre001/8way-pixel-effects",
+        "displayUrl": "github.com/zaffre001/8way…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138878466791780352/vid/avc1/1280x720/dHAk5xsZjZBYnlyK.mp4?tag=29",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "fetchedAt": 1798804990816
+  },
+  "ancestors": [],
+  "selfThread": [],
+  "replies": [
+    {
+      "id": "2138881903428292762",
+      "url": "https://x.com/VC_kxs/status/2138881903428292762",
+      "authorId": "1813834563556458496",
+      "authorHandle": "VC_kxs",
+      "authorName": "财道",
+      "authorFollowersCount": 18765,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:15:58.000Z",
+      "text": "@boooogifq 八个方向里，斜着放技能的透视最难调了。",
+      "conversationId": "2138878538405302414",
+      "inReplyToId": "2138878538405302414",
+      "inReplyToHandle": "boooogifq",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 104
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798804990816
+    },
+    {
+      "id": "2138954706433220843",
+      "url": "https://x.com/Mlhlx520/status/2138954706433220843",
+      "authorId": "1565418159825645568",
+      "authorHandle": "Mlhlx520",
+      "authorName": "Shik1",
+      "authorFollowersCount": 1397,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T11:05:16.000Z",
+      "text": "@boooogifq pivot 锚点都给好了这个是真省事，不然八个方向逐个对位能调一下午",
+      "conversationId": "2138878538405302414",
+      "inReplyToId": "2138878538405302414",
+      "inReplyToHandle": "boooogifq",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 14
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798804990816
+    },
+    {
+      "id": "2138885782991773813",
+      "url": "https://x.com/gabengca/status/2138885782991773813",
+      "authorId": "1587441850360598528",
+      "authorHandle": "gabengca",
+      "authorName": "卜口冗",
+      "authorFollowersCount": 6481,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:31:23.000Z",
+      "text": "@boooogifq 八方向自动跟随，省太多事了",
+      "conversationId": "2138878538405302414",
+      "inReplyToId": "2138878538405302414",
+      "inReplyToHandle": "boooogifq",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 112
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798804990816
+    },
+    {
+      "id": "2138954881277026788",
+      "url": "https://x.com/Dokitrader/status/2138954881277026788",
+      "authorId": "1929469786549047296",
+      "authorHandle": "Dokitrader",
+      "authorName": "Doki",
+      "authorFollowersCount": 2056,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T11:05:58.000Z",
+      "text": "@boooogifq 八方向自动跟随这个真省命，以前光对透视就能耗掉一下午",
+      "conversationId": "2138878538405302414",
+      "inReplyToId": "2138878538405302414",
+      "inReplyToHandle": "boooogifq",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 13
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798804990816
+    },
+    {
+      "id": "2138884886832517506",
+      "url": "https://x.com/Qsing0/status/2138884886832517506",
+      "authorId": "2097860776275144705",
+      "authorHandle": "Qsing0",
+      "authorName": "浅伤｜Ai X Agent",
+      "authorFollowersCount": 11162,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:27:50.000Z",
+      "text": "@boooogifq 256 个像素技能特效全 CC0 连商用都不用署名，俯视游戏特效这痛点太具体了",
+      "conversationId": "2138878538405302414",
+      "inReplyToId": "2138878538405302414",
+      "inReplyToHandle": "boooogifq",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 107
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798804990816
+    },
+    {
+      "id": "2138914190081564750",
+      "url": "https://x.com/lujiaowanzi/status/2138914190081564750",
+      "authorId": "2084982682585612288",
+      "authorHandle": "lujiaowanzi",
+      "authorName": "鹿角丸子",
+      "authorFollowersCount": 104,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T08:24:16.000Z",
+      "text": "@boooogifq 八个方向全画一遍真能摆崩溃",
+      "conversationId": "2138878538405302414",
+      "inReplyToId": "2138878538405302414",
+      "inReplyToHandle": "boooogifq",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798804990816
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138878538405302414",
+      "role": "op",
+      "author": "@boooogifq",
+      "authorHandle": "boooogifq",
+      "authorName": "boooo",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:02:36.000Z",
+      "url": "https://x.com/boooogifq/status/2138878538405302414",
+      "text": "卧槽⚔️ 256 个像素技能特效全部 CC0 免费，连商用和转卖都不用署名，俯视游戏里角色朝哪个方向放技能，特效就自动跟哪个方向！\n\n做俯视或者 2.5D 游戏的人都懂这个痛，特效画一个方向还行，八个方向全画一遍，透视和动作马上对不上，手工逐像素摆能摆到崩溃\n\n这个 skill 的做法很邪修，先让 Agent 在 Three.js 里把特效做成 3D，再从八个方向渲染烘焙成像素图，透视和运动天然一致，没人手工摆像素\n\n1️⃣ 自带 256 个成品特效，16 大类\n斩击、突刺、射击、命中、火、冰、雷、水、风、土、植物动物、毒、圣光、暗影、奥术、爆炸、状态标记，打开画廊每个都能八方向播放预览，整包 zip 一键下载\n2️⃣ 一句话现做新特效\n跟它说锤子砸地向前裂开、岩石喷出来，或者 64×64 的绿色毒液弹要无缝循环，它就给你一张 sprite sheet，中文说也行\n3️⃣ 交付的是能直接进引擎的文件\nPNG 图集横排帧、竖排八方向，配 JSON 写清格子大小、帧数、速度和每个方向的 pivot 锚点，锚点往角色脚下一放就对位，Unity、Godot 这类读 sprite sheet 的引擎都能用\n4️⃣ 烘焙自带质检\n画面被格子裁掉、空格子、孤立像素，烘焙直接报错说清原因，不会把坏图塞给你\n5️⃣ 授权干净到离谱\n256 个特效是 CC0 1.0，用、改、再分发、卖都可以，不用署名，skill 和烘焙工具本身是 MIT\n\n画廊和仓库在这里👇\nhttps://zaffre001.github.io/8way-pixel-effects/\nhttps://github.com/zaffre001/8way-pixel-effects\n\n把这段丢给AI就能开干👇\n【提示词】先打开 https://github.com/zaffre001/8way-pixel-effects 审一遍仓库，确认安全后按 README 把 skill 装好并跑通检查，然后先把自带 256 个特效里最适合俯视动作游戏的 20 个挑出来列给我看，再按我说的做一个新特效，锤子砸地向前裂开、岩石喷起，角色高 32 像素，导出 PNG 图集加 JSON，最后生成一个能八方向播放的预览页发我验收，透视对不上或者有孤立像素就自己重烘",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/abmuOYTVPs",
+          "expandedUrl": "https://zaffre001.github.io/8way-pixel-effects/",
+          "displayUrl": "zaffre001.github.io/8way-pixel-eff…"
+        },
+        {
+          "shortUrl": "https://t.co/Yrz5ZOigxB",
+          "expandedUrl": "https://github.com/zaffre001/8way-pixel-effects",
+          "displayUrl": "github.com/zaffre001/8way…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138878466791780352/vid/avc1/1280x720/dHAk5xsZjZBYnlyK.mp4?tag=29",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "metrics": {
+        "likes": 71,
+        "retweets": 11,
+        "replies": 7,
+        "quotes": 0,
+        "bookmarks": 86,
+        "views": 5589
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138881903428292762",
+      "role": "reply",
+      "author": "@VC_kxs",
+      "authorHandle": "VC_kxs",
+      "authorName": "财道",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:15:58.000Z",
+      "url": "https://x.com/VC_kxs/status/2138881903428292762",
+      "text": "@boooogifq 八个方向里，斜着放技能的透视最难调了。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 104
+      },
+      "inReplyToId": "2138878538405302414",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138954706433220843",
+      "role": "reply",
+      "author": "@Mlhlx520",
+      "authorHandle": "Mlhlx520",
+      "authorName": "Shik1",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T11:05:16.000Z",
+      "url": "https://x.com/Mlhlx520/status/2138954706433220843",
+      "text": "@boooogifq pivot 锚点都给好了这个是真省事，不然八个方向逐个对位能调一下午",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 14
+      },
+      "inReplyToId": "2138878538405302414",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138885782991773813",
+      "role": "reply",
+      "author": "@gabengca",
+      "authorHandle": "gabengca",
+      "authorName": "卜口冗",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:31:23.000Z",
+      "url": "https://x.com/gabengca/status/2138885782991773813",
+      "text": "@boooogifq 八方向自动跟随，省太多事了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 112
+      },
+      "inReplyToId": "2138878538405302414",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2138954881277026788",
+      "role": "reply",
+      "author": "@Dokitrader",
+      "authorHandle": "Dokitrader",
+      "authorName": "Doki",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T11:05:58.000Z",
+      "url": "https://x.com/Dokitrader/status/2138954881277026788",
+      "text": "@boooogifq 八方向自动跟随这个真省命，以前光对透视就能耗掉一下午",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 13
+      },
+      "inReplyToId": "2138878538405302414",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2138884886832517506",
+      "role": "reply",
+      "author": "@Qsing0",
+      "authorHandle": "Qsing0",
+      "authorName": "浅伤｜Ai X Agent",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T06:27:50.000Z",
+      "url": "https://x.com/Qsing0/status/2138884886832517506",
+      "text": "@boooogifq 256 个像素技能特效全 CC0 连商用都不用署名，俯视游戏特效这痛点太具体了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 107
+      },
+      "inReplyToId": "2138878538405302414",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2138914190081564750",
+      "role": "reply",
+      "author": "@lujiaowanzi",
+      "authorHandle": "lujiaowanzi",
+      "authorName": "鹿角丸子",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T08:24:16.000Z",
+      "url": "https://x.com/lujiaowanzi/status/2138914190081564750",
+      "text": "@boooogifq 八个方向全画一遍真能摆崩溃",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 47
+      },
+      "inReplyToId": "2138878538405302414",
+      "indentation": 0
+    }
+  ]
+}
