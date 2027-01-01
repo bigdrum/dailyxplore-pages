@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
   "item": {
     "id": "2138944241896132831",
     "rank": 1,
     "score": 92,
     "topicSlug": "agentic-trading",
     "topicTitle": "Agentic Trading",
-    "title": "Postmortem of 169 Polystrat AI agents across 25,000 Polymarket trades",
-    "summary": "Analysis of 25,000 trades shows 138 of 169 Autonolas Polystrat agents lost money on Polymarket: despite 58% accuracy, their picks averaged 61% implied market odds, losing $3,400 on $53k volume before fees.",
+    "title": "138 of 169 Polystrat AI Agents on Polymarket Lost Money Across 25,000 Trades",
+    "summary": "Analysis of 25,000 trades by Autonolas Polystrat agents on Polymarket shows a 58% win rate still lost ~$3,400 before fees because market odds averaged 61%, leaving only 31 agents profitable.",
     "reason": "empirical postmortem",
     "authorHandle": "0xifreqs",
     "authorName": "IFreqs",
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 0,
     "threadPath": "data/days/2027/01/01/threads/2138944241896132831.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138944241896132831",

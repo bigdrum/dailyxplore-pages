@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
+  "item": {
+    "id": "2138759498911064083",
+    "rank": 4,
+    "score": 76,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "8-level Three.js graphics checklist for upgrading AI-built 3D prototypes",
+    "summary": "A builder breaks down the visual progression of his Three.js zombie game across 8 stages—from mesh proportions to PBR normal/roughness maps and anti-tiling—packaged as a checklist for coding agents.",
+    "reason": "first-hand builder demo & graphics workflow",
+    "authorHandle": "Gabe_Kauffman",
+    "authorName": "Gabe Kauffman",
+    "authorVerified": true,
+    "authorFollowersCount": 386,
+    "createdAt": "2026-12-31T22:09:35.000Z",
+    "xUrl": "https://x.com/Gabe_Kauffman/status/2138759498911064083",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 26,
+      "retweets": 1,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 38,
+      "views": 2260
+    },
+    "numPosts": 4,
+    "repliesCount": 2,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2027/01/01/threads/2138759498911064083.json",
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
+  },
+  "focalPost": {
+    "id": "2138759498911064083",
+    "url": "https://x.com/Gabe_Kauffman/status/2138759498911064083",
+    "authorId": "423890394",
+    "authorHandle": "Gabe_Kauffman",
+    "authorName": "Gabe Kauffman",
+    "authorFollowersCount": 386,
+    "authorVerified": true,
+    "createdAt": "2026-12-31T22:09:35.000Z",
+    "text": "If you're vibe coding a 3D game and it still looks like a prototype, here's a graphics checklist you can steal.\n\nI broke down the graphics in my new zombie game into 8 levels so you can see how much of a difference each one makes.\n\nThe battle at the end is actual gameplay, all just three.js.\n\nYou can copy and paste these into your coding agent 👇\n\n1. Base mesh\n- Maintain realistic proportions and consistent object scale\n\n2. Textures\n- Implement PBR materials with roughness and normal maps\n- Break up texture repetition with procedural noise and color variation\n- Add surface imperfections, dirt and weathering\n\n3. Sky dome\n- Add a high-resolution panoramic sky\n- Match sunlight direction and color to the sky.\n- Blend the horizon into the surrounding environment\n\n4. Lighting\n- Add directional sunlight with soft dynamic shadows\n- Combine ambient sky lighting with contact shadows\n- Apply filmic tone mapping\n\n5. Distant scenery\n- Extend roads and terrain beyond the playable area\n- Populate the background with buildings and vegetation\n- Use layered, low-detail geometry to create depth efficiently\n\n6. Crowd animation\n- Randomize animation phases, movement speeds and reaction times\n- Add natural acceleration, deceleration and crowd separation\n- Implement procedural head tracking and idle movements\n\n7. Combat VFX\n- Combine muzzle flashes, dynamic lighting and bullet tracers\n- Layer smoke, sparks, impact debris and persistent blood stains\n- Implement physics-based ragdolls\n\n8. Cinematic camera\n- Implement smooth orbital movement with eased transitions\n- Keep the subject framed throughout camera movement\n- Compose shots with foreground, midground and background depth\n\nWould recommend having your agent focus on only one at a time. Spin up a separate agent session for each bullet point and ask for before and after screenshots from the exact same camera angle.\n\nWhat should I add for Level 9?",
+    "conversationId": "2138759498911064083",
+    "lang": "en",
+    "metrics": {
+      "likes": 26,
+      "retweets": 1,
+      "replies": 4,
+      "quotes": 0,
+      "bookmarks": 38,
+      "views": 2260
+    },
+    "urls": [],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138758968981782528/vid/avc1/1080x1920/GaDjf98EbKD50HS1.mp4?tag=29",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "fetchedAt": 1798840991173
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2138759622186107116",
+      "url": "https://x.com/Gabe_Kauffman/status/2138759622186107116",
+      "authorId": "423890394",
+      "authorHandle": "Gabe_Kauffman",
+      "authorName": "Gabe Kauffman",
+      "authorFollowersCount": 386,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T22:10:04.000Z",
+      "text": "And here's the game https://infectandconquer.com/",
+      "conversationId": "2138759498911064083",
+      "inReplyToId": "2138759498911064083",
+      "inReplyToHandle": "Gabe_Kauffman",
+      "lang": "en",
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 48
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Ggh8MZSFtJ",
+          "expandedUrl": "https://infectandconquer.com/",
+          "displayUrl": "infectandconquer.com"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798840991173
+    }
+  ],
+  "replies": [
+    {
+      "id": "2139045319581061227",
+      "url": "https://x.com/willpiot/status/2139045319581061227",
+      "authorId": "1610732732153307138",
+      "authorHandle": "willpiot",
+      "authorName": "Will Piot",
+      "authorFollowersCount": 187,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T17:05:20.000Z",
+      "text": "@Gabe_Kauffman I'd add bounced light. In my walkable 3D estate, a C++ raytracer compiled to WebAssembly runs in a web worker and calculates 3 diffuse bounces. Temporal antialiasing and auto exposure are also on the list for that project.",
+      "conversationId": "2138759498911064083",
+      "inReplyToId": "2138759498911064083",
+      "inReplyToHandle": "Gabe_Kauffman",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 13
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840991173
+    },
+    {
+      "id": "2138950167092969717",
+      "url": "https://x.com/EzeGamesDev/status/2138950167092969717",
+      "authorId": "1995982856716468224",
+      "authorHandle": "EzeGamesDev",
+      "authorName": "eze-games.com",
+      "authorFollowersCount": 54,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T10:47:14.000Z",
+      "text": "@Gabe_Kauffman Not big fan of zombies games but this look nice!",
+      "conversationId": "2138759498911064083",
+      "inReplyToId": "2138759498911064083",
+      "inReplyToHandle": "Gabe_Kauffman",
+      "lang": "en",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 12
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840991173
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138759498911064083",
+      "role": "op",
+      "author": "@Gabe_Kauffman",
+      "authorHandle": "Gabe_Kauffman",
+      "authorName": "Gabe Kauffman",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T22:09:35.000Z",
+      "url": "https://x.com/Gabe_Kauffman/status/2138759498911064083",
+      "text": "If you're vibe coding a 3D game and it still looks like a prototype, here's a graphics checklist you can steal.\n\nI broke down the graphics in my new zombie game into 8 levels so you can see how much of a difference each one makes.\n\nThe battle at the end is actual gameplay, all just three.js.\n\nYou can copy and paste these into your coding agent 👇\n\n1. Base mesh\n- Maintain realistic proportions and consistent object scale\n\n2. Textures\n- Implement PBR materials with roughness and normal maps\n- Break up texture repetition with procedural noise and color variation\n- Add surface imperfections, dirt and weathering\n\n3. Sky dome\n- Add a high-resolution panoramic sky\n- Match sunlight direction and color to the sky.\n- Blend the horizon into the surrounding environment\n\n4. Lighting\n- Add directional sunlight with soft dynamic shadows\n- Combine ambient sky lighting with contact shadows\n- Apply filmic tone mapping\n\n5. Distant scenery\n- Extend roads and terrain beyond the playable area\n- Populate the background with buildings and vegetation\n- Use layered, low-detail geometry to create depth efficiently\n\n6. Crowd animation\n- Randomize animation phases, movement speeds and reaction times\n- Add natural acceleration, deceleration and crowd separation\n- Implement procedural head tracking and idle movements\n\n7. Combat VFX\n- Combine muzzle flashes, dynamic lighting and bullet tracers\n- Layer smoke, sparks, impact debris and persistent blood stains\n- Implement physics-based ragdolls\n\n8. Cinematic camera\n- Implement smooth orbital movement with eased transitions\n- Keep the subject framed throughout camera movement\n- Compose shots with foreground, midground and background depth\n\nWould recommend having your agent focus on only one at a time. Spin up a separate agent session for each bullet point and ask for before and after screenshots from the exact same camera angle.\n\nWhat should I add for Level 9?",
+      "urls": [],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138758968981782528/vid/avc1/1080x1920/GaDjf98EbKD50HS1.mp4?tag=29",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "metrics": {
+        "likes": 26,
+        "retweets": 1,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 38,
+        "views": 2260
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138759622186107116",
+      "role": "self_thread",
+      "author": "@Gabe_Kauffman",
+      "authorHandle": "Gabe_Kauffman",
+      "authorName": "Gabe Kauffman",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T22:10:04.000Z",
+      "url": "https://x.com/Gabe_Kauffman/status/2138759622186107116",
+      "text": "And here's the game https://infectandconquer.com/",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/Ggh8MZSFtJ",
+          "expandedUrl": "https://infectandconquer.com/",
+          "displayUrl": "infectandconquer.com"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 3,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 48
+      },
+      "inReplyToId": "2138759498911064083",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2139045319581061227",
+      "role": "reply",
+      "author": "@willpiot",
+      "authorHandle": "willpiot",
+      "authorName": "Will Piot",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T17:05:20.000Z",
+      "url": "https://x.com/willpiot/status/2139045319581061227",
+      "text": "@Gabe_Kauffman I'd add bounced light. In my walkable 3D estate, a C++ raytracer compiled to WebAssembly runs in a web worker and calculates 3 diffuse bounces. Temporal antialiasing and auto exposure are also on the list for that project.",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 13
+      },
+      "inReplyToId": "2138759498911064083",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138950167092969717",
+      "role": "reply",
+      "author": "@EzeGamesDev",
+      "authorHandle": "EzeGamesDev",
+      "authorName": "eze-games.com",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T10:47:14.000Z",
+      "url": "https://x.com/EzeGamesDev/status/2138950167092969717",
+      "text": "@Gabe_Kauffman Not big fan of zombies games but this look nice!",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 12
+      },
+      "inReplyToId": "2138759498911064083",
+      "indentation": 0
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
   "item": {
     "id": "2138715463047889035",
-    "rank": 3,
-    "score": 78,
+    "rank": 2,
+    "score": 84,
     "topicSlug": "agentic-trading",
     "topicTitle": "Agentic Trading",
-    "title": "量化研究中的启发式学习：LLM 在 AI Trading 中的边界与适用场景",
-    "summary": "结合 Point72 Cubist 相关诉讼案与启发式学习讨论，剖析量化研究中使用 LLM 的合理边界，指出并非所有量化问题都需要大语言模型。",
+    "title": "量化交易中的启发式学习：探讨 LLM 在量化研究中的真实边界",
+    "summary": "文章从 Point72 旗下 Cubist 相关诉讼切入，结合启发式学习（Heuristic Learning）讨论量化研究中哪些环节真正适合引入 LLM、哪些问题并不需要大模型，为 AI 量化工程提供冷静的边界反思。",
     "reason": "quant research critique",
     "authorHandle": "Merci_Li",
     "authorName": "ML",
@@ -31,8 +31,8 @@
     "repliesCount": 12,
     "selfThreadCount": 1,
     "threadPath": "data/days/2027/01/01/threads/2138715463047889035.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138715463047889035",

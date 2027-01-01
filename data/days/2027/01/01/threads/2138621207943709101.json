@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
   "item": {
     "id": "2138621207943709101",
     "rank": 5,
-    "score": 75,
+    "score": 78,
     "topicSlug": "agentic-software-engineering",
     "topicTitle": "Agentic Software Engineering",
     "title": "Building a mini Claude Code harness from scratch in pure Python",
-    "summary": "Step-by-step implementation of a framework-free coding agent in Python covering the core agentic loop, tool calling, MCP servers, persistent memory, and model switching.",
+    "summary": "Step-by-step walkthrough of implementing a framework-free coding agent in pure Python, covering LLM calls, tool calling, the agentic loop, MCP servers, persistent memory, and model switching.",
     "reason": "harness tutorial",
     "authorHandle": "TechWithTimm",
     "authorName": "Tech With Tim",
@@ -31,8 +31,8 @@
     "repliesCount": 3,
     "selfThreadCount": 0,
     "threadPath": "data/days/2027/01/01/threads/2138621207943709101.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138621207943709101",

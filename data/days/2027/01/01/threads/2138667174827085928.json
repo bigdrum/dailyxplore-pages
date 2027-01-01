@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
+  "item": {
+    "id": "2138667174827085928",
+    "rank": 3,
+    "score": 79,
+    "topicSlug": "agentic-game-making",
+    "topicTitle": "Agentic Game Making",
+    "title": "Wet Pixels：为 Claude Code 与 Codex 打造的像素游戏实时光影与天气 Skill",
+    "summary": "MIT 开源的像素游戏开发 Skill，结合 Python 与 Godot 为静态 2D 像素素材赋予实时 3D 光照、阴影、雨天倒影与积雪效果，同时解决角色脚底打滑、动画抖动和色板不统一问题。",
+    "reason": "open-source agent skill",
+    "authorHandle": "Jackmudr",
+    "authorName": "Jack",
+    "authorVerified": true,
+    "authorFollowersCount": 15647,
+    "createdAt": "2026-12-31T16:02:43.000Z",
+    "xUrl": "https://x.com/Jackmudr/status/2138667174827085928",
+    "hasArticle": false,
+    "hasQuotedPost": false,
+    "metrics": {
+      "likes": 117,
+      "retweets": 5,
+      "replies": 9,
+      "quotes": 1,
+      "bookmarks": 120,
+      "views": 9338
+    },
+    "numPosts": 10,
+    "repliesCount": 8,
+    "selfThreadCount": 1,
+    "threadPath": "data/days/2027/01/01/threads/2138667174827085928.json",
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
+  },
+  "focalPost": {
+    "id": "2138667174827085928",
+    "url": "https://x.com/Jackmudr/status/2138667174827085928",
+    "authorId": "2050976395795255296",
+    "authorHandle": "Jackmudr",
+    "authorName": "Jack",
+    "authorFollowersCount": 15647,
+    "authorVerified": true,
+    "createdAt": "2026-12-31T16:02:43.000Z",
+    "text": "🎮 以后用 Claude Code 和 Codex 做像素游戏，一定要给它们装上这个 Skill！\n\nGitHub 上刚冒出来一个叫 Wet Pixels 的开源项目，已经拿下了3300多颗 Star。\n\n它最牛的地方，是能让原本静态的2D像素素材拥有实时3D光影效果。\n\n下雨时地面会出现倒影，积雪覆盖后反光会逐渐消失，角色提着灯走路，周围物体的阴影也会跟着变化。\n\n整个过程不需要重新绘制素材。\n\n除此之外，它还专门针对 AI 制作像素游戏的几个老毛病：\n\n• 角色走路时脚底打滑\n\n• 动画抖动、轮廓闪烁\n\n• 像素尺寸和色板不统一\n\n• 雨水穿过屋顶、阴影不随光源移动\n\n使用门槛也很低，直接把项目扔给 Claude Code 或 Codex，让它安装 Skill 即可。\n\nClaude Code 输入 /pixel，Codex 输入 $pixel，就能开始干活。\n\n底层基于 Python + Pillow，支持导出通用的精灵图和动画帧数据，实时光影和天气系统则基于 Godot。\n\n免费，MIT 开源。\n\n想自己做一款高质量像素游戏的朋友，这个项目真值得研究一下。 https://x.com/ErickSky/status/2138464388507914715/video/1",
+    "conversationId": "2138667174827085928",
+    "lang": "zh",
+    "metrics": {
+      "likes": 117,
+      "retweets": 5,
+      "replies": 9,
+      "quotes": 1,
+      "bookmarks": 120,
+      "views": 9338
+    },
+    "urls": [
+      {
+        "shortUrl": "https://t.co/bdc1R9seqB",
+        "expandedUrl": "https://x.com/ErickSky/status/2138464388507914715/video/1",
+        "displayUrl": "x.com/ErickSky/statu…"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://video.twimg.com/amplify_video/2138463636947402753/vid/avc1/1024x576/xkq8v6EscW02Khkh.mp4?tag=29",
+        "width": 1024,
+        "height": 576
+      }
+    ],
+    "fetchedAt": 1798840964898
+  },
+  "ancestors": [],
+  "selfThread": [
+    {
+      "id": "2138667288115159300",
+      "url": "https://x.com/Jackmudr/status/2138667288115159300",
+      "authorId": "2050976395795255296",
+      "authorHandle": "Jackmudr",
+      "authorName": "Jack",
+      "authorFollowersCount": 15647,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:03:10.000Z",
+      "text": "🔗 GitHub 开源地址：\n\nhttps://github.com/DeadInternetStudios/wet-pixels\n\n直接把链接发给 Claude Code 或 Codex，让它按照 README 安装 Skill。\n\n安装完成后：\n\n• Claude Code：/pixel\n\n• Codex：$pixel\n\n免费使用，MIT 开源协议。",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 454
+      },
+      "urls": [
+        {
+          "shortUrl": "https://t.co/J1M4moaMPE",
+          "expandedUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+          "displayUrl": "github.com/DeadInternetSt…"
+        }
+      ],
+      "media": [],
+      "fetchedAt": 1798840964898
+    }
+  ],
+  "replies": [
+    {
+      "id": "2138669663701844224",
+      "url": "https://x.com/MangoMan_01/status/2138669663701844224",
+      "authorId": "1990963009561505796",
+      "authorHandle": "MangoMan_01",
+      "authorName": "Mango Leo",
+      "authorFollowersCount": 2839,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:12:37.000Z",
+      "text": "@Jackmudr 2D像素素材带上实时3D光影，3300多颗Star真不是白拿的。",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 105
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138933886566764993",
+      "url": "https://x.com/mnscz133680/status/2138933886566764993",
+      "authorId": "1742045432728154112",
+      "authorHandle": "mnscz133680",
+      "authorName": "数字探索者",
+      "authorFollowersCount": 6374,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T09:42:32.000Z",
+      "text": "@Jackmudr Wet Pixels像素3D光影 真酷",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "ja",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 68
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138874589161853426",
+      "url": "https://x.com/USUS295262/status/2138874589161853426",
+      "authorId": "1869581512976605184",
+      "authorHandle": "USUS295262",
+      "authorName": "web3无铭",
+      "authorFollowersCount": 6307,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T05:46:55.000Z",
+      "text": "@Jackmudr 这个月亮和屋檐的光一打，像素画立马有夜里赶路那味儿了，氛围拉满",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 71
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138671996548559252",
+      "url": "https://x.com/StanXheX/status/2138671996548559252",
+      "authorId": "1466480508880130048",
+      "authorHandle": "StanXheX",
+      "authorName": "StanXu",
+      "authorFollowersCount": 2429,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:21:53.000Z",
+      "text": "@Jackmudr Wet Pixels让像素素材有3D光影，这Skill我先收藏了",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 91
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138810902954848323",
+      "url": "https://x.com/ajs6888/status/2138810902954848323",
+      "authorId": "1518315606830829568",
+      "authorHandle": "ajs6888",
+      "authorName": "安叫兽|Bird🕊️ 🔶 BNB",
+      "authorFollowersCount": 16424,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T01:33:51.000Z",
+      "text": "@Jackmudr 像素画面一打上实时光影，味道就完全不一样了",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 81
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138815832767783213",
+      "url": "https://x.com/Qsing0/status/2138815832767783213",
+      "authorId": "2097860776275144705",
+      "authorHandle": "Qsing0",
+      "authorName": "浅伤｜Ai X Agent",
+      "authorFollowersCount": 11174,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T01:53:26.000Z",
+      "text": "@Jackmudr 像素游戏配 Wet Pixels，AI 做的像素画终于能自己追光了",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 67
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138679285112242296",
+      "url": "https://x.com/warrendary/status/2138679285112242296",
+      "authorId": "723421558161575937",
+      "authorHandle": "warrendary",
+      "authorName": "Warren",
+      "authorFollowersCount": 78,
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:50:50.000Z",
+      "text": "@Jackmudr 导出的是通用精灵图和动画帧。下雨倒影和随灯变化的阴影是 Godot 里的实时效果，换引擎后这两样不会一起带过去。",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 87
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    },
+    {
+      "id": "2138814405970391537",
+      "url": "https://x.com/baobao77y/status/2138814405970391537",
+      "authorId": "2108404350087557120",
+      "authorHandle": "baobao77y",
+      "authorName": "饱饱",
+      "authorFollowersCount": 43,
+      "authorVerified": true,
+      "createdAt": "2027-01-01T01:47:46.000Z",
+      "text": "@Jackmudr 这个正好戳中我，我 AI 生成的背景瓦片一直太平，和主角放一块有点各玩各的。想问下它对原来精灵图尺寸有要求吗？我主角跑步帧尺寸不统一，怕装上直接翻车。",
+      "conversationId": "2138667174827085928",
+      "inReplyToId": "2138667174827085928",
+      "inReplyToHandle": "Jackmudr",
+      "lang": "zh",
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 110
+      },
+      "urls": [],
+      "media": [],
+      "fetchedAt": 1798840964898
+    }
+  ],
+  "posts": [
+    {
+      "index": 0,
+      "id": "2138667174827085928",
+      "role": "op",
+      "author": "@Jackmudr",
+      "authorHandle": "Jackmudr",
+      "authorName": "Jack",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:02:43.000Z",
+      "url": "https://x.com/Jackmudr/status/2138667174827085928",
+      "text": "🎮 以后用 Claude Code 和 Codex 做像素游戏，一定要给它们装上这个 Skill！\n\nGitHub 上刚冒出来一个叫 Wet Pixels 的开源项目，已经拿下了3300多颗 Star。\n\n它最牛的地方，是能让原本静态的2D像素素材拥有实时3D光影效果。\n\n下雨时地面会出现倒影，积雪覆盖后反光会逐渐消失，角色提着灯走路，周围物体的阴影也会跟着变化。\n\n整个过程不需要重新绘制素材。\n\n除此之外，它还专门针对 AI 制作像素游戏的几个老毛病：\n\n• 角色走路时脚底打滑\n\n• 动画抖动、轮廓闪烁\n\n• 像素尺寸和色板不统一\n\n• 雨水穿过屋顶、阴影不随光源移动\n\n使用门槛也很低，直接把项目扔给 Claude Code 或 Codex，让它安装 Skill 即可。\n\nClaude Code 输入 /pixel，Codex 输入 $pixel，就能开始干活。\n\n底层基于 Python + Pillow，支持导出通用的精灵图和动画帧数据，实时光影和天气系统则基于 Godot。\n\n免费，MIT 开源。\n\n想自己做一款高质量像素游戏的朋友，这个项目真值得研究一下。 https://x.com/ErickSky/status/2138464388507914715/video/1",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/bdc1R9seqB",
+          "expandedUrl": "https://x.com/ErickSky/status/2138464388507914715/video/1",
+          "displayUrl": "x.com/ErickSky/statu…"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138463636947402753/vid/avc1/1024x576/xkq8v6EscW02Khkh.mp4?tag=29",
+          "width": 1024,
+          "height": 576
+        }
+      ],
+      "metrics": {
+        "likes": 117,
+        "retweets": 5,
+        "replies": 9,
+        "quotes": 1,
+        "bookmarks": 120,
+        "views": 9338
+      },
+      "indentation": 0
+    },
+    {
+      "index": 1,
+      "id": "2138667288115159300",
+      "role": "self_thread",
+      "author": "@Jackmudr",
+      "authorHandle": "Jackmudr",
+      "authorName": "Jack",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:03:10.000Z",
+      "url": "https://x.com/Jackmudr/status/2138667288115159300",
+      "text": "🔗 GitHub 开源地址：\n\nhttps://github.com/DeadInternetStudios/wet-pixels\n\n直接把链接发给 Claude Code 或 Codex，让它按照 README 安装 Skill。\n\n安装完成后：\n\n• Claude Code：/pixel\n\n• Codex：$pixel\n\n免费使用，MIT 开源协议。",
+      "urls": [
+        {
+          "shortUrl": "https://t.co/J1M4moaMPE",
+          "expandedUrl": "https://github.com/DeadInternetStudios/wet-pixels",
+          "displayUrl": "github.com/DeadInternetSt…"
+        }
+      ],
+      "media": [],
+      "metrics": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 454
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 2,
+      "id": "2138669663701844224",
+      "role": "reply",
+      "author": "@MangoMan_01",
+      "authorHandle": "MangoMan_01",
+      "authorName": "Mango Leo",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:12:37.000Z",
+      "url": "https://x.com/MangoMan_01/status/2138669663701844224",
+      "text": "@Jackmudr 2D像素素材带上实时3D光影，3300多颗Star真不是白拿的。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 105
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 3,
+      "id": "2138933886566764993",
+      "role": "reply",
+      "author": "@mnscz133680",
+      "authorHandle": "mnscz133680",
+      "authorName": "数字探索者",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T09:42:32.000Z",
+      "url": "https://x.com/mnscz133680/status/2138933886566764993",
+      "text": "@Jackmudr Wet Pixels像素3D光影 真酷",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 68
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 4,
+      "id": "2138874589161853426",
+      "role": "reply",
+      "author": "@USUS295262",
+      "authorHandle": "USUS295262",
+      "authorName": "web3无铭",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T05:46:55.000Z",
+      "url": "https://x.com/USUS295262/status/2138874589161853426",
+      "text": "@Jackmudr 这个月亮和屋檐的光一打，像素画立马有夜里赶路那味儿了，氛围拉满",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 71
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 5,
+      "id": "2138671996548559252",
+      "role": "reply",
+      "author": "@StanXheX",
+      "authorHandle": "StanXheX",
+      "authorName": "StanXu",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:21:53.000Z",
+      "url": "https://x.com/StanXheX/status/2138671996548559252",
+      "text": "@Jackmudr Wet Pixels让像素素材有3D光影，这Skill我先收藏了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 91
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 6,
+      "id": "2138810902954848323",
+      "role": "reply",
+      "author": "@ajs6888",
+      "authorHandle": "ajs6888",
+      "authorName": "安叫兽|Bird🕊️ 🔶 BNB",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T01:33:51.000Z",
+      "url": "https://x.com/ajs6888/status/2138810902954848323",
+      "text": "@Jackmudr 像素画面一打上实时光影，味道就完全不一样了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 81
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 7,
+      "id": "2138815832767783213",
+      "role": "reply",
+      "author": "@Qsing0",
+      "authorHandle": "Qsing0",
+      "authorName": "浅伤｜Ai X Agent",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T01:53:26.000Z",
+      "url": "https://x.com/Qsing0/status/2138815832767783213",
+      "text": "@Jackmudr 像素游戏配 Wet Pixels，AI 做的像素画终于能自己追光了",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 67
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 8,
+      "id": "2138679285112242296",
+      "role": "reply",
+      "author": "@warrendary",
+      "authorHandle": "warrendary",
+      "authorName": "Warren",
+      "authorVerified": true,
+      "createdAt": "2026-12-31T16:50:50.000Z",
+      "url": "https://x.com/warrendary/status/2138679285112242296",
+      "text": "@Jackmudr 导出的是通用精灵图和动画帧。下雨倒影和随灯变化的阴影是 Godot 里的实时效果，换引擎后这两样不会一起带过去。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 87
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    },
+    {
+      "index": 9,
+      "id": "2138814405970391537",
+      "role": "reply",
+      "author": "@baobao77y",
+      "authorHandle": "baobao77y",
+      "authorName": "饱饱",
+      "authorVerified": true,
+      "createdAt": "2027-01-01T01:47:46.000Z",
+      "url": "https://x.com/baobao77y/status/2138814405970391537",
+      "text": "@Jackmudr 这个正好戳中我，我 AI 生成的背景瓦片一直太平，和主角放一块有点各玩各的。想问下它对原来精灵图尺寸有要求吗？我主角跑步帧尺寸不统一，怕装上直接翻车。",
+      "urls": [],
+      "media": [],
+      "metrics": {
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "views": 110
+      },
+      "inReplyToId": "2138667174827085928",
+      "indentation": 0
+    }
+  ]
+}

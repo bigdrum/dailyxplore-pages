@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
   "item": {
     "id": "2138878538405302414",
-    "rank": 3,
+    "rank": 1,
     "score": 86,
     "topicSlug": "agentic-game-making",
     "topicTitle": "Agentic Game Making",
     "title": "8way-pixel-effects：用 Three.js 烘焙八方向像素技能特效的 Agent Skill",
-    "summary": "开源 256 个 CC0 八方向像素技能特效，其 Skill 先让 Agent 在 Three.js 中构建 3D 特效再八向烘焙为带锚点 JSON 的精灵图集，解决俯视视角透视错位问题，可直接导入 Unity/Godot。",
-    "reason": "technical asset pipeline & open-source skill",
+    "summary": "开源 CC0 像素特效库与工作流：先由 Agent 在 Three.js 中构建 3D 特效，再自动渲染烘焙为八方向精灵图集与含锚点的 JSON 配置，可直接导入 Unity 或 Godot，并内置 256 个现成特效。",
+    "reason": "open-source tool & asset workflow",
     "authorHandle": "boooogifq",
     "authorName": "boooo",
     "authorVerified": true,
@@ -32,8 +32,8 @@
     "repliesCount": 6,
     "selfThreadCount": 0,
     "threadPath": "data/days/2027/01/01/threads/2138878538405302414.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138878538405302414",

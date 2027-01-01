@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
   "runs": [
-    "07:01"
+    "07:01",
+    "17:01"
   ],
   "topics": [
     {
@@ -86,8 +87,8 @@
           "topicSlug": "agentic-game-making",
           "topicTitle": "Agentic Game Making",
           "title": "8way-pixel-effects：用 Three.js 烘焙八方向像素技能特效的 Agent Skill",
-          "summary": "开源 256 个 CC0 八方向像素技能特效，其 Skill 先让 Agent 在 Three.js 中构建 3D 特效再八向烘焙为带锚点 JSON 的精灵图集，解决俯视视角透视错位问题，可直接导入 Unity/Godot。",
-          "reason": "technical asset pipeline & open-source skill",
+          "summary": "开源 CC0 像素特效库与工作流：先由 Agent 在 Three.js 中构建 3D 特效，再自动渲染烘焙为八方向精灵图集与含锚点的 JSON 配置，可直接导入 Unity 或 Godot，并内置 256 个现成特效。",
+          "reason": "open-source tool & asset workflow",
           "authorHandle": "boooogifq",
           "authorName": "boooo",
           "authorVerified": true,
@@ -110,7 +111,7 @@
           "selfThreadCount": 0,
           "threadPath": "data/days/2027/01/01/threads/2138878538405302414.json",
           "firstSeenRun": "07:01",
-          "lastUpdatedRun": "07:01"
+          "lastUpdatedRun": "17:01"
         },
         {
           "id": "2138811947919233074",
@@ -147,8 +148,40 @@
           "lastUpdatedRun": "07:01"
         },
         {
-          "id": "2138538143888347355",
+          "id": "2138965050505498746",
           "rank": 5,
+          "score": 82,
+          "topicSlug": "agentic-game-making",
+          "topicTitle": "Agentic Game Making",
+          "title": "AI 游戏草地渲染优化实战：风场传播、叶片受光与角色交互提示词框架",
+          "summary": "针对 AI 生成草地容易出现“整块绿毯抖动”的问题，给出可直接用于编码 Agent 的分步图形优化指令，覆盖簇状分布、地形风场波浪推进、逆光透射、角色踩踏压弯及远近 LOD 过渡。",
+          "reason": "technical graphics workflow",
+          "authorHandle": "lichanglong6",
+          "authorName": "长生但酒狂",
+          "authorVerified": true,
+          "authorFollowersCount": 6162,
+          "createdAt": "2027-01-01T11:46:22.000Z",
+          "xUrl": "https://x.com/lichanglong6/status/2138965050505498746",
+          "hasArticle": false,
+          "hasQuotedPost": false,
+          "metrics": {
+            "likes": 489,
+            "retweets": 29,
+            "replies": 15,
+            "quotes": 0,
+            "bookmarks": 606,
+            "views": 19632
+          },
+          "numPosts": 13,
+          "repliesCount": 12,
+          "selfThreadCount": 0,
+          "threadPath": "data/days/2027/01/01/threads/2138965050505498746.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
+        },
+        {
+          "id": "2138538143888347355",
+          "rank": 6,
           "score": 80,
           "topicSlug": "agentic-game-making",
           "topicTitle": "Agentic Game Making",
@@ -179,6 +212,102 @@
           "threadPath": "data/days/2027/01/01/threads/2138538143888347355.json",
           "firstSeenRun": "07:01",
           "lastUpdatedRun": "07:01"
+        },
+        {
+          "id": "2138667174827085928",
+          "rank": 7,
+          "score": 79,
+          "topicSlug": "agentic-game-making",
+          "topicTitle": "Agentic Game Making",
+          "title": "Wet Pixels：为 Claude Code 与 Codex 打造的像素游戏实时光影与天气 Skill",
+          "summary": "MIT 开源的像素游戏开发 Skill，结合 Python 与 Godot 为静态 2D 像素素材赋予实时 3D 光照、阴影、雨天倒影与积雪效果，同时解决角色脚底打滑、动画抖动和色板不统一问题。",
+          "reason": "open-source agent skill",
+          "authorHandle": "Jackmudr",
+          "authorName": "Jack",
+          "authorVerified": true,
+          "authorFollowersCount": 15647,
+          "createdAt": "2026-12-31T16:02:43.000Z",
+          "xUrl": "https://x.com/Jackmudr/status/2138667174827085928",
+          "hasArticle": false,
+          "hasQuotedPost": false,
+          "metrics": {
+            "likes": 117,
+            "retweets": 5,
+            "replies": 9,
+            "quotes": 1,
+            "bookmarks": 120,
+            "views": 9338
+          },
+          "numPosts": 10,
+          "repliesCount": 8,
+          "selfThreadCount": 1,
+          "threadPath": "data/days/2027/01/01/threads/2138667174827085928.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
+        },
+        {
+          "id": "2138759498911064083",
+          "rank": 8,
+          "score": 76,
+          "topicSlug": "agentic-game-making",
+          "topicTitle": "Agentic Game Making",
+          "title": "8-level Three.js graphics checklist for upgrading AI-built 3D prototypes",
+          "summary": "A builder breaks down the visual progression of his Three.js zombie game across 8 stages—from mesh proportions to PBR normal/roughness maps and anti-tiling—packaged as a checklist for coding agents.",
+          "reason": "first-hand builder demo & graphics workflow",
+          "authorHandle": "Gabe_Kauffman",
+          "authorName": "Gabe Kauffman",
+          "authorVerified": true,
+          "authorFollowersCount": 386,
+          "createdAt": "2026-12-31T22:09:35.000Z",
+          "xUrl": "https://x.com/Gabe_Kauffman/status/2138759498911064083",
+          "hasArticle": false,
+          "hasQuotedPost": false,
+          "metrics": {
+            "likes": 26,
+            "retweets": 1,
+            "replies": 4,
+            "quotes": 0,
+            "bookmarks": 38,
+            "views": 2260
+          },
+          "numPosts": 4,
+          "repliesCount": 2,
+          "selfThreadCount": 1,
+          "threadPath": "data/days/2027/01/01/threads/2138759498911064083.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
+        },
+        {
+          "id": "2138996988003635224",
+          "rank": 9,
+          "score": 75,
+          "topicSlug": "agentic-game-making",
+          "topicTitle": "Agentic Game Making",
+          "title": "开源 200 套 3D 人体动作库并附带 Codex Skill，支持自然语言生成 BVH/JSON",
+          "summary": "学生开发者开源 200 套 MIT 协议 3D 游戏动作（含奔跑、急停、翻越与跑酷），并配套 Codex Skill，可用自然语言生成新动作并导出 BVH 或 JSON 直接接入角色。",
+          "reason": "open-source assets & Codex skill",
+          "authorHandle": "bei351009016",
+          "authorName": "傲慢",
+          "authorVerified": true,
+          "authorFollowersCount": 14854,
+          "createdAt": "2027-01-01T13:53:17.000Z",
+          "xUrl": "https://x.com/bei351009016/status/2138996988003635224",
+          "hasArticle": false,
+          "hasQuotedPost": false,
+          "metrics": {
+            "likes": 310,
+            "retweets": 28,
+            "replies": 13,
+            "quotes": 2,
+            "bookmarks": 452,
+            "views": 18726
+          },
+          "numPosts": 14,
+          "repliesCount": 12,
+          "selfThreadCount": 1,
+          "threadPath": "data/days/2027/01/01/threads/2138996988003635224.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
         }
       ]
     },
@@ -193,11 +322,11 @@
         {
           "id": "2138592997424116115",
           "rank": 1,
-          "score": 90,
+          "score": 91,
           "topicSlug": "agentic-software-engineering",
           "topicTitle": "Agentic Software Engineering",
-          "title": "Neural Swarms: MIT-licensed YAML orchestrator for multi-agent coding harnesses",
-          "summary": "Open-source harness that orchestrates swarms across Claude Code, Codex, AGY, and Pi using YAML-defined architectures and existing coding subscriptions to keep costs low.",
+          "title": "Neural Swarms: Open-source YAML harness for multi-agent coding swarms",
+          "summary": "MIT-licensed harness that orchestrates Claude Code, Codex, AGY, and Pi together via generated YAML configs, letting builders run custom multi-agent architectures on existing coding subscriptions.",
           "reason": "open-source release",
           "authorHandle": "neural_avb",
           "authorName": "AVB",
@@ -221,11 +350,43 @@
           "selfThreadCount": 6,
           "threadPath": "data/days/2027/01/01/threads/2138592997424116115.json",
           "firstSeenRun": "07:01",
-          "lastUpdatedRun": "07:01"
+          "lastUpdatedRun": "17:01"
+        },
+        {
+          "id": "2138630473395933217",
+          "rank": 2,
+          "score": 88,
+          "topicSlug": "agentic-software-engineering",
+          "topicTitle": "Agentic Software Engineering",
+          "title": "拆解 11 个主流编程 Agent 源码：好用的 Harness 都有这 7 个核心部件",
+          "summary": "总结 Wavestone AI Lab 对 Claude Code、Codex 等 11 个智能体（共 400 万行代码）的源码分析：均由循环、LLM 层、工具、记忆、安全、编排和扩展 7 部分构成，且无一使用向量检索找代码。",
+          "reason": "architecture study",
+          "authorHandle": "h4oranstack",
+          "authorName": "haoran",
+          "authorVerified": true,
+          "authorFollowersCount": 68,
+          "createdAt": "2026-12-31T13:36:53.000Z",
+          "xUrl": "https://x.com/h4oranstack/status/2138630473395933217",
+          "hasArticle": false,
+          "hasQuotedPost": true,
+          "metrics": {
+            "likes": 110,
+            "retweets": 17,
+            "replies": 9,
+            "quotes": 1,
+            "bookmarks": 125,
+            "views": 9436
+          },
+          "numPosts": 7,
+          "repliesCount": 6,
+          "selfThreadCount": 0,
+          "threadPath": "data/days/2027/01/01/threads/2138630473395933217.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
         },
         {
           "id": "2138573839143453086",
-          "rank": 2,
+          "rank": 3,
           "score": 85,
           "topicSlug": "agentic-software-engineering",
           "topicTitle": "Agentic Software Engineering",
@@ -256,8 +417,41 @@
           "lastUpdatedRun": "07:01"
         },
         {
+          "id": "2138999718395179450",
+          "rank": 4,
+          "score": 84,
+          "topicSlug": "agentic-software-engineering",
+          "topicTitle": "Agentic Software Engineering",
+          "title": "Jane Street open-sources Socratic Tutor agent skill for Codex",
+          "summary": "Highlights Jane Street's open-source socratic-tutor SKILL.md paired with Codex, offering a structured Socratic workflow to learn unfamiliar codebases and technical concepts interactively.",
+          "reason": "open-source skill",
+          "authorHandle": "kirat_tw",
+          "authorName": "Harkirat Singh",
+          "authorVerified": false,
+          "authorFollowersCount": 124742,
+          "createdAt": "2027-01-01T14:04:08.000Z",
+          "xUrl": "https://x.com/kirat_tw/status/2138999718395179450",
+          "refUrl": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+          "hasArticle": false,
+          "hasQuotedPost": false,
+          "metrics": {
+            "likes": 1453,
+            "retweets": 106,
+            "replies": 80,
+            "quotes": 16,
+            "bookmarks": 2229,
+            "views": 55318
+          },
+          "numPosts": 13,
+          "repliesCount": 12,
+          "selfThreadCount": 0,
+          "threadPath": "data/days/2027/01/01/threads/2138999718395179450.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
+        },
+        {
           "id": "2138541904358953442",
-          "rank": 3,
+          "rank": 5,
           "score": 82,
           "topicSlug": "agentic-software-engineering",
           "topicTitle": "Agentic Software Engineering",
@@ -290,8 +484,40 @@
           "lastUpdatedRun": "07:01"
         },
         {
+          "id": "2138918173546287240",
+          "rank": 6,
+          "score": 82,
+          "topicSlug": "agentic-software-engineering",
+          "topicTitle": "Agentic Software Engineering",
+          "title": "面向 Intention Groups 做 Code Review：高产 AI 编程时代的审阅方法",
+          "summary": "探讨在 AI 编码产出大幅提速后，人类审阅者如何成为质量保证的瓶颈，并提出按意图分组（Intention Groups）组织和审查大批量 AI 生成代码的工作流。",
+          "reason": "production workflow",
+          "authorHandle": "tison1096",
+          "authorName": "tison",
+          "authorVerified": true,
+          "authorFollowersCount": 11756,
+          "createdAt": "2027-01-01T08:40:06.000Z",
+          "xUrl": "https://x.com/tison1096/status/2138918173546287240",
+          "hasArticle": true,
+          "hasQuotedPost": false,
+          "metrics": {
+            "likes": 140,
+            "retweets": 13,
+            "replies": 13,
+            "quotes": 5,
+            "bookmarks": 196,
+            "views": 11181
+          },
+          "numPosts": 13,
+          "repliesCount": 12,
+          "selfThreadCount": 0,
+          "threadPath": "data/days/2027/01/01/threads/2138918173546287240.json",
+          "firstSeenRun": "17:01",
+          "lastUpdatedRun": "17:01"
+        },
+        {
           "id": "2138714175564120137",
-          "rank": 4,
+          "rank": 7,
           "score": 80,
           "topicSlug": "agentic-software-engineering",
           "topicTitle": "Agentic Software Engineering",
@@ -324,12 +550,12 @@
         },
         {
           "id": "2138621207943709101",
-          "rank": 5,
-          "score": 75,
+          "rank": 8,
+          "score": 78,
           "topicSlug": "agentic-software-engineering",
           "topicTitle": "Agentic Software Engineering",
           "title": "Building a mini Claude Code harness from scratch in pure Python",
-          "summary": "Step-by-step implementation of a framework-free coding agent in Python covering the core agentic loop, tool calling, MCP servers, persistent memory, and model switching.",
+          "summary": "Step-by-step walkthrough of implementing a framework-free coding agent in pure Python, covering LLM calls, tool calling, the agentic loop, MCP servers, persistent memory, and model switching.",
           "reason": "harness tutorial",
           "authorHandle": "TechWithTimm",
           "authorName": "Tech With Tim",
@@ -352,7 +578,7 @@
           "selfThreadCount": 0,
           "threadPath": "data/days/2027/01/01/threads/2138621207943709101.json",
           "firstSeenRun": "07:01",
-          "lastUpdatedRun": "07:01"
+          "lastUpdatedRun": "17:01"
         }
       ]
     },
@@ -370,8 +596,8 @@
           "score": 92,
           "topicSlug": "agentic-trading",
           "topicTitle": "Agentic Trading",
-          "title": "Postmortem of 169 Polystrat AI agents across 25,000 Polymarket trades",
-          "summary": "Analysis of 25,000 trades shows 138 of 169 Autonolas Polystrat agents lost money on Polymarket: despite 58% accuracy, their picks averaged 61% implied market odds, losing $3,400 on $53k volume before fees.",
+          "title": "138 of 169 Polystrat AI Agents on Polymarket Lost Money Across 25,000 Trades",
+          "summary": "Analysis of 25,000 trades by Autonolas Polystrat agents on Polymarket shows a 58% win rate still lost ~$3,400 before fees because market odds averaged 61%, leaving only 31 agents profitable.",
           "reason": "empirical postmortem",
           "authorHandle": "0xifreqs",
           "authorName": "IFreqs",
@@ -395,7 +621,7 @@
           "selfThreadCount": 0,
           "threadPath": "data/days/2027/01/01/threads/2138944241896132831.json",
           "firstSeenRun": "07:01",
-          "lastUpdatedRun": "07:01"
+          "lastUpdatedRun": "17:01"
         },
         {
           "id": "2138770575116140908",
@@ -433,11 +659,11 @@
         {
           "id": "2138715463047889035",
           "rank": 3,
-          "score": 78,
+          "score": 84,
           "topicSlug": "agentic-trading",
           "topicTitle": "Agentic Trading",
-          "title": "量化研究中的启发式学习：LLM 在 AI Trading 中的边界与适用场景",
-          "summary": "结合 Point72 Cubist 相关诉讼案与启发式学习讨论，剖析量化研究中使用 LLM 的合理边界，指出并非所有量化问题都需要大语言模型。",
+          "title": "量化交易中的启发式学习：探讨 LLM 在量化研究中的真实边界",
+          "summary": "文章从 Point72 旗下 Cubist 相关诉讼切入，结合启发式学习（Heuristic Learning）讨论量化研究中哪些环节真正适合引入 LLM、哪些问题并不需要大模型，为 AI 量化工程提供冷静的边界反思。",
           "reason": "quant research critique",
           "authorHandle": "Merci_Li",
           "authorName": "ML",
@@ -460,7 +686,7 @@
           "selfThreadCount": 1,
           "threadPath": "data/days/2027/01/01/threads/2138715463047889035.json",
           "firstSeenRun": "07:01",
-          "lastUpdatedRun": "07:01"
+          "lastUpdatedRun": "17:01"
         }
       ]
     }

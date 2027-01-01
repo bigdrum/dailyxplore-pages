@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:01:24.292Z",
+  "generatedAt": "2027-01-01T22:01:24.291Z",
   "item": {
     "id": "2138592997424116115",
     "rank": 1,
-    "score": 90,
+    "score": 91,
     "topicSlug": "agentic-software-engineering",
     "topicTitle": "Agentic Software Engineering",
-    "title": "Neural Swarms: MIT-licensed YAML orchestrator for multi-agent coding harnesses",
-    "summary": "Open-source harness that orchestrates swarms across Claude Code, Codex, AGY, and Pi using YAML-defined architectures and existing coding subscriptions to keep costs low.",
+    "title": "Neural Swarms: Open-source YAML harness for multi-agent coding swarms",
+    "summary": "MIT-licensed harness that orchestrates Claude Code, Codex, AGY, and Pi together via generated YAML configs, letting builders run custom multi-agent architectures on existing coding subscriptions.",
     "reason": "open-source release",
     "authorHandle": "neural_avb",
     "authorName": "AVB",
@@ -32,8 +32,8 @@
     "repliesCount": 12,
     "selfThreadCount": 6,
     "threadPath": "data/days/2027/01/01/threads/2138592997424116115.json",
-    "firstSeenRun": "07:01",
-    "lastUpdatedRun": "07:01"
+    "firstSeenRun": "17:01",
+    "lastUpdatedRun": "17:01"
   },
   "focalPost": {
     "id": "2138592997424116115",
